@@ -131,6 +131,4 @@ main { max-width: var(--max); margin: 0 auto; padding: 1rem 1.5rem 4rem; }
 .post-grid .post-title a:hover { text-decoration: underline; }
 .post-grid .post-excerpt { font-size: 15px; line-height: 1.6; margin-top: .5rem; }
 .post-grid .post-excerpt p { margin: 0 0 .4rem; }
-.post-grid .read-more { margin-top: .5rem; font-size: 14px; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
-
 .site-footer { text-align: center; font-size: 13px; color: var(--muted); padding: 2rem 1rem 3rem; }

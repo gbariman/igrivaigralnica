@@ -9,7 +9,6 @@
     {% if post.data.excerpt %}
     <div class="post-excerpt">{% for line in post.data.excerpt.split("\n") %}<p>{{ line }}</p>{% endfor %}</div>
     {% endif %}
-    <a class="read-more" href="{{ post.url }}">Read More</a>
   </li>
   {% endfor %}
 </ul>
