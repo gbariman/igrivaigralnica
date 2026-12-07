@@ -64,7 +64,7 @@ Klikni na spodnji gumb, da si zagotoviš svoj izvod.
 
 V posodo nasujte moko, na vrhu pa s cedilom potresite tanjšo plast kakava. Nato z višine spustite majhne žogice. Nastanejo krateriji, ki so podobni kraterjem na luni.
 
-<div class="video"><iframe src="https://cdn.embedly.com/widgets/media.html" title="Video" loading="lazy" allowfullscreen></iframe></div>
+<div class="video"><iframe src="https://www.youtube.com/embed/vb-3_ZPGUes" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
 Več o luninih kraterijh si lahko prebereš tukaj:
 

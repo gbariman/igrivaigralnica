@@ -1,0 +1,202 @@
+"""Build the printable book (A4 PDF) from the website content.
+
+usage:  tools/make_book.sh [section ...]     (e.g. `tools/make_book.sh telovadnica` for one chapter)
+
+Steps: builds the site with BOOK=1 (src/book.njk), then
+- links to printable materials (/s/*.pdf, download pages, other PDFs) get a box with a QR code + address,
+- videos become a QR code to the video,
+- layout markup is adapted for print, and WeasyPrint writes book/output/igriva-igralnica.pdf.
+"""
+import os, re, sys, subprocess, html, base64
+from urllib.parse import urlparse, parse_qs
+from bs4 import BeautifulSoup
+import segno
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_URL = 'https://www.igrivaigralnica.com'
+BUILD = os.path.join(ROOT, 'book', 'output', 'site')
+OUT_DIR = os.path.join(ROOT, 'book', 'output')
+FONTS = os.path.join(ROOT, 'book', 'fonts')
+only = sys.argv[1:]
+
+# Pages that exist only to offer a download (everything except the about pages).
+DOWNLOAD_PAGES = {os.path.splitext(f)[0] for f in os.listdir(os.path.join(ROOT, 'src'))
+                  if f.endswith('.md') and f[:-3] not in ('o-meni', 'o-projektu')}
+
+subprocess.run(['npx', 'eleventy', '--quiet', f'--output={BUILD}'], cwd=ROOT, check=True,
+               env={**os.environ, 'BOOK': '1', 'PATH_PREFIX': '/'})
+soup = BeautifulSoup(open(os.path.join(BUILD, 'book', 'index.html'), encoding='utf-8').read(), 'html.parser')
+
+if only:
+    for ch in soup.select('section.chapter'):
+        if not any(ch.select_one(f'#ch-{k}') for k in only):
+            ch.decompose()
+    for li in soup.select('.toc-chapter'):
+        if li.a['href'][4:] not in only:
+            li.decompose()
+
+
+def qr_img(url):
+    svg = segno.make(url, error='m').svg_inline(scale=4, border=1, dark='#111')
+    return f'<img alt="" src="data:image/svg+xml;base64,{base64.b64encode(svg.encode()).decode()}">'
+
+
+def qr_box(url, label, what):
+    shown = re.sub(r'^https?://(www\.)?', '', url)
+    return BeautifulSoup(
+        f'<div class="qr-box">{qr_img(url)}<div><p class="qr-label">{html.escape(label)}</p>'
+        + (f'<p class="qr-what">{html.escape(what)}</p>' if what else '')
+        + f'<p class="qr-url">{html.escape(shown)}</p></div></div>', 'html.parser')
+
+
+def printable_url(href):
+    """Full address if the link points to printable material, else None."""
+    if not href:
+        return None
+    p = urlparse(href)
+    if not p.netloc:
+        path = p.path
+        if path.startswith('/s/') or path.lower().endswith('.pdf'):
+            return SITE_URL + path
+        if path.strip('/') in DOWNLOAD_PAGES:
+            return SITE_URL + '/' + path.strip('/') + '/'
+        return None
+    if p.path.lower().endswith('.pdf'):
+        return href
+    return None
+
+
+# Posts without a title (all of Delavnica) take it from their first heading.
+for post in soup.select('article.post'):
+    title = post.select_one('.post-title')
+    if title.get_text(strip=True):
+        continue
+    h = post.select_one('.content h2, .content h3')
+    if not h:
+        continue
+    text = re.sub(r'\s+', ' ', h.get_text(' ', strip=True))
+    text = text[:1].upper() + text[1:].lower()
+    title.string = text
+    toc = soup.select_one(f'.toc a[href="#{post["id"]}"]')
+    if toc:
+        toc.string = text
+    h.decompose()
+
+stats = {'printables': 0, 'videos': 0}
+for post in soup.select('article.post'):
+    seen = set()
+    for a in list(post.find_all('a', href=True)):
+        url = printable_url(a['href'])
+        if not url:
+            continue
+        text = a.get_text(' ', strip=True) or 'Natisljiv material'
+        button = a.find_parent(class_='button')
+        anchor = button or a.find_parent(['p', 'li', 'figure', 'h4', 'h3']) or a
+        if url in seen:
+            if button:
+                button.decompose()
+            continue
+        seen.add(url)
+        what = '' if button else text
+        box = qr_box(url, 'Natisljiv material: ' + text if button else 'Natisljiv material', what)
+        if anchor.name == 'li':
+            anchor = anchor.find_parent(['ul', 'ol']) or anchor
+        anchor.insert_after(box)
+        if button:
+            button.decompose()
+        stats['printables'] += 1
+    for v in post.select('.video'):
+        ifr = v.find('iframe')
+        src = ifr.get('src', '') if ifr else ''
+        m = re.search(r'youtube(?:-nocookie)?\.com/embed/([\w-]+)', src)
+        vm = re.search(r'player\.vimeo\.com/video/(\d+)', src)
+        if m:
+            url = f'https://www.youtube.com/watch?v={m.group(1)}'
+        elif vm:
+            url = f'https://vimeo.com/{vm.group(1)}'
+        elif 'dailymotion' in src:
+            url = 'https://www.dailymotion.com/video/' + src.rstrip('/').rsplit('/', 1)[-1]
+        else:
+            url = src
+        v.replace_with(qr_box(url, 'Video', 'Posnetek si oglejte s telefonom.'))
+        stats['videos'] += 1
+
+# layout classes for print (WeasyPrint does not read the website's CSS variables)
+for col in soup.select('.col[style]'):
+    m = re.search(r'--span:\s*(\d+)', col['style'])
+    if m:
+        col['class'] = col.get('class', []) + [f'span-{m.group(1)}']
+    del col['style']
+for g in soup.select('.gallery[style]'):
+    m = re.search(r'--per-row:\s*(\d+)', g['style'])
+    if m:
+        g['class'] = g.get('class', []) + [f'per-{m.group(1)}']
+    del g['style']
+for img in soup.find_all('img', loading=True):
+    del img['loading']
+
+# Rows with long text are stacked (side-by-side blocks cannot split across pages);
+# short rows (photos, short captions) stay side by side.
+for row in soup.select('.row'):
+    cols = row.find_all(class_='col', recursive=False)
+    lens = [len(c.get_text(' ', strip=True)) for c in cols]
+    long = max(lens or [0]) > 700 or sum(lens) > 1200
+    row['class'] = row.get('class', []) + ['stack' if long else 'side']
+
+# Photos for print: PNG photos without transparency become JPEG, very large files are scaled down.
+from PIL import Image
+import hashlib
+CACHE = os.path.join(OUT_DIR, 'img')
+os.makedirs(CACHE, exist_ok=True)
+
+
+def print_copy(path):
+    try:
+        size = os.path.getsize(path)
+        im = Image.open(path)
+    except Exception:
+        return path
+    has_alpha = im.mode in ('RGBA', 'LA') or (im.mode == 'P' and 'transparency' in im.info)
+    if has_alpha:
+        alpha = im.convert('RGBA').getchannel('A')
+        has_alpha = alpha.getextrema()[0] < 255
+    if has_alpha or (im.format == 'JPEG' and size < 700_000 and max(im.size) <= 2000):
+        return path
+    dest = os.path.join(CACHE, hashlib.md5(path.encode()).hexdigest()[:12] + '.jpg')
+    if not os.path.exists(dest):
+        im = im.convert('RGB')
+        if max(im.size) > 2000:
+            im.thumbnail((2000, 2000))
+        im.save(dest, 'JPEG', quality=88, optimize=True)
+    return dest
+
+
+for img in soup.find_all('img'):
+    v = img.get('src', '')
+    if v.startswith('/'):
+        img['src'] = print_copy(BUILD + v)
+
+# point site paths at the local build
+for tag, attr in (('img', 'src'), ('a', 'href')):
+    for el in soup.find_all(tag):
+        v = el.get(attr, '')
+        if v.startswith('/') and not v.startswith(BUILD) and not v.startswith(CACHE):
+            el[attr] = 'file://' + BUILD + v
+        elif v.startswith('/'):
+            el[attr] = 'file://' + v
+
+css = open(os.path.join(ROOT, 'book', 'book.css'), encoding='utf-8').read().replace('FONTDIR', 'file://' + FONTS)
+style = soup.new_tag('style'); style.string = css
+soup.head.append(style)
+
+name = 'igriva-igralnica' + ('-' + '-'.join(only) if only else '')
+html_path = os.path.join(OUT_DIR, name + '.html')
+open(html_path, 'w', encoding='utf-8').write(str(soup))
+
+from weasyprint import HTML
+from weasyprint.text.fonts import FontConfiguration
+font_config = FontConfiguration()
+doc = HTML(filename=html_path).render(font_config=font_config)
+pdf_path = os.path.join(OUT_DIR, name + '.pdf')
+doc.write_pdf(pdf_path, optimize_images=True, jpeg_quality=88, dpi=300)
+print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} videos={stats["videos"]} size={os.path.getsize(pdf_path)/1e6:.1f}MB')

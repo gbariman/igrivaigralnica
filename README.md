@@ -34,3 +34,7 @@ Then open http://localhost:8080.
 ## Migration tools
 
 `tools/` holds the scripts used to move the site from Squarespace (`convert.py` turns the saved Squarespace pages into Markdown, `verify.py` checks every page, file and link, `dedupe_images.py` removes duplicate images, `add_excerpts.py` adds the list summaries; run it after `convert.py`). They are only needed if the migration is ever redone.
+
+## Printable book
+
+`tools/make_book.sh` builds an A4 PDF of the whole site (one chapter per section, contents with page numbers, QR codes for printable materials and videos) into `book/output/igriva-igralnica.pdf`. `tools/make_book.sh telovadnica` builds a single chapter. It needs the Python environment in `.venv` (`python3 -m venv .venv && .venv/bin/pip install weasyprint segno beautifulsoup4 pillow`) and Homebrew's `pango`. Print styles are in `book/book.css`; fonts in `book/fonts` (Poppins, SIL Open Font License).

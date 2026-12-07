@@ -4,3 +4,5 @@ _site/
 .claude/
 migration-report.json
 .migration/
+.venv/
+book/output/

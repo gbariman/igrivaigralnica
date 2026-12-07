@@ -1,0 +1,102 @@
+/* Igriva igralnica — print book (A4, full colour). Used by tools/make_book.py */
+
+@font-face { font-family: BookPoppins; font-weight: 400; font-style: normal; src: url(FONTDIR/Poppins-Regular.ttf); }
+@font-face { font-family: BookPoppins; font-weight: 400; font-style: italic; src: url(FONTDIR/Poppins-Italic.ttf); }
+@font-face { font-family: BookPoppins; font-weight: 700; font-style: normal; src: url(FONTDIR/Poppins-SemiBold.ttf); }
+@font-face { font-family: BookPoppins; font-weight: 700; font-style: italic; src: url(FONTDIR/Poppins-SemiBoldItalic.ttf); }
+@font-face { font-family: BookPoppins; font-weight: 300; font-style: normal; src: url(FONTDIR/Poppins-Light.ttf); }
+
+:root { --pink: #f8dfdb; --accent: #e5352f; --muted: #7a625f; }
+
+@page {
+  size: A4;
+  margin: 20mm 18mm 22mm 18mm;
+  @top-center { content: string(chapter); font: 400 8pt BookPoppins; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+  @bottom-center { content: counter(page); font: 400 9pt BookPoppins; color: var(--muted); }
+}
+@page cover { margin: 0; @top-center { content: none; } @bottom-center { content: none; } }
+@page front { @top-center { content: none; } }
+@page opener { @top-center { content: none; } @bottom-center { content: none; } }
+
+html { font: 400 10.5pt/1.5 BookPoppins, sans-serif; color: #111; }
+body { margin: 0; }
+img { max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+p { margin: 0 0 .55em; orphans: 2; widows: 2; }
+ul, ol { margin: 0 0 .6em; padding-left: 1.3em; }
+li { margin-bottom: .15em; }
+li > p { margin: 0; }
+strong, b { font-weight: 700; }
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.25; break-after: avoid; }
+h4 { font-size: 11.5pt; margin: 1em 0 .4em; }
+h3 { font-size: 13pt; }
+hr { border: 0; border-top: .5pt solid #d6c4c1; margin: 1em 0; }
+blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--accent); font-style: italic; }
+
+/* Cover */
+.cover { page: cover; height: 297mm; background: var(--pink); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.cover-logo { width: 120mm; margin-bottom: 18mm; }
+.cover-title { font-size: 34pt; margin: 0 0 4mm; }
+.cover-tagline { font-size: 13pt; font-weight: 300; margin: 0 0 30mm; }
+.cover-author { font-size: 13pt; font-weight: 700; margin: 0; }
+.cover-years { font-size: 10pt; color: var(--muted); }
+
+/* Table of contents */
+.toc { page: front; break-before: page; }
+.toc h1 { font-size: 22pt; margin: 0 0 8mm; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc-chapter { margin-bottom: 5mm; }
+.toc-chapter > a { font-weight: 700; font-size: 12pt; display: block; margin-bottom: 1.5mm; }
+.toc-chapter ol { columns: 2; column-gap: 10mm; font-size: 9pt; }
+.toc-chapter ol li { break-inside: avoid; }
+.toc a::after { content: leader('.') target-counter(attr(href), page); color: var(--muted); }
+
+/* Chapters */
+.chapter-opener { page: opener; break-before: right; height: 230mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: var(--pink); margin: -20mm -18mm 0; padding: 40mm 30mm; }
+.chapter-number { font-size: 11pt; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 4mm; }
+.chapter-title { string-set: chapter content(); font-size: 36pt; margin: 0 0 10mm; }
+.chapter-intro h4 { font-weight: 400; font-size: 12pt; margin: 0 0 3mm; }
+
+/* Posts */
+.post { break-before: page; }
+.post-header { margin-bottom: 6mm; }
+.post-meta { font-size: 8.5pt; color: var(--muted); margin: 0 0 1mm; }
+.post-title { font-size: 20pt; margin: 0; padding-bottom: 3mm; border-bottom: 2pt solid var(--accent); }
+
+/* Images and layout kept from the website */
+figure { margin: 4mm 0; break-inside: avoid; text-align: center; }
+figure img { max-height: 125mm; width: auto; display: inline-block; }
+figcaption, .caption { font-size: 9pt; }
+.center { text-align: center; }
+.row.side { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 6mm; margin: 3mm 0; }
+.row.side > .col { min-width: 0; }
+.row.stack { display: block; margin: 3mm 0; }
+.span-2 { grid-column: span 2; } .span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; }
+.span-6 { grid-column: span 6; } .span-8 { grid-column: span 8; } .span-9 { grid-column: span 9; } .span-12 { grid-column: span 12; }
+.row figure img { max-height: 80mm; }
+.card { margin: 4mm 0; }
+.card::after { content: ""; display: block; clear: both; }
+.card > figure { float: left; width: 46%; margin: 0 6mm 2mm 0; }
+.card.card-right > figure { float: right; margin: 0 0 2mm 6mm; }
+.card figure img { max-height: 95mm; width: 100%; height: auto; }
+.card-text > :first-child { margin-top: 0; }
+.stack > .col { display: block; margin-bottom: 3mm; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin: 4mm 0; break-inside: avoid; }
+.gallery.per-2 { grid-template-columns: repeat(2, 1fr); }
+.gallery.per-4 { grid-template-columns: repeat(4, 1fr); }
+.gallery img { width: 100%; height: 45mm; object-fit: cover; }
+.button { display: none; }
+
+/* QR boxes for printable materials and videos */
+.qr-box { display: flex; align-items: center; gap: 4mm; border: 1pt solid var(--accent); border-radius: 2mm; padding: 2.5mm 3.5mm; margin: 3mm 0; break-inside: avoid; text-align: left; }
+.qr-box img { width: 22mm; height: 22mm; flex: none; }
+.qr-label { font-weight: 700; font-size: 10pt; margin: 0 0 .5mm; }
+.qr-what { font-size: 9.5pt; margin: 0 0 .5mm; }
+.qr-url { font-size: 8pt; color: var(--muted); word-break: break-all; margin: 0; }
+
+/* In narrow side-by-side columns the photo goes above its text */
+.row.side .card > figure { float: none; width: 100%; margin: 0 0 2mm; }
+.row.side .card figure img { max-height: 70mm; width: auto; }
+/* Lists beside a floated photo keep their bullets with the text */
+.card-text ul, .card-text ol { list-style-position: inside; padding-left: 0; }
+.card-text li > p { display: inline; }

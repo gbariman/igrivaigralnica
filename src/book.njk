@@ -1,0 +1,58 @@
+---
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <title>{{ site.title }}</title>
+</head>
+<body>
+
+<section class="cover">
+  <img class="cover-logo" src="/images/site/logo_site_nov.png" alt="">
+  <h1 class="cover-title">{{ site.title }}</h1>
+  <p class="cover-tagline">Pravljice, igre in dejavnosti za otroke</p>
+  <p class="cover-author">{{ site.author }}</p>
+  <p class="cover-years">2020–2022</p>
+</section>
+
+<nav class="toc">
+  <h1>Kazalo</h1>
+  <ol>
+  {% for sec in site.sections %}
+    <li class="toc-chapter"><a href="#ch-{{ sec.key }}">{{ sec.title }}</a>
+      <ol>
+      {% for post in collections[sec.key] | reverse %}
+        <li><a href="#{{ sec.key }}-{{ post.fileSlug }}">{{ post.data.title }}</a></li>
+      {% endfor %}
+      </ol>
+    </li>
+  {% endfor %}
+  </ol>
+</nav>
+
+{% for sec in site.sections %}
+<section class="chapter" data-chapter="{{ sec.title }}">
+  <header class="chapter-opener" id="ch-{{ sec.key }}">
+    <p class="chapter-number">{{ loop.index }}. poglavje</p>
+    <h1 class="chapter-title">{{ sec.title }}</h1>
+    {% if intros[sec.key] %}<div class="chapter-intro">{{ intros[sec.key] | safe }}</div>{% endif %}
+  </header>
+
+  {% for post in collections[sec.key] | reverse %}
+  <article class="post" id="{{ sec.key }}-{{ post.fileSlug }}">
+    <header class="post-header">
+      <p class="post-meta">{{ sec.title }} · {{ post.date | slDate }}</p>
+      <h2 class="post-title">{{ post.data.title }}</h2>
+    </header>
+    <div class="content">
+      {{ post.content | safe }}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+
+</body>
+</html>

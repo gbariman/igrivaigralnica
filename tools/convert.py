@@ -214,7 +214,10 @@ class Converter:
             if not m:
                 report['warnings'].append(f'{self.key}: video without src'); return None
             src = m.group(1)
-            src = (('https:' + src) if src.startswith('//') else src).replace('&amp;', '&').split('?')[0]
+            src = (('https:' + src) if src.startswith('//') else src).replace('&amp;', '&')
+            if 'embedly.com' in src:
+                src = parse_qs(urlparse(src).query).get('src', [src])[0]
+            src = src.split('?')[0]
             return f'<div class="video"><iframe src="{src}" title="Video" loading="lazy" allowfullscreen></iframe></div>'
         if kind == 'embed-block':
             ifr = b.find('iframe')

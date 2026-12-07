@@ -30,7 +30,7 @@ Pripravila sem ti zastavo Slovenije, ki jo pobarvaš sam.
 
 Himno pa lahko poslušaš tukaj:
 
-<div class="video"><iframe src="https://cdn.embedly.com/widgets/media.html" title="Video" loading="lazy" allowfullscreen></iframe></div>
+<div class="video"><iframe src="https://www.youtube.com/embed/Zc7aLyhZ94c" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
 <hr>
 
@@ -52,7 +52,7 @@ Himno pa lahko poslušaš tukaj:
 
 </div>
 
-<div class="video"><iframe src="https://cdn.embedly.com/widgets/media.html" title="Video" loading="lazy" allowfullscreen></iframe></div>
+<div class="video"><iframe src="https://www.youtube.com/embed/FRnmrF5IMtI" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
 <hr>
 
