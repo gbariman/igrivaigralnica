@@ -1,0 +1,19 @@
+---
+layout: base.njk
+---
+<article class="post">
+  <header class="post-header">
+    <p class="post-meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | slDate }}</time> · {{ site.author }}</p>
+    <h1>{{ title }}</h1>
+  </header>
+  <div class="content">
+    {{ content | safe }}
+  </div>
+  {% set list = collections[section] %}
+  {% set prev = list | getPreviousCollectionItem %}
+  {% set next = list | getNextCollectionItem %}
+  <nav class="post-pager" aria-label="Več objav">
+    {% if prev %}<a class="newer" href="{{ prev.url }}">← {{ prev.data.title }}</a>{% endif %}
+    {% if next %}<a class="older" href="{{ next.url }}">{{ next.data.title }} →</a>{% endif %}
+  </nav>
+</article>

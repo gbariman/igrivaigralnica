@@ -1,0 +1,22 @@
+{
+  "title": "Igriva igralnica",
+  "tagline": "kjer se igre pričnejo",
+  "url": "https://www.igrivaigralnica.com",
+  "author": "Tanja Holcar",
+  "facebook": "https://www.facebook.com/igrivaigralnica",
+  "nav": [
+    { "title": "Igralnica", "url": "/igralnica/", "section": "igralnica" },
+    { "title": "Prvi koraki", "url": "/prvi-koraki/", "section": "prvi-koraki" },
+    { "title": "Telovadnica", "url": "/telovadnica/", "section": "telovadnica" },
+    { "title": "Delavnica", "url": "/delavnica/", "section": "delavnica" },
+    { "title": "O projektu", "url": "/o-projektu/" },
+    { "title": "O meni", "url": "/o-meni/" }
+  ],
+  "sections": [
+    { "key": "igralnica", "title": "Igralnica", "url": "/igralnica/" },
+    { "key": "prvi-koraki", "title": "Prvi koraki", "url": "/prvi-koraki/" },
+    { "key": "telovadnica", "title": "Telovadnica", "url": "/telovadnica/" },
+    { "key": "delavnica", "title": "Delavnica", "url": "/delavnica/" }
+  ],
+  "redirects": ["/narocilo/", "/pogoji-poslovanja/", "/mojaigralnica/", "/cart/"]
+}

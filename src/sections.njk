@@ -1,0 +1,14 @@
+---
+layout: base.njk
+pagination:
+  data: site.sections
+  size: 1
+  alias: sec
+permalink: "{{ sec.url }}"
+eleventyComputed:
+  title: "{{ sec.title }}"
+---
+{% set intro = intros[sec.key] %}
+{% if intro %}<div class="intro content">{{ intro | safe }}</div>{% endif %}
+{% set posts = collections[sec.key] %}
+{% include "post-list.njk" %}

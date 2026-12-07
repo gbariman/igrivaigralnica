@@ -1,0 +1,7 @@
+---
+layout: base.njk
+permalink: /
+---
+{% if intros.index %}<div class="intro content">{{ intros.index | safe }}</div>{% endif %}
+{% set posts = collections.igralnica %}
+{% include "post-list.njk" %}
