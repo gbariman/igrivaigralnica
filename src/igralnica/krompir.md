@@ -53,7 +53,7 @@ Veste kako izgleda Lapuh? Poglejte na spodnjem linku in se naučite nekaj novega
 
 #### **Ustvarjajte - Štampiljke iz odpadnih zamaškov**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/krompir/IMG_20200705_094727.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/krompir/IMG_20200705_094727.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

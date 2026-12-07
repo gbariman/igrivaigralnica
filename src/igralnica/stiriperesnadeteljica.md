@@ -113,7 +113,7 @@ Preiščite stare knjige, mogoče najdete v njih štiriperesno deteljico, ki jo 
 
 #### **Ustvarjajte - Štiriperesna deteljica iz tulcev**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/stiriperesnadeteljica/ustvarjanje.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/stiriperesnadeteljica/ustvarjanje.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://www.prettyprudent.com/lucky-day-diy-four-leaf-clover-stamps-from-toilet-paper-rolls/>
 

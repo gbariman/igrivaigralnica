@@ -48,7 +48,7 @@ Naštejte vsa čustva, ki se jih spomnite nato pa v slovarju čustev poglejte ka
 
 #### **Ustvarjajte - barvanje kamenčkov**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/muc-mustafa/kamen-ki.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/muc-mustafa/kamen-ki.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://masandpas.com/rock-monsters/>
 

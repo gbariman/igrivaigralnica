@@ -50,7 +50,7 @@ Poznaš vse dele metulja, veš kakšen življenjski krog ima metulj? Raziskuj in
 
 #### **Ustvarjajte - pisani metulji**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/metulji/IMG_20200705_094022.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/metulji/IMG_20200705_094022.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

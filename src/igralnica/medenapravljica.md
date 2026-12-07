@@ -93,7 +93,7 @@ Raziskujte kako nastane med. Pomagajte si s spodnjo povezavo
 
 #### **Ustvarjajte - Odtisnjene čebelice**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/medenapravljica/ebelice.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/medenapravljica/ebelice.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

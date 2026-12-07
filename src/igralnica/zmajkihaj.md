@@ -71,7 +71,7 @@ Ali veste zakaj kihamo? Raziskujte in si pomagajte s spodnjo povezavo.
 
 #### **Ustvarjajte - Vrteči zmaj**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/zmajkihaj/IMG_20200409_125855.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/zmajkihaj/IMG_20200409_125855.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

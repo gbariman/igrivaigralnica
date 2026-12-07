@@ -97,7 +97,7 @@ Veste kaj pomeni frazem: Kot v mravljišču? In Priden kot mravljica? Raziskujte
 
 #### **Ustvarjajte - Sončnica**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/arnold/ustvarjanje.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/arnold/ustvarjanje.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://www.sheknows.com/parenting/articles/1007821/sunflower-crafts-for-kids/>
 

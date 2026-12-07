@@ -136,7 +136,7 @@ Veste vse o ježu? Raziskujte kje jež živi, s čim se prehranjuje… Pomagajte
 
 #### **Ustvarjajte - Naredi ježu bodice**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/glejjezka/IMG_20200407_124029.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/glejjezka/IMG_20200407_124029.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

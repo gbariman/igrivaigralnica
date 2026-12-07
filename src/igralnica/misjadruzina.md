@@ -114,7 +114,7 @@ Najdite najboljši recept za palačinke in jih specite za vso družino. In ne po
 
 #### **Ustvarjajte - Mišja družina**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/misjadruzina/ustvarjanje.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/misjadruzina/ustvarjanje.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://www.thelittlecrafties.com/paper-mouse-easy-paper-craft-kids/>
 

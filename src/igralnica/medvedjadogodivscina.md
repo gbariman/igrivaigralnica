@@ -46,7 +46,7 @@ Veš vse o medvedu? Raziskujte in si pomagajte s spodnjo povezavo.
 
 #### **Ustvarjajte - Medvedja maska**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/medvedjadogodivscina/ust.-medved.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/medvedjadogodivscina/ust.-medved.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

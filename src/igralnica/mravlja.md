@@ -77,7 +77,7 @@ Raziskujte svet mravelj. Na spodnji povezavi najdete nekaj zanimivosti, ki jih z
 
 #### **Ustvarjajte - mravlja iz odpadne embalaže**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/mravlja/IMG_20200802_172340.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/mravlja/IMG_20200802_172340.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

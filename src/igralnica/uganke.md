@@ -125,7 +125,7 @@ Veste vse o konjih? Spodaj si lahko preberete 35 zanimivostih o konjih
 
 #### **Ustvarjajte - Izdelaj si igračo**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/uganke/ust.-konj.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/uganke/ust.-konj.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://www.redtedart.com/hobby-horse-craft/>
 

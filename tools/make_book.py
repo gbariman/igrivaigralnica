@@ -46,7 +46,7 @@ def qr_box(url, label, what):
     return BeautifulSoup(
         f'<div class="qr-box">{qr_img(url)}<div><p class="qr-label">{html.escape(label)}</p>'
         + (f'<p class="qr-what">{html.escape(what)}</p>' if what else '')
-        + f'<p class="qr-url">{html.escape(shown)}</p></div></div>', 'html.parser')
+        + f'<p class="qr-url">{html.escape(shown)}</p></div></div>', 'html.parser').find('div', class_='qr-box')
 
 
 def printable_url(href):
@@ -137,10 +137,16 @@ for node in list(soup.select('article.post .content, section.about .content')):
             url = m.group(0).rstrip('.,;:!?)')
             parts.append(html.escape(s[last:m.start()]))
             href = url if url.lower().startswith('http') else 'https://' + url
-            parts.append(f'<a href="{html.escape(href)}">{html.escape(url)}</a>')
+            parts.append(f'<a class="bare" href="{html.escape(href)}">{html.escape(url)}</a>')
             last = m.start() + len(url)
         parts.append(html.escape(s[last:]))
         s.replace_with(BeautifulSoup(''.join(parts), 'html.parser'))
+
+def drop_plain_url(a):
+    """Replace an address written out in the text by a pointer to its QR code."""
+    nxt = a.next_sibling
+    a.replace_with(' (glej QR kodo)')
+
 
 stats = {'printables': 0, 'links': 0, 'videos': 0, 'podcast_removed': removed_podcast}
 for post in soup.select('article.post, section.about'):
@@ -155,9 +161,17 @@ for post in soup.select('article.post, section.about'):
         text = a.get_text(' ', strip=True)
         button = a.find_parent(class_='button')
         anchor = button or a.find_parent(['p', 'li', 'figure', 'h4', 'h3', 'h2']) or a
+        plain = not button and (bool(re.match(r'^(https?://|www\.)', text)) or 'bare' in (a.get('class') or []))
         if url.rstrip('/') in seen:
             if button:
                 button.decompose()
+            elif plain:
+                para = a.find_parent(['p', 'li'])
+                lead = para.get_text(' ', strip=True).replace(text, '').strip() if para else ''
+                if para is not None and re.fullmatch(r'(Vir slike|Vir)\s*:?', lead, re.I):
+                    para.decompose()
+                else:
+                    drop_plain_url(a)
             continue
         seen.add(url.rstrip('/'))
         looks_like_url = not text or re.match(r'^(https?://|www\.)', text) or text.rstrip('/') in url
@@ -174,9 +188,20 @@ for post in soup.select('article.post, section.about'):
         # several links in one paragraph: keep their boxes in reading order
         while anchor.next_sibling is not None and getattr(anchor.next_sibling, 'get', lambda *_: None)('class') == ['qr-box']:
             anchor = anchor.next_sibling
-        anchor.insert_after(qr_box(url, label, what))
+        box = qr_box(url, label, what)
+        anchor.insert_after(box)
         if button:
             button.decompose()
+        elif plain:
+            # the address is shown in the QR box; drop it from the text
+            para = a.find_parent(['p', 'li'])
+            lead = (para.get_text(' ', strip=True).replace(text, '').strip() if para else '')
+            if para is not None and re.fullmatch(r'(Vir slike|Vir|Povezava|Link)\s*:?', lead, re.I):
+                box.select_one('.qr-label').string = 'Vir slike' if lead.lower().startswith('vir') else 'Povezava'
+                if para is anchor or para.find_parent() is not None:
+                    para.decompose()
+            else:
+                drop_plain_url(a)
     for v in post.select('.video'):
         ifr = v.find('iframe')
         src = ifr.get('src', '') if ifr else ''
@@ -194,10 +219,15 @@ for post in soup.select('article.post, section.about'):
         stats['videos'] += 1
 
 # layout classes for print (WeasyPrint does not read the website's CSS variables)
+orig_span = {}
 for col in soup.select('.col[style]'):
     m = re.search(r'--span:\s*(\d+)', col['style'])
-    if m:
-        col['class'] = col.get('class', []) + [f'span-{m.group(1)}']
+    span = int(m.group(1)) if m else 12
+    orig_span[id(col)] = span
+    parent = col.find_parent(class_='col')
+    if parent is not None and orig_span.get(id(parent), 12) < 12:
+        span = max(1, min(12, round(span * 12 / orig_span[id(parent)])))
+    col['class'] = col.get('class', []) + [f'span-{span}']
     del col['style']
 for g in soup.select('.gallery[style]'):
     m = re.search(r'--per-row:\s*(\d+)', g['style'])
@@ -209,11 +239,7 @@ for img in soup.find_all('img', loading=True):
 
 # Rows with long text are stacked (side-by-side blocks cannot split across pages);
 # short rows (photos, short captions) stay side by side.
-for row in soup.select('.row'):
-    cols = row.find_all(class_='col', recursive=False)
-    lens = [len(c.get_text(' ', strip=True)) for c in cols]
-    long = max(lens or [0]) > 700 or sum(lens) > 1200
-    row['class'] = row.get('class', []) + ['stack' if long else 'side']
+# (decided below, once heights can be estimated)
 
 # Video/QR-only rows that follow each other become one row of QR codes (up to 4 per row).
 def qr_only(el):
@@ -297,6 +323,108 @@ def keep_together(container, level_tags, limit):
         else:
             i += 1
 
+
+def set_span(col, n):
+    col['class'] = [c for c in col.get('class', []) if not c.startswith('span-')] + [f'span-{n}']
+
+
+def new_col(n, *children):
+    c = soup.new_tag('div', attrs={'class': f'col span-{n}'})
+    for ch in children:
+        c.append(ch.extract())
+    return c
+
+
+# Pisatelj: the notebook photos sit with what they show.
+pis = soup.select_one('#igralnica-pisatelj')
+if pis:
+    big = next((f for f in pis.select('figure') if 'IMG_20200322_185030' in str(f)), None)
+    row1 = next((r for r in pis.select('.row') if not r.select('.row') and 'IMG_20200322_184657' in str(r) and 'Potrebujete' in r.get_text()), None)
+    if big and row1:
+        cols = row1.find_all(class_='col', recursive=False)
+        for c in cols:
+            set_span(c, 4)
+        row1.append(new_col(4, big))
+        row1['class'] = ['row', 'keep-side', 'photos-big']
+    row2 = next((r for r in pis.select('.row') if not r.select('.row') and 'IMG_20200322_184801' in str(r)), None)
+    label = next((p for p in pis.select('p') if p.get_text(strip=True).startswith('Navodila za izdelavo')), None)
+    if row2 and label:
+        items = [label]
+        nxt = label.find_next_sibling()
+        while nxt is not None and nxt is not row2:
+            items.append(nxt); nxt = nxt.find_next_sibling()
+        figs = row2.select('figure')
+        new_row = soup.new_tag('div', attrs={'class': 'row keep-side photos-column'})
+        label.insert_before(new_row)
+        new_row.append(new_col(7, *items))
+        new_row.append(new_col(5, *figs))
+        row2.decompose()
+
+# Prvi koraki: activities one below the other, no columns.
+for post in soup.select('article.post[id^="prvi-koraki-"]'):
+    for row in post.select('.row'):
+        row['class'] = ['row', 'stack']
+
+# Side by side only when the whole row fits comfortably on one page (columns split
+# across a page break come out broken); otherwise the columns are stacked.
+for row in soup.select('.row'):
+    cls = row.get('class', [])
+    if 'stack' in cls or 'keep-side' in cls:
+        row['class'] = ['row', 'side' if 'keep-side' in cls else 'stack'] + [c for c in cls if c.startswith('photos-')]
+        continue
+    cols = row.find_all(class_='col', recursive=False)
+    lens = [len(c.get_text(' ', strip=True)) for c in cols]
+    tallest = max([est_mm(list(c.children)) for c in cols] or [0])
+    long = max(lens or [0]) > 700 or sum(lens) > 1200 or tallest > 120
+    row['class'] = ['row', 'stack' if long else 'side']
+
+# QR codes inside side-by-side columns move below the row, side by side and centred.
+for row in soup.select('.row.side'):
+    boxes = row.select('.qr-box')
+    if not boxes:
+        continue
+    grid = soup.new_tag('div', attrs={'class': 'qr-grid'})
+    row.insert_after(grid)
+    for b in boxes:
+        grid.append(b.extract())
+    for c in row.find_all(class_='col', recursive=False):
+        if not c.get_text(strip=True) and not c.find(['img', 'figure']):
+            c.decompose()
+    if not row.find(['img', 'figure']) and not row.get_text(strip=True):
+        row.decompose()
+
+# Two or more QR codes in a row become one centred row of QR codes.
+for box in soup.select('.qr-box'):
+    if box.parent is None or 'qr-grid' in (box.parent.get('class') or []):
+        continue
+    run = [box]
+    nxt = box.find_next_sibling()
+    while nxt is not None and 'qr-box' in (nxt.get('class') or []):
+        run.append(nxt); nxt = nxt.find_next_sibling()
+    if len(run) < 2:
+        continue
+    grid = soup.new_tag('div', attrs={'class': 'qr-grid'})
+    box.insert_before(grid)
+    for b in run:
+        grid.append(b.extract())
+# merge neighbouring QR rows, then split into rows of at most 4
+for grid in soup.select('.qr-grid'):
+    nxt = grid.find_next_sibling()
+    while nxt is not None and 'qr-grid' in (nxt.get('class') or []):
+        for b in nxt.select('.qr-box'):
+            grid.append(b.extract())
+        nxt.decompose(); nxt = grid.find_next_sibling()
+for grid in list(soup.select('.qr-grid')):
+    boxes = grid.select('.qr-box')
+    while len(boxes) > 4:
+        extra = soup.new_tag('div', attrs={'class': 'qr-grid'})
+        grid.insert_after(extra)
+        for b in boxes[4:]:
+            extra.append(b.extract())
+        boxes = boxes[:4]
+        grid['class'] = ['qr-grid', 'qr-n4']
+        grid, boxes = extra, extra.select('.qr-box')
+    grid['class'] = ['qr-grid', f'qr-n{max(2, len(boxes))}']
 
 containers = soup.select('article.post .content, section.about .content, .card-text, .col, .caption, .center')
 for c in containers:

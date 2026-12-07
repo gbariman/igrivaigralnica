@@ -155,7 +155,7 @@ Veste kdo je v Sloveniji prvič poletel s svojim letalom? Odgovor najdete, če k
 
 #### **Izdelajte - Papirnato letalo**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/skratruj/ust.png" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/skratruj/ust.png" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

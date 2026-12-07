@@ -79,8 +79,7 @@ figcaption, .caption { font-size: 9pt; }
 .row.side { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 6mm; margin: 3mm 0; }
 .row.side > .col { min-width: 0; }
 .row.stack { display: block; margin: 3mm 0; }
-.span-2 { grid-column: span 2; } .span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; }
-.span-6 { grid-column: span 6; } .span-8 { grid-column: span 8; } .span-9 { grid-column: span 9; } .span-12 { grid-column: span 12; }
+.span-1 { grid-column: span 1; } .span-2 { grid-column: span 2; } .span-3 { grid-column: span 3; } .span-4 { grid-column: span 4; } .span-5 { grid-column: span 5; } .span-6 { grid-column: span 6; } .span-7 { grid-column: span 7; } .span-8 { grid-column: span 8; } .span-9 { grid-column: span 9; } .span-10 { grid-column: span 10; } .span-11 { grid-column: span 11; } .span-12 { grid-column: span 12; }
 .row figure img { max-height: 80mm; }
 .card { margin: 4mm 0; }
 .card::after { content: ""; display: block; clear: both; }
@@ -121,6 +120,17 @@ figcaption, .caption { font-size: 9pt; }
 .keep { break-inside: avoid; }
 h2, h3, h4, h5 { break-after: avoid; }
 .qr-box { break-before: avoid; }
-.qr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 3mm 0; break-inside: avoid; }
-.qr-grid .qr-box { display: block; text-align: center; margin: 0; padding: 2.5mm; }
+
+/* Side-by-side rows never split across a page */
+.row.side { break-inside: avoid; }
+/* Rows of QR codes: centred, a little apart, QR above its text */
+.qr-grid { display: flex; justify-content: center; gap: 7mm; margin: 4mm 0; break-inside: avoid; break-before: avoid; }
+.qr-grid .qr-box { display: block; text-align: center; margin: 0; padding: 3mm 2.5mm; }
 .qr-grid .qr-box img { display: block; margin: 0 auto 2mm; }
+.qr-n2 .qr-box { width: 62mm; }
+.qr-n3 .qr-box { width: 52mm; }
+.qr-n4 .qr-box { width: 38mm; }
+/* Pisatelj: bigger notebook photos */
+.photos-big figure img { max-height: 75mm; width: 100%; height: auto; object-fit: cover; }
+.photos-column figure { margin: 0 0 3mm; }
+.photos-column figure img { max-height: 46mm; width: auto; max-width: 100%; height: auto; }

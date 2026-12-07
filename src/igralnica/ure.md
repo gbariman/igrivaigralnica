@@ -99,7 +99,7 @@ Raziskujte vaš dom. Koliko različnih ur najdete? Katera vam je najbolj všeč?
 
 #### **Ustvarjajte - Ura iz papirnatega krožnika**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/ure/cebela.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/ure/cebela.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://masandpas.com/teaching-time-to-kids-with-this-fun-clock-game/>
 

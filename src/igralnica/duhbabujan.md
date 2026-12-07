@@ -49,7 +49,7 @@ Preiščite vaše knjižne police – morda najdete še kakšno zgodbo ali pravl
 
 Kakšno zagotovo lahko preberete preden odidete v posteljo.
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/duhbabujan/lutka.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/duhbabujan/lutka.jpg" alt="" loading="lazy"></figure>
 
 <div class="caption">
 

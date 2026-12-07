@@ -100,7 +100,7 @@ Imate tudi vi doma kakšno knjigo, ki vam jo je škoda vzeti v roke? Sedaj je č
 
 #### **Ustvarjajte - knjižno kazalo**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/knjige/IMG_20200405_122311.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/knjige/IMG_20200405_122311.jpg" alt="" loading="lazy"></figure>
 
 <figure><img src="/images/igralnica/knjige/IMG_20200405_121409.jpg" alt="" loading="lazy"></figure>
 

@@ -64,7 +64,7 @@ Veste zakaj imamo letne čase? Odgovor lahko poiščete na spodnjem posnetku.
 
 #### **Ustvarjajte - Zajček iz kolaža**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/pomladnizajcek/ustvarjanje.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/pomladnizajcek/ustvarjanje.jpg" alt="" loading="lazy"></figure>
 
 **Potrebujete:**
 

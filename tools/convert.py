@@ -175,6 +175,9 @@ def image_tag(b, folder):
     src = local_image(img.get('data-src') or img.get('data-image') or img.get('src'), folder)
     tag = f'<img src="{src}" alt="{html.escape((img.get("alt") or "").strip())}" loading="lazy">'
     a = b.find('a', href=True)
+    # Squarespace copied the bee-craft link onto photos in many posts; it only belongs to Čebelji dan.
+    if a and 'paper-roll-bee-craft' in a['href'] and 'cebeljidan' not in folder:
+        a = None
     if a:
         tag = f'<a href="{html.escape(fix_href(a["href"]))}">{tag}</a>'
     return tag

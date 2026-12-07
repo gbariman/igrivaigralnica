@@ -48,7 +48,7 @@ Imate tudi vi v svojem mestu postavljen spomenik, ki je postavljen v čast in sp
 
 #### **Ustvarjajte - Igra - žabica lovi**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/velikanskazaba/aba-ust.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/velikanskazaba/aba-ust.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://creativelybeth.com/diy-frog-ball-and-cup-game-made-from-tp/>
 

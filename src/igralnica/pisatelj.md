@@ -43,7 +43,7 @@ Tukaj se lahko igrate igro– **Povej žensko obliko poklica**. Starš pove pokl
 </div>
 <div class="col" style="--span:6">
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/pisatelj/IMG_20200322_185030.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/pisatelj/IMG_20200322_185030.jpg" alt="" loading="lazy"></figure>
 
 <div class="center">
 

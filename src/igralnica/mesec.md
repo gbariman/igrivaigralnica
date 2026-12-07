@@ -84,7 +84,7 @@ Pomagaj si s spodnjima povezavama.
 
 #### **Ustvarjajte - Senčna lutka**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/mesec/sen-na-lutka.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/mesec/sen-na-lutka.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <http://www.mykidsadventures.com/shadow-puppet-show/>
 

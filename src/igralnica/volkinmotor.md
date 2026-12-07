@@ -84,7 +84,7 @@ Poznate še kakšno zgodbo v kateri nastopa volk? Raziskujte po svojih knjižnih
 
 #### **Ustvarjajte - Volk iz papirnatega krožnika**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/volkinmotor/wolf-cover2-2.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/volkinmotor/wolf-cover2-2.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://www.gluedtomycraftsblog.com/2015/04/paper-plate-wolf-kid-craft.html>
 

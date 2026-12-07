@@ -47,7 +47,7 @@ Preiščite vaše knjižne police – morda najdete še kakšno zgodbo ali pravl
 
 #### **Ustvarjajte - žaba iz papirja**
 
-<figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/vitez/C5-BEaba.jpg" alt="" loading="lazy"></a></figure>
+<figure><img src="/images/igralnica/vitez/C5-BEaba.jpg" alt="" loading="lazy"></figure>
 
 Vir slike: <https://origami-art.us/instructions/53-frog-jumping>
 
