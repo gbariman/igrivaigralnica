@@ -215,6 +215,96 @@ for row in soup.select('.row'):
     long = max(lens or [0]) > 700 or sum(lens) > 1200
     row['class'] = row.get('class', []) + ['stack' if long else 'side']
 
+# Video/QR-only rows that follow each other become one row of QR codes (up to 4 per row).
+def qr_only(el):
+    kids = [c for c in el.find_all(recursive=False)]
+    return bool(kids) and all('qr-box' in (c.get('class') or []) for c in kids)
+
+
+for row in list(soup.select('.row')):
+    if row.parent is None or not row.find_all(class_='col', recursive=False):
+        continue
+    if not all(qr_only(c) for c in row.find_all(class_='col', recursive=False)):
+        continue
+    group = [row]
+    nxt = row.find_next_sibling()
+    while nxt is not None and 'row' in (nxt.get('class') or []) and nxt.find_all(class_='col', recursive=False) \
+            and all(qr_only(c) for c in nxt.find_all(class_='col', recursive=False)):
+        group.append(nxt); nxt = nxt.find_next_sibling()
+    grid = soup.new_tag('div', attrs={'class': 'qr-grid'})
+    for r in group:
+        for box in r.select('.qr-box'):
+            grid.append(box.extract())
+    row.insert_before(grid)
+    for r in group:
+        r.decompose()
+
+
+# Keep sections together: a heading (h2–h4 or a bold-only line such as "Pogovor z otrokom")
+# stays with what follows it; short sections are kept on one page as a whole.
+HEADINGS = {'h2', 'h3', 'h4', 'h5'}
+
+
+def is_label(el):
+    if not getattr(el, 'name', None):
+        return False
+    if el.name in HEADINGS:
+        return True
+    if el.name == 'p':
+        t = el.get_text(' ', strip=True)
+        bold = ''.join(x.get_text('', strip=True) for x in el.find_all(['strong', 'b']))
+        return 0 < len(t) < 100 and bold.replace(' ', '') == t.replace(' ', '')
+    return False
+
+
+def est_mm(els):
+    """Rough height on the page, in mm."""
+    h = 0
+    for e in els:
+        if not getattr(e, 'name', None):
+            continue
+        txt = len(e.get_text(' ', strip=True))
+        h += txt / 95 * 5.6 + 2
+        h += 5.6 * len(e.find_all('li')) if e.name in ('ul', 'ol') else 0
+        figs = ([e] if e.name == 'figure' else []) + e.find_all('figure')
+        h += sum(70 if f.find_parent(class_='row') else 110 for f in figs)
+        h += 30 * (('qr-box' in (e.get('class') or [])) + len(e.select('.qr-box')))
+        h += 45 * len(e.select('.gallery')) + (45 if 'gallery' in (e.get('class') or []) else 0)
+    return h
+
+
+def wrap(els, cls):
+    box = soup.new_tag('div', attrs={'class': cls})
+    els[0].insert_before(box)
+    for e in els:
+        box.append(e.extract())
+    return box
+
+
+def keep_together(container, level_tags, limit):
+    kids = [k for k in container.children if getattr(k, 'name', None)]
+    i = 0
+    while i < len(kids):
+        k = kids[i]
+        if (k.name in level_tags) or (level_tags == 'label' and is_label(k)):
+            j = i + 1
+            while j < len(kids) and not ((kids[j].name in HEADINGS) or (level_tags == 'label' and is_label(kids[j]))):
+                j += 1
+            section = kids[i:j]
+            if len(section) > 1 and est_mm(section) <= limit:
+                wrap(section, 'keep')
+            i = j
+        else:
+            i += 1
+
+
+containers = soup.select('article.post .content, section.about .content, .card-text, .col, .caption, .center')
+for c in containers:
+    keep_together(c, HEADINGS, 200)          # whole sections (heading → next heading)
+for c in containers + soup.select('.keep'):
+    if c.find_parent(class_='keep') is None and 'keep' not in (c.get('class') or []):
+        keep_together(c, 'label', 150)       # smaller blocks (bold label → next label)
+
 # Photos for print: PNG photos without transparency become JPEG, very large files are scaled down.
 from PIL import Image
 import hashlib

@@ -116,3 +116,11 @@ figcaption, .caption { font-size: 9pt; }
 /* In narrow side-by-side columns the QR code goes above its text */
 .row.side .qr-box { display: block; text-align: center; padding: 2.5mm; }
 .row.side .qr-box img { display: block; margin: 0 auto 2mm; }
+
+/* Keep sections together (see tools/make_book.py) */
+.keep { break-inside: avoid; }
+h2, h3, h4, h5 { break-after: avoid; }
+.qr-box { break-before: avoid; }
+.qr-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 3mm 0; break-inside: avoid; }
+.qr-grid .qr-box { display: block; text-align: center; margin: 0; padding: 2.5mm; }
+.qr-grid .qr-box img { display: block; margin: 0 auto 2mm; }
