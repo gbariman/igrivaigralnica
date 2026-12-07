@@ -134,3 +134,14 @@ h2, h3, h4, h5 { break-after: avoid; }
 .photos-big figure img { max-height: 75mm; width: 100%; height: auto; object-fit: cover; }
 .photos-column figure { margin: 0 0 3mm; }
 .photos-column figure img { max-height: 46mm; width: auto; max-width: 100%; height: auto; }
+/* Delavnica: toy photos side by side under "Cilji" */
+.photos-pair { margin: 3mm 0 5mm; }
+.photos-pair figure { margin: 0; }
+.photos-pair figure img { max-height: 72mm; width: auto; max-width: 100%; }
+
+/* Photos in side-by-side rows get a fixed box height (proportions kept). Without it the
+   PDF engine misjudges the row height and can push whole posts to the next page. */
+.row.side figure img { height: 55mm; width: 100%; max-height: none; object-fit: contain; }
+.row.side.photos-pair figure img { height: 68mm; }
+.row.side.photos-big figure img { height: 62mm; }
+.row.side.photos-column figure img { height: 40mm; }

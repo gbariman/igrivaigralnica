@@ -360,6 +360,40 @@ if pis:
         new_row.append(new_col(5, *figs))
         row2.decompose()
 
+# Delavnica: the photo column moves under "CILJI IGRE/IGRAČE", photos side by side, two per row.
+for post in soup.select('article.post[id^="delavnica-"]'):
+    content = post.select_one('.content')
+    row = content.find(class_='row', recursive=False) if content else None
+    if row is None:
+        continue
+    cols = row.find_all(class_='col', recursive=False)
+    photo_cols = [c for c in cols if c.find('figure') and all(
+        ch.name == 'figure' for ch in c.find_all(recursive=False))]
+    text_cols = [c for c in cols if c not in photo_cols]
+    if not photo_cols or len(text_cols) != 1:
+        continue
+    text = text_cols[0]
+    figs = [f for c in photo_cols for f in c.find_all('figure', recursive=False)]
+    kids = [k for k in text.find_all(recursive=False)]
+    goal = next((i for i, k in enumerate(kids) if k.get_text(' ', strip=True).upper().startswith('CILJI')), None)
+    if goal is None:
+        where = None
+    else:
+        nxt = next((k for k in kids[goal + 1:] if is_label(k)), None)
+        where = nxt
+    for i in range(0, len(figs), 2):
+        pair = soup.new_tag('div', attrs={'class': 'row keep-side photos-pair'})
+        for f in figs[i:i + 2]:
+            pair.append(new_col(6 if len(figs[i:i + 2]) == 2 else 12, f))
+        if where is not None:
+            where.insert_before(pair)
+        else:
+            text.append(pair)
+    for c in photo_cols:
+        c.decompose()
+    set_span(text, 12)
+    row['class'] = ['row', 'stack']
+
 # Prvi koraki: activities one below the other, no columns.
 for post in soup.select('article.post[id^="prvi-koraki-"]'):
     for row in post.select('.row'):
