@@ -100,3 +100,11 @@ figcaption, .caption { font-size: 9pt; }
 /* Lists beside a floated photo keep their bullets with the text */
 .card-text ul, .card-text ol { list-style-position: inside; padding-left: 0; }
 .card-text li > p { display: inline; }
+
+/* QR boxes never spill out of their border */
+.qr-box { box-sizing: border-box; max-width: 100%; }
+.qr-box > div { min-width: 0; flex: 1; }
+.qr-url, .qr-what { overflow-wrap: anywhere; word-break: break-word; }
+/* In narrow side-by-side columns the QR code goes above its text */
+.row.side .qr-box { display: block; text-align: center; padding: 2.5mm; }
+.row.side .qr-box img { display: block; margin: 0 auto 2mm; }

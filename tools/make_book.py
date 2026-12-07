@@ -82,29 +82,83 @@ for post in soup.select('article.post'):
         toc.string = text
     h.decompose()
 
-stats = {'printables': 0, 'videos': 0}
+# Not in the book: the podcast tip ("Pravljico lahko poslušate tudi v vaši najljubši podcast aplikaciji ...").
+removed_podcast = 0
+for p in soup.select('article.post p'):
+    text = p.get_text(' ', strip=True)
+    if 'podcast aplikacij' not in text:
+        continue
+    if text.startswith('Pravljico lahko poslušate tudi'):
+        p.decompose(); removed_podcast += 1
+        continue
+    inner = re.sub(r'\s*Lahko pa jo najdete tudi na vaši najljubši podcast aplikaciji.*$', '', p.decode_contents(), flags=re.S)
+    p.clear(); p.append(BeautifulSoup(inner, 'html.parser')); removed_podcast += 1
+
+
+def any_url(href):
+    """Full address for any link worth a QR code, else None."""
+    if not href or href.startswith(('#', 'mailto:', 'tel:', 'javascript:')):
+        return None
+    p = urlparse(href)
+    if p.scheme in ('http', 'https'):
+        return href
+    if not p.netloc and href.startswith('/'):
+        return SITE_URL + href
+    return None
+
+
+# Addresses typed as plain text (not links) become links, so they get a QR code too.
+URL_RE = re.compile(r'(https?://[^\s<>"«»]+|www\.[a-z0-9-]+\.[a-z]{2,}[^\s<>"«»]*)', re.I)
+from bs4 import NavigableString
+for node in list(soup.select('article.post .content')):
+    for s in list(node.find_all(string=URL_RE)):
+        if s.find_parent(['a', 'script', 'style']) or s.find_parent(class_='qr-box'):
+            continue
+        parts, last = [], 0
+        for m in URL_RE.finditer(s):
+            url = m.group(0).rstrip('.,;:!?)')
+            parts.append(html.escape(s[last:m.start()]))
+            href = url if url.lower().startswith('http') else 'https://' + url
+            parts.append(f'<a href="{html.escape(href)}">{html.escape(url)}</a>')
+            last = m.start() + len(url)
+        parts.append(html.escape(s[last:]))
+        s.replace_with(BeautifulSoup(''.join(parts), 'html.parser'))
+
+stats = {'printables': 0, 'links': 0, 'videos': 0, 'podcast_removed': removed_podcast}
 for post in soup.select('article.post'):
     seen = set()
-    for a in list(post.find_all('a', href=True)):
-        url = printable_url(a['href'])
+    for a in list(post.select('.content a[href]')):
+        if a.find_parent(class_='qr-box'):
+            continue
+        printable = printable_url(a['href'])
+        url = printable or any_url(a['href'])
         if not url:
             continue
-        text = a.get_text(' ', strip=True) or 'Natisljiv material'
+        text = a.get_text(' ', strip=True)
         button = a.find_parent(class_='button')
-        anchor = button or a.find_parent(['p', 'li', 'figure', 'h4', 'h3']) or a
-        if url in seen:
+        anchor = button or a.find_parent(['p', 'li', 'figure', 'h4', 'h3', 'h2']) or a
+        if url.rstrip('/') in seen:
             if button:
                 button.decompose()
             continue
-        seen.add(url)
-        what = '' if button else text
-        box = qr_box(url, 'Natisljiv material: ' + text if button else 'Natisljiv material', what)
+        seen.add(url.rstrip('/'))
+        looks_like_url = not text or re.match(r'^(https?://|www\.)', text) or text.rstrip('/') in url
+        if printable:
+            label = 'Natisljiv material: ' + text if (button and text) else 'Natisljiv material'
+            what = '' if button or looks_like_url else text
+            stats['printables'] += 1
+        else:
+            label = 'Povezava' + (': ' + text if button and text else '')
+            what = '' if button or looks_like_url else text
+            stats['links'] += 1
         if anchor.name == 'li':
             anchor = anchor.find_parent(['ul', 'ol']) or anchor
-        anchor.insert_after(box)
+        # several links in one paragraph: keep their boxes in reading order
+        while anchor.next_sibling is not None and getattr(anchor.next_sibling, 'get', lambda *_: None)('class') == ['qr-box']:
+            anchor = anchor.next_sibling
+        anchor.insert_after(qr_box(url, label, what))
         if button:
             button.decompose()
-        stats['printables'] += 1
     for v in post.select('.video'):
         ifr = v.find('iframe')
         src = ifr.get('src', '') if ifr else ''
@@ -199,4 +253,4 @@ font_config = FontConfiguration()
 doc = HTML(filename=html_path).render(font_config=font_config)
 pdf_path = os.path.join(OUT_DIR, name + '.pdf')
 doc.write_pdf(pdf_path, optimize_images=True, jpeg_quality=88, dpi=300)
-print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} videos={stats["videos"]} size={os.path.getsize(pdf_path)/1e6:.1f}MB')
+print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} links={stats["links"]} videos={stats["videos"]} podcast_removed={stats["podcast_removed"]} size={os.path.getsize(pdf_path)/1e6:.1f}MB')
