@@ -5,7 +5,10 @@ description: "Travne bilke in cvetlice so se zibale v vetru in se med valovanjem
 thumbnail: /images/igralnica/mravlja/naslov2.png
 ---
 
-<figure><img src="/images/igralnica/mravlja/naslov2.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/mravlja/naslov2-e3aaab.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Igrišče pri zadnji luži / Damjana Kenda Hussu**
 
@@ -53,6 +56,9 @@ Na igrišču pri zadnji luži se travniška druščina zdaj dobiva vsako popoldn
 
 Zadnjič so se igrali, kdo najdlje pihne regratovo seme. Zmagal je veter, ki je tistega dne tako močno pihal, da je prinesel oblake in z njimi osvežilen dež za travne bilke in cvetlice. Veliko luž je nastalo, a prijatelji so se še naprej vedno dobivali pri zadnji.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj se je spomnila pikapolonica?
@@ -92,3 +98,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 #### **Igra - Kdo najdlje pihne vatko?**
 
 Vse kar potrebujete so majhni koščki vate. Vsak družinski član vzame svojo vatko, določite začetek in tri, štiri, zdaj – kdo pihne najdlje? Za popestritev si lahko z različnimi predmeti naredite tudi poligon in vatko pihate skozi poligon, tako da se vatka ne sme dotakniti nobenega predmeta.
+
+</div>
+</div>

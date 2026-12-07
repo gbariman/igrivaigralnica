@@ -5,7 +5,10 @@ description: "Žabon je bil žabji kralj z železnim žezlom, ki je bil v resnic
 thumbnail: /images/igralnica/zabazuza/naslov.png
 ---
 
-<figure><img src="/images/igralnica/zabazuza/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/zabazuza/naslov-eed272.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Žabja ženitev / Nina Mav Hrovat**
 
@@ -72,6 +75,9 @@ Seveda je požel gromki aplavz vseh žab, žabcev, želv in želvakov, ki so bil
 »Ži-ži-ži, žvi-žvi-žvi, žvak ...« se je trudila žabica. In Živko je takoj priskočil na pomoč: »Poskusi takole. Dajmo, skupaj ponavljajmo! Ži-ži-ži, žu-žu-žu. Pomagajte še vi, otroci! Ži-ži-ži, žvi-žvi-žvi, žvi-žvi-žak …«
 
 Še dandanes sta Žuža in Živko skupaj in se učita žvižgati.
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -145,3 +151,6 @@ ko je bil že pozen mrak;
 rajajo da vse se trese:
 
 rega, rega, rega, kvak, kvak.
+
+</div>
+</div>

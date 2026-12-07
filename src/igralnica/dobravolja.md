@@ -5,7 +5,10 @@ description: "»Mami, žoga mi je padla na sosedov vrt,« je razburjeno povedala
 thumbnail: /images/igralnica/dobravolja/naslov.png
 ---
 
-<figure><img src="/images/igralnica/dobravolja/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/dobravolja/naslov-2a13e7.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Dobra volja / Žiga X Gombač**
 
@@ -77,6 +80,9 @@ Mačkon jo je pogledal s svojimi predirnimi očmi.
 
 »Mami bom rekla, naj mi pomaga za soseda Kalana speči piškote. Gospod ne odpira vrat, ne pozdravlja in se noče pogovarjati. Toplih piškotov bo zagotovo vesel. In piškotom bova priložili pisemce. V njem se mu bom najprej opravičila zaradi nerodnosti z žogo. Nato bova skupaj z mamo zapisali zgodbo. Tisto o sivem mucu, ogledalu in dobri volji. Kdo ve, morda se ga bo ta zgodba dotaknila in se bo tudi on odpravil poiskat dobro voljo.«
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako se je počutila Ana, ko je žoga ušla na sosednji vrt?
@@ -93,7 +99,7 @@ Poznate kakšno veselo pesem? Najdite jo in jo poslušaj. Spodaj pa lahko najdet
 
 #### **Ustvarjanje v kuhinji - Nutellkoti**
 
-<div class="gallery"><img src="/images/igralnica/dobravolja/IMG_20200416_164226---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_164915---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_165241---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_165336---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_171726.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200417_082052---nova.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/dobravolja/IMG_20200416_164226---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_164915---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_165241---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_165336---nova.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200416_171726.jpg" alt="" loading="lazy"><img src="/images/igralnica/dobravolja/IMG_20200417_082052---nova.jpg" alt="" loading="lazy"></div>
 
 **Sestavine:**
 
@@ -116,3 +122,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poimenuj barve na žogi.
 **IZBIJ ME**
 
 Družinski člani sedijo na tleh, balon oziroma žogo držijo med nogami in se opirajo oz. premikajo po prostoru z rokami. Med seboj si poskušajo izbiti balone ali žoge.
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Žan se je nestrpno presedal na avtobusnem sedežu. Z vrtcem so ob
 thumbnail: /images/igralnica/najstarejsapiscal/naslov.png
 ---
 
-<figure><img src="/images/igralnica/najstarejsapiscal/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/najstarejsapiscal/naslov-d87c5c.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Najstarejša piščal / Boštjan Gorenc – Pižama**
 
@@ -89,6 +92,9 @@ Ko je zaključil, se je priklonil in vsi so mu zaploskali. Še Maša in Jani, ki
 
 »Ja,« se je nasmehnil Žan. Če bi povedal, da je v gozdu srečal čisto pravega neandertalca, mu tako ali tako ne bi verjeli.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kam je Žan odšel z vrtcem?
@@ -137,7 +143,7 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 
 <p class="button"><a href="/s/sledi-rticam-9bzm.pdf">Prenesi vajo</a></p>
 
----
+<hr>
 
 **PRIPOROČAM**
 
@@ -148,3 +154,6 @@ Naročite jo lahko na: <https://www.bookdepository.com/Grandmother-Fish-Jonathan
 Lahko pa si jo pogledate in poslušate v spodnjem videu.
 
 <div class="video"><iframe src="https://www.youtube.com/embed/ReC57Dkgaag" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+</div>
+</div>

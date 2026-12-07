@@ -5,7 +5,9 @@ description: ""
 permalink: /o-projektu/
 ---
 
+<div class="card card-right">
 <figure><a href="/"><img src="/images/pages/o-projektu/IMG_6619.jpg" alt="" loading="lazy"></a></figure>
+<div class="card-text">
 
 ## Kaj je igriva igralnica?
 
@@ -22,3 +24,6 @@ V zavihku [prvi koraki](/prvi-koraki) pa najdete ideje za najmlajše (1 - 3) Za�
 V zavihku [delavnica](/delavnica) pa najdete ideje za izdelavo igrač, iger, didaktičnih materialov in pripomočkov.
 
 Uživajte in ne pozabite na igro.
+
+</div>
+</div>

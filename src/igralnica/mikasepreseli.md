@@ -5,7 +5,10 @@ description: "Nekega dne se je k babici in dedku vselila miška. Kar sama se je 
 thumbnail: /images/igralnica/mikasepreseli/naslov.png
 ---
 
-<figure><img src="/images/igralnica/mikasepreseli/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/mikasepreseli/naslov-54053c.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica –** **Miška se priseli / Tinka Bačič**
 
@@ -79,6 +82,9 @@ Dedek je malo pomišljal, gledal babico in poklapano miško, zmajal z glavo, pot
 
 Miška je obljubila babici in dedku, da bo pridna, in muca je prisegla, da miški ne bo storila nič žalega. Dedka je sprva vseeno malo skrbelo, a ko je videl, kako se babica veseli nove družbe, se je tudi njemu zazdelo, da bo v veliki hiši živahneje in manj samotno, če miška in muca ostaneta. In res sta ostali. Z dedkom in babico še danes živijo skupaj in si krajšajo čas.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kje si je miška uredila svoj dom?
@@ -128,3 +134,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in med seboj poveži miški
 **Opis:**
 
 Z izštevanko izštejemo dva igralca – mačko in miš. Ostali se primejo za roke in naredijo velik krog. Miš stoji v krogu, mačka pa izven njega. Mačka skuša uloviti miš, igralci pa z dviganjem in spuščanjem rok ter s stiskanjem drug ob drugega preprečujejo mački, da bi se vrinila v krog in ujela miš. Ko mačka ujame miš, izberemo drug par za nadaljevanje igre.
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Neke jesenske sobote je v Hudi hosti pristal balon s čajnikom nam
 thumbnail: /images/igralnica/jezsrecagroznovilco/NASLOV.png
 ---
 
-<figure><img src="/images/igralnica/jezsrecagroznovilco/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/jezsrecagroznovilco/NASLOV-a6daac.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica –** **Groznovilca in jež / Jana Bauer**
 
@@ -113,6 +116,9 @@ Jež je odhitel domov po skledo in kuhalnico. Najbolje, da povabim še sovo in m
 
 »Kakšen dan!« si je rekla groznovilca in sedla na štor. Zastrmela se je v črn kupček pred seboj. »Glej no, čarobna mivka!« Nagajivo se je nasmehnila. »Le kaj bi se zgodilo, če bi je majhen ščepec dodala v robidovo pogačo?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je rada počela Groznovilca?
@@ -166,7 +172,7 @@ Nariši kako po tvoje izgleda Groznovilica? Tokrat uporabi flomastre, da jo nari
 
 - izdelane ježke zložimo v vrsto in zapojemo "Ježek teka teka in se kotali, jabolke in hruške nabadati hiti".
 
-<div class="gallery"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140056.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140215.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140248.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_142359.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140056.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140215.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_140248.jpg" alt="" loading="lazy"><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201030_142359.jpg" alt="" loading="lazy"></div>
 
 #### **Vaje za grafomotoriko**
 
@@ -174,8 +180,20 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži sledi črticam
 
 <p class="button"><a href="/s/sledi_crtam_jez_jesen.pdf">Vaja</a></p>
 
+<div class="row">
+<div class="col" style="--span:3">
+
 #### **Igra METANJE STORŽEV**
 
 Storže pobarvajte na 3 različne barve. Vzemite 3 posode ter jih pobarvajte na takšne barve kot so storži. Cilj igre je, da z določene razdalje (razdaljo prilagodite glede na starost igralcev) zadenete posodo enake barve kot storž.
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/jezsrecagroznovilco/IMG_20201101_173135.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
+
+</div>
+</div>

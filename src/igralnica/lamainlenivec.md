@@ -5,7 +5,10 @@ description: "Nekoč se je v živalskem vrtu lama zaljubila v lenivca.  »Le-le-
 thumbnail: /images/igralnica/lamainlenivec/naslov.png
 ---
 
-<figure><img src="/images/igralnica/lamainlenivec/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/lamainlenivec/naslov-1c1154.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Lama in lenivec / Nina Mav Hrovat**
 
@@ -73,6 +76,9 @@ Zjutraj sta lev in lisica prišla mimo in zagledala zaljubljenca.
 
 Kakor koli je že bilo videti, lenivec in lama sta bila še dolgo zaljubljena. Nikoli se nista skregala, saj sta bila le redko oba hkrati budna.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kakšne barve je bila lama, ko se je zaljubila v lenivca?
@@ -90,7 +96,7 @@ Ali si vedel, da imajo v Ljubljanskem živalskem vrtu divje sorodnike lam in alp
 
 #### **Ustvarjajte - Pokaži čarovnijo nekomu, ki ga imaš rad**
 
-<div class="gallery"><img src="/images/igralnica/lamainlenivec/received_398744937749124.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_578379123103123.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_264952544691146.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_879611995844421.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/lamainlenivec/received_398744937749124.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_578379123103123.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_264952544691146.jpg" alt="" loading="lazy"><img src="/images/igralnica/lamainlenivec/received_879611995844421.jpg" alt="" loading="lazy"></div>
 
 **Pripomočki:**
 
@@ -121,3 +127,6 @@ Sedite v krogu in si s stiskom roke pošljite pozdrav. Naslednji krog lahko pred
 **KOGA POGREŠAMO**
 
 Prosto se sprehajate po prostoru. Ob določenem znaku zamižite in počepnite. Vodja igre (ki ne miži :) ) Izbere enega člana družine, ki ga pokrije z rjuho. Na ponovni znak vsi odprite oči in poskušajte ugotoviti, kdo je pod rjuho.
+
+</div>
+</div>

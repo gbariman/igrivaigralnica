@@ -5,7 +5,10 @@ description: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar
 thumbnail: /images/igralnica/jureinprijateljstvo/1.png
 ---
 
-<figure><img src="/images/igralnica/jureinprijateljstvo/1.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/jureinprijateljstvo/1-0c1872.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Maček Jure in prijatelji: Prijateljstvo / Sebastijan Pregelj**
 
@@ -59,6 +62,9 @@ Za lažjo predstavo povem, da sem bele barve, le rep in levo uho imam črno. Rad
 
 »Ta je pa dobra,« se je Brane obliznil. »Jaz sem se pa že spraševal, kje so kolački.«
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime mucku in kako kužku?
@@ -80,7 +86,7 @@ Nariši mucka Jureta in kužka Braneta kako jesta piškote.
 
 #### **Izdelaj - Boben ropotuljico**
 
-<div class="gallery"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093700.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093739.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093827.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093834.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093700.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093739.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093827.jpg" alt="" loading="lazy"><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093834.jpg" alt="" loading="lazy"></div>
 
 <figure><img src="/images/igralnica/jureinprijateljstvo/IMG_20200717_093922.jpg" alt="" loading="lazy"></figure>
 
@@ -105,3 +111,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in pomagajte kužku, da
 POTOVANJE ELEKTRIKE
 
 Družina se drži v krogu za roke. Prvi stisne dlan svojemu sosedu, kot da pošlje elektriko, ki gre po telesu do naslednjega, in tako naprej. Ko pride do prvega, jo ta poda nazaj v nasprotno smer. Lahko pa menjamo smer že prej ali podajajo v obe smeri.
+
+</div>
+</div>

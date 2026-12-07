@@ -5,7 +5,10 @@ description: "Na močvirnatem delu travnika, ki so mu rekli Blatno, je živela g
 thumbnail: /images/igralnica/rogacevazmaga/naslov.png
 ---
 
-<figure><img src="/images/igralnica/rogacevazmaga/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/rogacevazmaga/naslov-5c8b2a.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Rogačeva zmaga / Nina Mav Hrovat**
 
@@ -65,6 +68,9 @@ Kmalu so bili vsi stolpi spet samo kupčki kamenja in žužki so imeli vsak svoj
 
 »Uh,« si je nazadnje rekel, »morda nimam najboljšega kupčka, ampak imam prijatelje in to je tisočkrat boljše.«
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako se je imenoval močvirnat del travnika, kjer so živele žuželke?
@@ -77,9 +83,18 @@ Kmalu so bili vsi stolpi spet samo kupčki kamenja in žužki so imeli vsak svoj
 
 Poznate rogača? Raziskujte in si pomagajte s spodnjo povezavo.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <p class="button"><a href="https://www.zdravgozd.si/prirocnik/zapis.aspx?idso=441">O rogaču</a></p>
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="http://www.zverce.si/ste-videli-rogaca">Še več o informacij o rogaču</a></p>
+
+</div>
+</div>
 
 #### **Ustvarjajte - Barvanje kamnov**
 
@@ -104,6 +119,9 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in dokončajte žuželk
 
 <p class="button"><a href="/s/do-konca-narii-uelko-2.pdf">Prenesi še eno žuželko</a></p>
 
+<div class="row">
+<div class="col" style="--span:3">
+
 #### **Igra - TRI V VRSTO**
 
 **Pripomočki:**
@@ -113,7 +131,13 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in dokončajte žuželk
 - Flomaster
 - Akrilne barve
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/rogacevazmaga/IMG_20200508_072246.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 **Navodila V DVEH KORAKIH:**
 
@@ -124,3 +148,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in dokončajte žuželk
 **Navodila za igro:**
 
 Dogovorite se, kdo bo igral s katerimi kamenčki. Igralca nato izmenično postavljata svoje kamenčke (križce in krogce) na igralno površino. Cilj igre je sestaviti zaporedje treh istih znakov – tri v vrsto. (vodoravno, navpično, diagonalno), pri tem pa ovirati soigralca, da mu to ne uspe. Zmagovalec je tisti, ki prvi postavi tri svoje znake v vrsto. Če to ne uspe nobenemu izmed igralcev je igra izenačena.
+
+</div>
+</div>

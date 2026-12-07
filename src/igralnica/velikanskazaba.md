@@ -5,7 +5,10 @@ description: "V veliki mlaki je živela majhna žaba. Nekega dne se je odločila
 thumbnail: /images/igralnica/velikanskazaba/naslov.png
 ---
 
-<figure><img src="/images/igralnica/velikanskazaba/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/velikanskazaba/naslov-6060bd.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Kot hiša velika žaba / Ana Duša**
 
@@ -38,6 +41,9 @@ Meščani so bili tako navdušeni nad gromozansko obiskovalko, da so ji dali sre
 #### **Raziskujte**
 
 Imate tudi vi v svojem mestu postavljen spomenik, ki je postavljen v čast in spomin kakšni osebi. Poskusite se spomniti vseh, ki jih imate.
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Ustvarjajte - Igra - žabica lovi**
 
@@ -79,6 +85,9 @@ Z žabo se igrate tako, da jo držite v roki in zanihate tako da gumb poleti v z
 Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko začne.
 
 <p class="button"><a href="/s/obkroi.pdf">Prenesi vajo</a></p>
+
+</div>
+</div>
 
 #### **Aktivna igra**
 

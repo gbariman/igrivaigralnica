@@ -5,7 +5,10 @@ description: "»Ups!« je rekel Igor, ko mu je na kožušček kanila kapljica sm
 thumbnail: /images/igralnica/cokoladnidan/naslov.png
 ---
 
-<figure><img src="/images/igralnica/cokoladnidan/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/cokoladnidan/naslov-7b3012.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Ups in čokoladni dan /Gaja Kos**
 
@@ -64,6 +67,9 @@ Pa je bila res nesreča? Niti ne!
 Ko je Igor nehal jesti čokolado, se je njegov kožušček obarval nazaj v svetlo rjavega. Ker pa mu je od rojstnega dne ostal cel kup temno rjavih dobrot, je spet povabil bližnje in daljne sosede – na čokoladni dan! Najprej jih je bilo malo sram, ko so segali po lastnih darilih, ampak ko so videli, kako vesel je bil Igor darilc, ki so mu jih prinesli zdaj, ko so vedeli, kaj mu je všeč, jim je čokolada spet teknila. Kako je že rekel prašiček: »A je sploh kdo, ki ne mara čokolade?!« Ta večer se je mlaskalo, cmokalo in oblizovalo! Le izpod borovca je bilo slišati nekaj drugega:
 
 »Ups!« je rekel Igor, ko mu je na kožušček kanila kapljica smole. In to skoraj tik zatem, ko si ga je na čast veselemu dogodku natančno pokrtačil!
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -128,3 +134,6 @@ Pred začetkom izberemo obroče štirih barv (obroče lahko nadomestimo s papirj
 4. BELI OBROČ/PAPIR/BLAZINA/ŽOGA – NISEM ŠE POSKUSIL
 
 Člane družine vodja sprašuje po določeni hrani in pijači – člani družine se razporedijo v tisto bazo, ki za njih velja.
+
+</div>
+</div>

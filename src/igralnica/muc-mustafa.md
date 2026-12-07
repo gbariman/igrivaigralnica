@@ -5,7 +5,10 @@ description: "»No, pa sva ostala sama!« je rekla teta Pia mačku Mustafi. Preo
 thumbnail: /images/igralnica/muc-mustafa/mucmustafa.png
 ---
 
-<figure><img src="/images/igralnica/muc-mustafa/mucmustafa.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/muc-mustafa/mucmustafa-58d8ee.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – O mačku, ki je rasel od žalosti  / Bina Štampe Žmavc**
 
@@ -39,6 +42,9 @@ Naštejte vsa čustva, ki se jih spomnite nato pa v slovarju čustev poglejte ka
 
 <p class="button"><a href="https://www.psihoterapija-ordinacija.si/osebnost-in-odnosi/slovar-custev">Slovar čustev</a></p>
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Ustvarjajte - barvanje kamenčkov**
 
 <figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/muc-mustafa/kamen-ki.jpg" alt="" loading="lazy"></a></figure>
@@ -67,13 +73,34 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in risanje se lahko za�
 
 Poslušajte vse 4 skladbe. Katera skladba vas spominja na žalost, katera na  veselje, ob kateri občutite strah in katera daje občutek jeze. Ob glasbi prosto zaplešete. Opazujte ali se bo ples glede na skladbo razlikoval?
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <div class="video"><iframe src="https://www.youtube.com/embed/EiZzpRME_DY" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+</div>
+<div class="col" style="--span:3">
 
 <div class="video"><iframe src="https://www.youtube.com/embed/kZkoW1Ta3ew" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:3">
+
 <div class="video"><iframe src="https://www.youtube.com/embed/rrVDATvUitA" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
+</div>
+<div class="col" style="--span:3">
+
 <div class="video"><iframe src="https://www.youtube.com/embed/t3217H8JppI" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+</div>
+</div>
+
+</div>
+</div>
 
 #### **Igra za sprostitev - stisk roke**
 

@@ -5,7 +5,10 @@ description: "»Kdaj bo že nehalo deževati!« se je jezila veverica Ernestina.
 thumbnail: /images/igralnica/drzimoskupaj/naslov.png
 ---
 
-<figure><img src="/images/igralnica/drzimoskupaj/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/drzimoskupaj/naslov-7a9af3.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Držimo skupaj / Cvetka Sokolov**
 
@@ -97,6 +100,9 @@ In ker vemo, da kdor čaka, dočaka, se je lepega dne v gozd vrnila pomlad. Ko j
 
 Tudi mene so povabili. Jesti so mi dali borovnice z bukovega lista in piti roso iz želodove kapice – še danes imam moker jezik!
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime vevericama? In kako ptičku brglezu?
@@ -146,3 +152,6 @@ ZAPOMNI SI
 Na tla postavite različne pripomočke, jih naključno razporedite in otroku svetujete, naj si jih dobro ogleda. Ko si jih je dobro ogledal, naj si pokrije oči ali se obrne stran. Medtem jih premešajte, da nastane novo zaporedje. Otrok naj poskuša ugotoviti spremembe in predmete postaviti v kombinacijo, ko si jo je zapomnil.
 
 <figure><img src="/images/igralnica/drzimoskupaj/igra.png" alt="" loading="lazy"></figure>
+
+</div>
+</div>

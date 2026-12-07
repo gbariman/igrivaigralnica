@@ -5,7 +5,10 @@ description: "Komaj je sonce vzšlo nad jaso, že so ga zagrnili temni oblaki. V
 thumbnail: /images/igralnica/deznik/naslov-deznik.png
 ---
 
-<figure><img src="/images/igralnica/deznik/naslov-deznik.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/deznik/naslov-deznik-1c9e30.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Prav poseben dežnik / Tomo Kočar**
 
@@ -69,6 +72,9 @@ Ježek, zajček in veveriček so nekaj časa zamišljeno majali z glavami.
 
 »Same dobre ideje,« je bil spet zadovoljen Storžek. »Le kaj bi brez dežnika!
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Komu je svoj dežnik posodil veveriček?
@@ -128,3 +134,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in sledi črticam.
 Za igro potrebujete malo več prostora in predmete (miza, stole) pod katere se lahko igralci skrijejo.
 
 Igralci prosto tečejo po prostoru. Na znak “dež” se morajo vsi hitro skriti pod mizo, stol ali kam drugam, da se zavarujejo pred dežjem. Na znak “sonce” pa gredo zopet lahko na prosto in tečejo po prostoru.
+
+</div>
+</div>

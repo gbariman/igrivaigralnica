@@ -5,7 +5,10 @@ description: "Tisto leto je zapadlo veliko snega. Toliko, da ga je bilo treba od
 thumbnail: /images/igralnica/zaljubljenasnezaka/naslov-sne-ak.png
 ---
 
-<figure><img src="/images/igralnica/zaljubljenasnezaka/naslov-sne-ak.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/zaljubljenasnezaka/naslov-sne-ak-fad93c.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Zaljubljena snežaka / Žiga X Gombač**
 
@@ -48,6 +51,9 @@ Ko pa je prišla pomlad, sta neke noči skrivnostno izginila. Otroci so se spra�
 - Kam misliš, da sta spomladi izginila snežaka?
 - Si ti že kdaj naredil sneženega moža?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Ali veš kaj je sneg in kako nastane? Raziskuj in si pomagaj s spodnjo povezavo.
@@ -88,3 +94,6 @@ Pojdite ven in si podajajte prave kepe iz snega.
 **Če zunaj ni snega**
 
 Kepo izdelate iz papirja – tako da zmečkate A4 list papirja v kepo. Kepo si nato podajate na različne načine (od blizu, od daleč, pod nogami, v miže, v sede...).
+
+</div>
+</div>

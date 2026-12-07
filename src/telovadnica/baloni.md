@@ -5,11 +5,13 @@ description: ""
 thumbnail: /images/telovadnica/baloni/NASLOV.png
 ---
 
-<figure><img src="/images/telovadnica/baloni/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/telovadnica/baloni/NASLOV-72c11e.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/baloni/pjimage-14.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Ogrevanje: **Ogrevanje z balonom**
 
@@ -31,7 +33,12 @@ thumbnail: /images/telovadnica/baloni/NASLOV.png
 
 6. Balon postavite na tla in naredimo pet krogov okoli njega nato pa še pet v drugo smer.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/baloni/pjimage-16.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **PAZI, DA SE NE DOTAKNE TAL**
 
@@ -43,7 +50,12 @@ thumbnail: /images/telovadnica/baloni/NASLOV.png
 
 Cilj igre je, da balon, preden pade na tla, čim večkrat odbijete (vendar ga ne sme en igralec odbiti dvakrat zapored). S starejšimi otroki lahko štejete tudi koliko odbojev ste naredili predno vam je padel na tla.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/baloni/pjimage-15.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **PREMAGAJ POLIGON Z BALONOM**
 
@@ -63,7 +75,15 @@ Stožce ali druge predmete postavimo v kolona na razdalji približno 2 metra. Na
 
 - balon držimo z gležnji
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/baloni/pjimage-17.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **PODAJ MI**
 
@@ -87,7 +107,15 @@ Balon si igralci podajajo na različne načine. Podajamo si ga:
 
 - pod nogami
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/baloni/pjimage-18.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **BODI PREVIDEN**
 
@@ -99,3 +127,9 @@ Balon si igralci podajajo na različne načine. Podajamo si ga:
 **Opis:**
 
 Od točke A do točke B (označiš z dvema predmetoma) se sprehodiš tako, da imaš balon na glavi, na hrbtu, na trebuščku. Pri tej spretnostni hoji ti balon ne sme pasti na tla.
+
+</div>
+</div>
+
+</div>
+</div>

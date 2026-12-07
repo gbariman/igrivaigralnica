@@ -5,7 +5,10 @@ description: "Jutra so bila hladna, listja na drevju skoraj ni bilo več. Na vej
 thumbnail: /images/igralnica/zimskepocitnice/naslov.png
 ---
 
-<figure><img src="/images/igralnica/zimskepocitnice/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/zimskepocitnice/naslov-c6d5e1.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Ojej, počitnice!/Tomo Kočar**
 
@@ -74,6 +77,9 @@ Zato so imeli naslednji dan športni dan, namenjen le sankanju, drsanju in kepan
 - Kaj pa so se igrali po tem ko so okrasili jelko?
 - Se ti tudi kdaj igraš pouk? Kako pouk izgleda pri tebi?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Ali veš zakaj se pozimi ptice selijo? Raziskuj in si pomagaj s spodnjo povezavo.
@@ -122,7 +128,10 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in med seboj poveži kose o
 
 Pojdite ven in se igrajte na snegu :)
 
----
+</div>
+</div>
+
+<hr>
 
 #### **PRIPOROČAM**
 

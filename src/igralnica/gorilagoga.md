@@ -5,7 +5,10 @@ description: "Nekoč je v živalskem vrtu živela gorila Goga. Bila je zelo nesr
 thumbnail: /images/igralnica/gorilagoga/naslov.png
 ---
 
-<figure><img src="/images/igralnica/gorilagoga/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/gorilagoga/naslov-bed7c6.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Glasbenica Goga / Nina Mav Hrovat**
 
@@ -99,6 +102,9 @@ Kmalu so se vsi v živalskem vrtu smejali z Gogo: »Ge-ge-ge!«
 
 Bili so veseli kot še nikoli.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Zakaj je bila gorila Goga žalostna ?
@@ -156,3 +162,6 @@ Pred začetkom pripravimo listke (pdf predloga), na katerih so narisane živali.
 <p class="button"><a href="/s/pantomima-1.pdf">Živali 1 (lažja različica)</a></p>
 
 <p class="button"><a href="/s/pantomima-2.pdf">Živali 2 (težja različica)</a></p>
+
+</div>
+</div>

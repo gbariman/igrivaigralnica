@@ -5,7 +5,10 @@ description: "Nekega zasneženega zimskega dne se je v ptičjo hišico pred Laur
 thumbnail: /images/igralnica/cvetnavila/naslov.png
 ---
 
-<figure><img src="/images/igralnica/cvetnavila/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/cvetnavila/naslov-5f9941.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Cvetna vila v vrtcu / Tinka Bačič**
 
@@ -63,6 +66,9 @@ Vsem je bilo kar malo tesno pri srcu, ko so se morali posloviti. Še posebej te�
 
 Mala cvetna vila je skozi lino v gnezdilnici še zadnjič pomahala otrokom v slovo, potem je udobno legla med cofke, krpice in blazinice ter zaprla oči. »Prav gotovo nobena cvetna vila nima tako sodobnega zimskega domka kot jaz!« je še pomislila in potonila v globok zimski spanec.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kakšne so cvetne vile? Kaj je njihova naloga?
@@ -114,3 +120,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži cvetno vilo s cv
 #### **Igra za celo družino - ZIMSKO SPANJE**
 
 Vsak igralec postane eno žival, ki ponoči prezimi (kača, jež, netopir...) in si izbere prostorček v prostoru, kjer bo imel »zimsko spanje«. Na klic »Pomlad« se vse živali prebudijo in se hkrati začnejo gibati po prostoru. Ko zakličemo: »Zimsko spanje«, gredo vsi igralci v svoje domove.
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Filip je bil preudaren in milosten, le nekoliko svojeglav kralj.  
 thumbnail: /images/igralnica/ure/naslov.png
 ---
 
-<figure><img src="/images/igralnica/ure/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/ure/naslov-a7cd33.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Kralj, ki se je delal gluhega / Damjana Kenda Hussu**
 
@@ -77,6 +80,9 @@ Iznajdljivemu dečku je z veseljem izročil sto zlatnikov in ga za nameček še 
 
 Sladkemu jutranjemu spanju pa se vendarle ni odrekel – sprejeme je prestavil na popoldanski čas.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj pomen, biti gluh?
@@ -123,3 +129,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in pomagaj kralju, da p
 #### **PANTOMIMA**
 
 V vrečico pripravimo listke, na katere narišemo različne predmete. Vsak izmed članov družine iz vrečice potegne svoj listek, ga odvije, pogleda kaj je na njem narisano in poskusi čim bolj nazorno pokazati predmet na sliki. Ostali člani poskušajo uganiti kaj kaže njihov član.
+
+</div>
+</div>

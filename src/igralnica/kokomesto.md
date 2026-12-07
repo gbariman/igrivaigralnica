@@ -5,9 +5,16 @@ description: "Le kaj vse se zgodi Koko Dajsi v mestu?"
 thumbnail: /images/igralnica/kokomesto/rect7322.png
 ---
 
-<figure><img src="/images/igralnica/kokomesto/rect7322.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/kokomesto/rect7322-b899f4.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="center">
 
 **Kartonka Koko mesto avtorice Maše Ogrizek in ilustratorja Miha Hančiča je idealna za mlajše otroke.**
+
+</div>
 
 Ima trde platnice in čudovite ilustracije. Otrok bo v knjigi spoznaval življenje v mestu, iskal predmete ter opazoval dogajanje v različnih situacijah. Ob tem se lahko pogovarja z odraslim ali pa sam opisuje kaj opaža.
 
@@ -15,9 +22,13 @@ Ilustrator Miha Hančič je zares dobro opravil svoje delo, saj so ilustracije z
 
 Knjiga je odlična za opazovanja in koncentracijo.
 
+<div class="center">
+
 **Knjigo je izdaja Založba Miš in je na voljo na:** <https://www.miszalozba.com/knjige/koko-mesto/>
 
 **Igralnica je nastala po navdihu knjige Koko mesto. Predstavlja vam veliko možnosti za ustvarjanje, raziskovanje, učenje in igro.**
+
+</div>
 
 <p class="button"><a href="https://www.miszalozba.com/knjige/koko-mesto/">Hop v spletno trgovino Miš založbe</a></p>
 
@@ -82,6 +93,9 @@ Knjiga je odlična za opazovanja in koncentracijo.
 - Kakšno nalogo ima reševalec iz vode?
 
 - Kaj pa ti najrajši počneš na bazenu?
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Raziskujte**
 
@@ -154,3 +168,6 @@ Prenesite ter natisnite pdf in barvanje se lahko začne.
 <figure><img src="/images/igralnica/kokomesto/pobarv.png" alt="" loading="lazy"></figure>
 
 <p class="button"><a href="/s/pobarvaj-mesto.pdf">Pobarvaj mesto</a></p>
+
+</div>
+</div>

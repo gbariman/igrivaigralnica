@@ -3,3 +3,4 @@ _site/
 .DS_Store
 .claude/
 migration-report.json
+.migration/

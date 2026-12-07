@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/metulji/NASLOV.png
 
 <figure><img src="/images/igralnica/metulji/NASLOV.jpg" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Od tukaj do tam in nazaj / Nataša Konc Lorenzutti**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/od-tukaj-do-tam-nazaj> ali pa jo preberete spodaj.
@@ -24,6 +27,9 @@ Viola strmi za njimi, dokler ji zadnja krilca ne izginejo spred oči. Zelo je vz
 Viola zbegano spusti roke v naročje. Pogleda gor, da bi se umirila, da bi razmislila, da bi se dobro zbrala. Toda njen pogled obvisi v praznini. Klavir je popolnoma brez barve, skoraj prozoren, vendar ničesar ne prepušča. Stene so brez barve, okenski okvir tudi in zunaj – tam ni ničesar, vse prazno. Violo postane tako strah, da zaječi od groze. Je to konec sveta? Konec vsega? Veselja in žalosti? Dneva, noči, letnih časov? Konec glasbe? V obupu udari po brezbarvni klaviaturi. Melodija je povsem razglašena. Viola pa vztraja, išče najtemnejše tone, tiste, ki govorijo o razdejanju, begu, izgubi, črne, črne, čisto črne. Vedno manj tesnobno ji je pri srcu, ves svoj nemir prelije v črno melodijo, ves svoj neizmerni strah. Od tukaj do tam in nazaj. Igra in igra, mogočni, temni toni jo preplavijo. Igra s strastjo obupa in upanja, teme in luči; njena melodija sploh ni več razglašena, vedno lepše zveni, malo strašno in temno, ampak lepo.
 
 Tudi strašne stvari je treba povedati, pomisli, tudi temne zgodbe so lepe. Vedno bolj umirjeno ji plujejo prsti po klaviaturi, vedno manj črna je melodija, začnejo se ji pridruževati najprej sivi, potem vijolični, modri, temno zeleni in temno rdeči toni. Violini prsti postanejo počasnejši, kot da bi plesali angleški valček, srčni utrip sledi njihovemu ritmu … In soba se nenadoma zatemni. Viola se ozre proti oknu. Prekrila ga je temna senca. Oh, prav nič se ne bojim, si reče v mislih. Samo metulji so se vrnili.
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -61,11 +67,18 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 
 <p class="button"><a href="/s/sledi-rticam.pdf">Prenesi vajo</a></p>
 
----
+</div>
+</div>
+
+<hr>
 
 <figure><a href="https://www.mohorjeva.org/bonilla-rocio/kaksne-barve-je-poljubcek"><img src="/images/igralnica/metulji/Kak-ne-barve-je-poljub-ek.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <https://www.mohorjeva.org/bonilla-rocio/kaksne-barve-je-poljubcek>
+
+</div>
 
 #### Priporočam - knjiga KAKŠNE BARVE JE POLJUBČEK (Bonilla Rocio)
 

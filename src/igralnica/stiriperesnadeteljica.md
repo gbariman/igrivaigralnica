@@ -5,7 +5,10 @@ description: "Pri Zajčevih na robu Globokega gozda so se skotili štirje zajčk
 thumbnail: /images/igralnica/stiriperesnadeteljica/naslov.png
 ---
 
-<figure><img src="/images/igralnica/stiriperesnadeteljica/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/stiriperesnadeteljica/naslov-c2de46.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Štiriperesne deteljice / Damjana Kenda Hussu**
 
@@ -81,6 +84,9 @@ Mali Maks je z navdušenjem začel jesti dvoperesne deteljice. Potem pa tudi tri
 
 Ostal pa je poseben zajček. Najmanjši od vseh. Maks Mali pač.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime štirim majhnim zajčkom?
@@ -89,11 +95,20 @@ Ostal pa je poseben zajček. Najmanjši od vseh. Maks Mali pač.
 - Kaj je jedel Veliki Maks?
 - Kakšen nasvet je dala zdravilka Sova?
 
+<div class="row">
+<div class="col" style="--span:3">
+
 #### **Raziskujte**
 
 Preiščite stare knjige, mogoče najdete v njih štiriperesno deteljico, ki jo je nekdo shranil za srečo.
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/stiriperesnadeteljica/IMG_20200418_095258.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 #### **Ustvarjajte - Štiriperesna deteljica iz tulcev**
 
@@ -126,3 +141,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in sledi črticam v spi
 Po prostoru razporedimo 4 različne deteljice (pdf predloga spodaj - prenesite si datoteko na svoj računalnik, natisnite pdf in izrežite deteljice) za vsakega člana, ki se igra to igro. Člani družine prosto tekajo po prostoru. Na naš klic določenega števila listkov v deteljici (2, 3, 4, 5) stečejo kar se da hitro k deteljici istega števila listkov.
 
 <p class="button"><a href="/s/deteljica.pdf">Deteljice</a></p>
+
+</div>
+</div>

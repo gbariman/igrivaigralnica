@@ -5,7 +5,10 @@ description: "Veverica Čopka in lastovka Zofka sta najboljši prijateljici. Sko
 thumbnail: /images/igralnica/vevericacopka/nas4.png
 ---
 
-<figure><img src="/images/igralnica/vevericacopka/nas4.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/vevericacopka/nas4-fd7c66.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Čopka in Zofka, najboljši prijateljici / Tomo Kočar**
 
@@ -85,6 +88,9 @@ Nedolgo nazaj je podobno misel delila z lastovko Zofko, prijateljico, ki je bila
 
 Živalici sta zamišljeno obsedeli. Vprašanje se je zdelo ravno prav težko za še eno palačinko z lešnikovo kremo. Morda celo za dve!
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kdo sta bili najboljši prijateljici?
@@ -110,17 +116,35 @@ Narišite Veverico Čopko, Lastovico Zofko in miško kako grizljajo lešnikove p
 
 #### **Ustvarite drugo polovico slike**
 
-<div class="gallery"><img src="/images/igralnica/vevericacopka/LIST-3.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/LIST-11.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/LIST-2.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/DREVO.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/vevericacopka/LIST-3.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/LIST-11.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/LIST-2.jpg" alt="" loading="lazy"><img src="/images/igralnica/vevericacopka/DREVO.jpg" alt="" loading="lazy"></div>
 
 Prenesite si PDF predlogo, jo natisnite ter dokončajte sliko.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/drevo.png">Drevo</a></p>
+
+</div>
+<div class="col" style="--span:3">
 
 <p class="button"><a href="/s/list.png">List 1</a></p>
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/list-2.png">List 2</a></p>
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/list-3.png">list 3</a></p>
+
+</div>
+</div>
 
 #### **Labirint - Pomagaj veverici do želoda**
 
@@ -133,3 +157,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 PRENAŠANJE – PODAJANJE PAPIRNATEGA ROBČKA/ČASOPISNEGA PAPIRJA
 
 Igra lahko poteka v parih ali pa se jo igra cela družina. Člani družine prenašajo robček ali kos časopisnega papirja na glavi ali hrbtu. Če jim pade, ga lahko poberejo brez uporabe rok. Igra naj bo zanimiva in ne tekmovalna.
+
+</div>
+</div>

@@ -5,6 +5,9 @@ description: "Igra tri v vrsto, ki si jo lahko izdelaš doma"
 thumbnail: /images/delavnica/trivvrsto/1.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## TRI V VRSTO IZ KAMENČKOV IN BLAGA
 
 **SREDSTVA:**
@@ -16,7 +19,7 @@ thumbnail: /images/delavnica/trivvrsto/1.png
 - čopič
 - alkoholni flomastre
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -24,10 +27,16 @@ thumbnail: /images/delavnica/trivvrsto/1.png
 2. Blago narežite v obliki kvadrata velikosti: 25cm x 25cm.
 3. Na blago s flomastrom nariši mrežo (dve navpični in dve vodoravni črti).
 
----
+<hr>
 
 **CILJI IGRE/IGRAČE:**
 
 Dogovorite se, kdo bo igral s katerimi kamenčki. Igralca nato izmenično postavljata svoje kamenčke (križce in krogce) na igralno površino. Cilj igre je sestaviti zaporedje treh istih znakov – tri v vrsto. (vodoravno, navpično, diagonalno), pri tem pa ovirati soigralca, da mu to ne uspe. Zmagovalec je tisti, ki prvi postavi tri svoje znake v vrsto. Če to ne uspe nobenemu izmed igralcev je igra izenačena.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/delavnica/trivvrsto/IMG_20201230_184906.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

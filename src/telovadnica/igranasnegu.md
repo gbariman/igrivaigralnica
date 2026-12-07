@@ -5,27 +5,48 @@ description: ""
 thumbnail: /images/telovadnica/igranasnegu/IMG_20211212_114541.jpg
 ---
 
-<figure><img src="/images/telovadnica/igranasnegu/IMG_20211212_114541.jpg" alt="" loading="lazy"></figure>
+<figure><img src="/images/telovadnica/igranasnegu/IMG_20211212_114541-56b2a4.jpg" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-27.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **LOVLJENJE**
 
 Z izštevanko izberete lovca. Ta lovi s pomočjo snežne kepe. Tisti, ki ga s kepo zadane je naslednji lovec. Tako lovec kot tudi ostali igralci lahko prosto tečejo po snegu.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-26.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **HOJA PO STOPINJAH**
 
 To igro se boste najlažje igrali na svežem snegu. Določimo igralca, ki bo vodja igre. On hodi prvi ostali mu sledijo. Hoditi morajo le po njegovih stopinjah.
 
+</div>
+</div>
+
+</div>
+</div>
+
 #### **TEKMOVANJE V METU KEP**
 
 Določite s katerega mesta boste metali kepe. Zmaga tisti, ki najdlje vrže kepo. Če med seboj tekmujejo otroci različnih starosti lahko starejši mečejo z levo roko (ali z desno, če so levičarji).
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-25.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **OPAZOVANJE SNEŽINK**
 
@@ -37,6 +58,9 @@ Določite s katerega mesta boste metali kepe. Zmaga tisti, ki najdlje vrže kepo
 **Opis:**
 
 Na črn papir lovite snežinke. Zaradi velikega kontrasta se bodo snežinke zelo lepo videle.
+
+</div>
+</div>
 
 #### **SNEŽNI POLIGON**
 
@@ -54,17 +78,27 @@ Postaje, ki jih lahko naredi:
 
 Igralci gredo čez poligon tako, kot ga je postavil vodja igre.
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-24.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **IZDELAJTE SNEŽAKA**
 
 Izdelajte snežaka
 
+</div>
+</div>
+
 #### **SNEŽNA RISBA**
 
 S pomočjo palice rišite v sneg. Ostali igralci morajo ugotoviti kaj ste narisali. Tisti, ki ugane naslednji riše.
 
+<div class="row">
+<div class="col" style="--span:4">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-28.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **NEZNANE STOPINJE**
 
@@ -72,17 +106,36 @@ Iščite stopinje v snegu. Veste od koga so?
 
 Pomagate si lahko z tole simpatično žepno knjižico Lovske zveze Slovenija.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:4">
+
 <figure><img src="/images/telovadnica/igranasnegu/sledi-ivali.jpg" alt="" loading="lazy"></figure>
+
+</div>
+<div class="col" style="--span:4">
 
 <p class="button"><a href="http://franc.prelog.org/Stopinje_zivali/">Povezava do knjižice</a></p>
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-23.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **SANKANJE**
 
 Poiščite bližnji hrib in se s sanmi spustite po snegu.
 
+</div>
+</div>
+
+<div class="card card-right">
 <figure><img src="/images/telovadnica/igranasnegu/pjimage-29.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **VROČA ČOKOLADA**
 
@@ -116,3 +169,6 @@ Po zabavni igri na snegu pa se vedno prileže nekaj toplega. Za vas sem pripravi
 5. Vročo čokolado nalij v skodelice in dodaj sladke penice.
 
 Dober tek in uživajte!
+
+</div>
+</div>

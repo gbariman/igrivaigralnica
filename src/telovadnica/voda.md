@@ -7,9 +7,11 @@ thumbnail: /images/telovadnica/voda/naslov-16.png
 
 <figure><img src="/images/telovadnica/voda/naslov-16.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/voda/pjimage-12.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **POPLAVE**
 
@@ -23,7 +25,12 @@ Igralci prosto tečejo po prostoru. Na znak »poplave« (zakliče vodja igre), m
 
 Različica: Igralec, ki zadnji stopi ali spleza na višji predmet mora narediti 5 poskokov.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/voda/pjimage-14.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **POGASI POŽAR**
 
@@ -40,7 +47,12 @@ Igralci se razdelijo v dve skupini. Skupini tekmujeta med seboj. Cilj igre je, d
 
 Pri postavitvi ovir bodite pozorni na to, da oba »poligona« postavite enaka.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/voda/pjimage-13.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **ZADENI TARČO**
 
@@ -53,7 +65,15 @@ Pri postavitvi ovir bodite pozorni na to, da oba »poligona« postavite enaka.
 
 Napolnite vodne balončke, iz kartona ali lesa pa izdelajte trdno tarčo. Naloga igralcev je, da poskušajo zadeti tarčo in pri tem počiti vodni balonček.
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/voda/pjimage-10.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **PRENESI VODO**
 
@@ -69,7 +89,15 @@ Napolnite vodne balončke, iz kartona ali lesa pa izdelajte trdno tarčo. Naloga
 
 Igralci morajo prenesti določeno količino vode iz bazenčka v vedro. Pomagajo si lahko s cevjo, ki pa ima luknjice. Luknjice naredite, tako, da si morajo igralci med seboj pomagati, (da skupaj na eni cevi zatisnejo vse luknjice, da voda ne pušča).
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/voda/pjimage-11.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **MALI POTAPLJAČ**
 
@@ -82,3 +110,9 @@ Igralci morajo prenesti določeno količino vode iz bazenčka v vedro. Pomagajo 
 **Opis:**
 
 V posodo nalijemo vodo in ji dodamo jedilno barvo. V vodo potopimo različne predmete. Naloga posameznega igralca je, da samo s tipom v vodi poišče predmet, ki ga določi vodja igre.
+
+</div>
+</div>
+
+</div>
+</div>

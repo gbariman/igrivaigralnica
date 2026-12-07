@@ -5,11 +5,13 @@ description: ""
 thumbnail: /images/telovadnica/avtomobili/naslov7.png
 ---
 
-<figure><img src="/images/telovadnica/avtomobili/naslov7.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/telovadnica/avtomobili/naslov7-b46a75.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/avtomobili/BeFunky-collage-2.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **Ogrevanje z volanom**
 
@@ -31,7 +33,12 @@ thumbnail: /images/telovadnica/avtomobili/naslov7.png
 
 6. Obroč vržemo v zrak tako visoko, da ga lahko še ujamemo. Ponovimo desetkrat.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/avtomobili/pjimage.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **Aktivna igra: Pelji in se ustavi**
 
@@ -44,7 +51,12 @@ thumbnail: /images/telovadnica/avtomobili/naslov7.png
 
 Otrok prosto teče po prostoru, na določen znak (v zrak dvignemo določeno barvo papirja) mora narediti določen položaj. Na znak rdeča se mora takoj ustaviti in »zamrzniti« na mestu. Na znak rumena mora počepniti, na znak zelena pa se zopet lahko »pelje« naprej. Ves čas v rokah drži obroč, ki predstavlja njegov volan. Za popestritev lahko dodate tudi hupanje.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/avtomobili/pjimage-1.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **Poligon**
 
@@ -74,9 +86,17 @@ SPOLZKO VOZIŠČE - Vijugaš levo in desno dokler ne prideš do naslednjega znak
 
 POSTAJA ZA PRESKRBO VOZIL Z GORIVI - Bencinska črpalka. Se postaviš na vse štiri in dvigneš eno nogo (da si napolniš tank z gorivom) ter tako prešteješ do deset.
 
+</div>
+</div>
+
 <p class="button"><a href="/s/prometni-znaki.pdf">PROMETNI ZNAKI</a></p>
 
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/avtomobili/BeFunky-collage-3.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **Pelji avtomobilček mimo ovir**
 
@@ -91,7 +111,15 @@ POSTAJA ZA PRESKRBO VOZIL Z GORIVI - Bencinska črpalka. Se postaviš na vse št
 
 Pripravimo cesto z različnimi predmeti. Označimo kje je začetek in kje je konec. Otrok mora samo s pomočjo palice pripeljati avto od začetka do konca. Med vožnjo se ne sme dotakniti nobenih ovir (predmetov).
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/avtomobili/BeFunky-collage-285-29.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **Masaža z avtomobilčkom**
 
@@ -103,3 +131,9 @@ Pripravimo cesto z različnimi predmeti. Označimo kje je začetek in kje je kon
 **Opis:**
 
 Starš se uleže na blazino s hrbtom navzgor. Otrok vozi avtomobilček po hrbtu in ga tako masira. Vlogi se nato zamenjata.
+
+</div>
+</div>
+
+</div>
+</div>

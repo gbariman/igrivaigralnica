@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/pomladnizajcek/naslov.jpg
 
 <figure><img src="/images/igralnica/pomladnizajcek/naslov-e92eb8.jpg" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Pomladni zajček / Joyce Dunbar**
 
 Pravljico je iz knjige z istoimenskim naslovom, ki si jo lahko izposodite v svoji krajevni knjižnici ali pa jo naročite na: <https://www.emka.si/webapp/wcs/stores/servlet/sl/emkasi/pomladni-zajcek-1657279-pr>.
@@ -55,6 +58,9 @@ Veste zakaj imamo letne čase? Odgovor lahko poiščete na spodnjem posnetku.
 
 <div class="video"><iframe src="https://www.youtube.com/embed/57lF41OpaDE" title="Video" loading="lazy" allowfullscreen></iframe></div>
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Ustvarjajte - Zajček iz kolaža**
 
 <figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/pomladnizajcek/ustvarjanje.jpg" alt="" loading="lazy"></a></figure>
@@ -71,7 +77,17 @@ Veste zakaj imamo letne čase? Odgovor lahko poiščete na spodnjem posnetku.
 
 Na papir s svinčnikom narišite zajčka. Nato ga izstrižite ter ga polepite z majhnimi barvnimi listki, ki ste jih predhodno natrgali na majhne koščke.
 
-<figure><img src="/images/igralnica/pomladnizajcek/ustvarjanje-2B--2Botro-25C5-25A1ko.jpg" alt="" loading="lazy"><figcaption>Pustite otroku da sam ustvarja.</figcaption></figure>
+<figure><img src="/images/igralnica/pomladnizajcek/ustvarjanje-2B--2Botro-25C5-25A1ko.jpg" alt="" loading="lazy"></figure>
+
+<div class="caption">
+
+<div class="center">
+
+Pustite otroku da sam ustvarja.
+
+</div>
+
+</div>
 
 #### **Poimenuj letne čase**
 
@@ -82,3 +98,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 #### **Igra za celo družino - poišči svoj par**
 
 Vsak ima eno nogavičko od para, drugo pa skrije nekdo, ki v igri ne sodeluje. Na znak skuša vsak kar najhitreje najti svoj par.
+
+</div>
+</div>

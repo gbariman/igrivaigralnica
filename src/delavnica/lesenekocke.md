@@ -5,6 +5,9 @@ description: "Urejanje po velikosti"
 thumbnail: /images/delavnica/lesenekocke/lesenekocke.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## LESENE KOCKE
 
 **SREDSTVA:**
@@ -13,7 +16,7 @@ thumbnail: /images/delavnica/lesenekocke/lesenekocke.png
 - žaga
 - brusni papir
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -29,7 +32,7 @@ thumbnail: /images/delavnica/lesenekocke/lesenekocke.png
    - kocka 7. - 3x3
 3. Kocke dobro pobrusi z brusnim papirjem.
 
----
+<hr>
 
 **CILJI IGRE/IGRAČE:**
 
@@ -37,4 +40,10 @@ Otrok izbere eno izmed kock in jo postavi pred seboj. Nato izbere naslednjo kock
 
 Namesto lesenih kock lahko uporabiš tudi škatle.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/delavnica/lesenekocke/IMG_20201230_183729.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

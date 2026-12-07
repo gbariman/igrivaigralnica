@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/pisanapticica/NASLOV.jpg
 
 <figure><img src="/images/igralnica/pisanapticica/NASLOV-2B.jpg" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Pisana ptičica /Sebastijan Pregelj**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/pisana-pticica> ali pa jo preberete spodaj.
@@ -32,6 +35,9 @@ Ljudje, ki so hodili mimo, so se ustavljali in prisluhnili petju. »Kako čudovi
 - Kako misliš, da so se počutile ptice, ko so videli, kaj vse jim je pustila papiga?
 - Ti vedno pomagaš?
 - Se tudi ti kdaj po nepotrebnem jeziš?
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Raziskujte**
 
@@ -72,3 +78,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in štetje se lahko za�
 #### Igrajte se igro, ki smo jo že skoraj pozabili - Gnilo jajce
 
 Razporejeni ste v krogu, tako da čepite oddaljeni drug od drugega vsaj 0.5 m. Določite lovca, ki v rokah skrivno drži gnilo jajce (rutko) in hodi okoli kroga. Med hojo prepeva: »Gnilo jajce jaz imam, pa nikomur ga ne dam. Kanglica, kanglica vodo drži, kdor se ozira po hrbtu dobi.« Tisti, ki so v krogu, se ne smejo ozirati, lahko le z rokami pretipajo, ali je kaj za njihovim hrbtom. Lovec položi gnilo jajce kateremukoli otroku za hrbet na tla. Takoj ko ta ugotovi, da ima gnilo jajce, steče za lovcem v smeri urinega kazalca in ga skuša ujeti. Lovec mora čim hitreje preteči krog in počepniti na mesto, kjer je čepel otrok z gnilim jajcem. Če je lovec ujet, mora teči še en krog okoli skupine in je nato naslednji na vrsti.
+
+</div>
+</div>

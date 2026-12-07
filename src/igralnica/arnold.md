@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/arnold/NASLOV.png
 
 <figure><img src="/images/igralnica/arnold/NASLOV.png" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Mravljinček potepinček / Damjana Kenda Hussu**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/mravljincek-potepincek> ali pa jo preberete spodaj.
@@ -71,6 +74,9 @@ Dobro končalo!? Pravzaprav se je šele začelo tisto najboljše!
 
 Arnolda je kraljica odlikovala z zlato medaljo velike črne mravlje za posebne zasluge in mu ponudila imenitno službo na dvoru. Medaljo je sprejel, službo pa vljudno in hvaležno zavrnil. Ob svoji dogodivščini je namreč dobil odlično zamisel. Kraljici je predlagal, da bi ustanovil in vodil enoto za raziskovanje in opazovanje. To je bila v mravljišču čisto nova služba, toda kraljica je menila, da velja poskusiti. Kmalu se je pokazalo, da je raziskovanje in opazovanje za kraljestvo zelo uspešno in koristno. Z Arnoldom so sprva delali njegovi prijatelji, potem pa tudi drugi črni mravljinčki, ki so bili po duši prav taki radovedni potepini in pogumni pustolovci.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je to prag? Imate doma hišni prag?
@@ -113,7 +119,10 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in poimenuj žuželke n
 
 En član družine zapusti prostor. Ostali se dogovorijo, kdo bo šef in bo skrivoma vodil ostale, ki ponavljajo za njim. Član družine, ki je prej zapustil prostor pride nazaj in ugotavlja, kdo je v skupini šef (za kom vsi ponavljajo gibe).
 
----
+<hr>
+
+<div class="row">
+<div class="col" style="--span:3">
 
 #### Priporočam - Knjiga **ŠTIRI ČRNE MRAVLJICE** (Anja Štefan)
 
@@ -123,4 +132,13 @@ Na spodnji povezavi lahko preberete zgodbice.
 
 <p class="button"><a href="https://sl.wikisource.org/wiki/%C5%A0tiri_%C4%8Drne_mravljice">Zgodbice</a></p>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/arnold/IMG_20200413_112607.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar
 thumbnail: /images/igralnica/jureinsvoboda/3..png
 ---
 
-<figure><img src="/images/igralnica/jureinsvoboda/3..png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/jureinsvoboda/3.-077f07.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Maček Jure in prijatelji: Svoboda / Sebastijan Pregelj**
 
@@ -56,6 +59,9 @@ Ali mački lahko pijejo mleko? Raziskuj in odkrij v spodnji povezavi.
 
 <p class="button"><a href="https://mucek.si/ali-macke-res-ne-smejo-piti-mleka/">Odgovor najdeš tukaj ;)</a></p>
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Igra - svobodna igra z brivsko peno**
 
 **Potrebujete:**
@@ -75,3 +81,6 @@ Brivska pena je odlična tudi za risanje po mizi. Brivsko peno enakomerno razma�
 Prenesi si datoteko na svoj računalnik, natisni pdf in poišči 5 razlik. Razlike obkroži.
 
 <p class="button"><a href="/s/5razlik_travnik.pdf">Vaja za opazovanje</a></p>
+
+</div>
+</div>

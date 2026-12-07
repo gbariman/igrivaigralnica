@@ -5,6 +5,9 @@ description: "Vaja za opazovanje in finomotoriko"
 thumbnail: /images/delavnica/stolpizkozarckov/stolpizkozarckov.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## STOLP IZ KOZARČKOV
 
 **SREDSTVA:**
@@ -14,7 +17,7 @@ thumbnail: /images/delavnica/stolpizkozarckov/stolpizkozarckov.png
 - folije za plastificiranje
 - plastifikator
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -23,10 +26,16 @@ thumbnail: /images/delavnica/stolpizkozarckov/stolpizkozarckov.png
 3. Natisni fotografije stolpov.
 4. Za večjo obstojnost fotografije lahko plastificiraš.
 
----
+<hr>
 
 **CILJI IGRE/IGRAČE:**
 
 Otrok sestavi takšen stolp iz kozarčkov kot je na fotografiji. Uči se opazovati, se uri v finomotoriki ter se seznanja s statiko in gradbeništvom.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/delavnica/stolpizkozarckov/IMG_20201230_183349.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

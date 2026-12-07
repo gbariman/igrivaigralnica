@@ -5,6 +5,9 @@ description: "Ustvari vesoljčka iz odpadne embalaže in magnetov. To bo odličn
 thumbnail: /images/delavnica/vesoljcek-z-magneti/vesolj-ekzmagneti.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## VESOLJČEK Z MAGNETI
 
 **SREDSTVA:**
@@ -16,7 +19,7 @@ thumbnail: /images/delavnica/vesoljcek-z-magneti/vesolj-ekzmagneti.png
 - kosmata žička
 - dodaten material po želji ustvarjalca
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -24,17 +27,21 @@ Na magnete prilepi oči, usta, roke, noge, tipalke. Uporabi čim več različneg
 
 Pri kovinski embalaži bodi pozoren na oster rob. Ali ga ustrezno zaščiti (lepilni trak) ali pa ga zgladi z orodjem (kladivo).
 
----
+<hr>
 
 **CILJI IGRAČE:**
 
 Otrok poljubno sestavlja vesoljčka in se z njim igra.
 
----
+<hr>
 
 **POVEŽI IGRAČO S KNJIGO:**
 
+<div class="center">
+
 **MOJ PRIJATELJ Z DRUGEGA PLANETA**, avtorice Rocio Bonilla.
+
+</div>
 
 Kratka pravljica s čudovitimi ilustracijami me je navdušila, ker poudarja razmišljanje s svojo glavo in postavlja vprašanje, ki si ga lahko pogosto zastavimo - zakaj? Zakaj se prepustimo okoliščinam, ne da bi zares razmislili, zakaj nekdo nekaj stori ali reče.
 
@@ -48,8 +55,14 @@ Toplo priporočam. 😉
 
 <figure><img src="/images/delavnica/vesoljcek-z-magneti/knjiga_foto.jpg" alt="" loading="lazy"></figure>
 
----
+<hr>
+
+</div>
+<div class="col" style="--span:6">
 
 <figure><img src="/images/delavnica/vesoljcek-z-magneti/IMG_20210220_093155.jpg" alt="" loading="lazy"></figure>
 
 <figure><img src="/images/delavnica/vesoljcek-z-magneti/IMG_20210220_093249.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

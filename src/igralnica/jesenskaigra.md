@@ -5,7 +5,10 @@ description: "»Ježkanje! Ježkanje!« sta Jana in Jani Jazbec med tuljenjem dr
 thumbnail: /images/igralnica/jesenskaigra/naslov.png
 ---
 
-<figure><img src="/images/igralnica/jesenskaigra/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/jesenskaigra/naslov-b18697.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Se gremo ježkat? / Tomo Kočar**
 
@@ -103,6 +106,9 @@ Zaupko je šele tedaj opazil ježka pred jelenom, ki ga je suval z rogom. Zvit v
 - Katere igre so si gozdne živali izmislile namesto ježkanja?
 - Poznaš tudi ti kakšno igro s storži ali kostanji?
 
+</div>
+<div class="col" style="--span:6">
+
 #### 
 
 #### **Raziskujte**
@@ -178,3 +184,6 @@ Dogovorite se, kdo bo igral s katerimi kostanji. Igralca nato izmenično postavl
 Na karton prilepite različen jesenski naravni material. Ko se lepilo posuši, otrok z zaprtimi očmi tipa in opisuje občutke. Kakšni so občutki, če se bos sprehodiš čez naravni material?
 
 <figure><img src="/images/igralnica/jesenskaigra/IMG_20211008_135640.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

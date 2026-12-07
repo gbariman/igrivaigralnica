@@ -5,7 +5,10 @@ description: "»To morate slišati!« je maček Jure pritekel k prijateljem, ki 
 thumbnail: /images/igralnica/medenapravljica/naslov.png
 ---
 
-<figure><img src="/images/igralnica/medenapravljica/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/medenapravljica/naslov-898d32.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Čebele z najvišje terase / Sebastijan Pregelj**
 
@@ -69,6 +72,9 @@ Vsi so se zastrmeli v rjavo piko, ki je postajala čedalje večja in glasnejša,
 
 »Čebele so mi všeč,« je pes navdušeno zamahnil z repom in prijatelji so se strinjali: »Čebele so nam všeč.«
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj stoji na vrhu zadnjega bloka?
@@ -112,6 +118,9 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 #### **Zapleši na čebeljo pesmico**
 
 <div class="video"><iframe src="https://www.youtube.com/embed/y4BkJZVqMtI" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+</div>
+</div>
 
 #### Igra za dihanje
 

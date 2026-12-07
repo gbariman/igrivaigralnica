@@ -5,11 +5,18 @@ description: "Kako se rodijo zvezde?"
 thumbnail: /images/igralnica/mojaprvaknjigaovesolju/naslov.png
 ---
 
-<figure><img src="/images/igralnica/mojaprvaknjigaovesolju/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/mojaprvaknjigaovesolju/naslov-f36349.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="center">
 
 #### Pred vami je čudovita igralnica, ki vas bo popeljala daleč deleč daleč, tja gor v vesolje.
 
 #### Temelji na knjigi **MOJA PRVA KNJIGA O VESOLJU** – Kako se rodijo zvezde? Avtor in ilustrator je **Robert Farkas**
+
+</div>
 
 Knjiga [Moja prva knjiga o vesolju](https://www.miszalozba.com/knjige/moja-prva-knjiga-o-vesolju/) vam bo dala neskončno možnosti za raziskovanje in pogovor. Je super iztočnica za odkrivanje vesolja. Na zanimiv način predstavi vesolje, in pripoved okrepi tudi z razlagami (ki pomagajo staršem pri razlagi in starejšim otrokom pri razumevanju).
 
@@ -36,6 +43,9 @@ Klikni na spodnji gumb, da si zagotoviš svoj izvod.
 - Iz katerih delcev je sestavljena čisto vsaka snov?
 - Ali tudi ti mamici ali očku postavljaš vprašanja?
 - Kaj si ju nazadnje vprašal? Kaj te je nazadnje zanimalo?
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Raziskujte - IZDELAJTE LUNINE KRATERJE**
 
@@ -91,3 +101,6 @@ Igralci se postavijo v krog. Eden od igralcev začne igro in reče: »Grem na Lu
 **Zahtevnejša različica:** otrok pove imena vseh igralcev, ki so bili pred njim na vrsti.
 
 **Lažja različica:** skupaj ponavljate imena.
+
+</div>
+</div>

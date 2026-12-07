@@ -5,7 +5,10 @@ description: "Zmaj Kihaj si je na vso moč želel biti prijazen zmaj. Hotel se j
 thumbnail: /images/igralnica/zmajkihaj/naslov.png
 ---
 
-<figure><img src="/images/igralnica/zmajkihaj/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/zmajkihaj/naslov-5345d1.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Zmaj Kihaj in seneni nahod / Boštjan Gorenc – Pižama**
 
@@ -47,6 +50,9 @@ Kraljica je sklenila, da nima česa izgubiti, in je ukazala ostriči tri ovce iz
 
 Zmaj Kihaj si je oblekel športne hlačke in oddirjal na stadion, vsi prisotni pa za njim. Glasno so vzklikali njegovo ime, še najglasneje kraljica Hijacinta, ki se ni več bala, da letos ne bi postali prvaki.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je zmaj Kihaj zelo dobro znal?
@@ -86,6 +92,9 @@ Natisnite pdf predlogo in jo prilepite na trši karton. Izrežite zmaja. Nato ga
 Prenesite si datoteko na svoj računalnik, natisnite pdf in barvanje naj se začne.
 
 <p class="button"><a href="/s/POBARVAJ-ZMAJA.pdf">Prenesi pobarvanko</a></p>
+
+</div>
+</div>
 
 #### Igra za celo družino
 

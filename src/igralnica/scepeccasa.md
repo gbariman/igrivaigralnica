@@ -5,7 +5,10 @@ description: "Tisti torek je snežilo. Tilen se je v vrtcu naučil novo pesmico.
 thumbnail: /images/igralnica/scepeccasa/NASLOV.png
 ---
 
-<figure><img src="/images/igralnica/scepeccasa/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/scepeccasa/NASLOV-07aa61.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Ščepec časa/** **Žiga X Gombač**
 
@@ -122,6 +125,9 @@ Vzemite si tudi v ščepec časa in skupaj izdelajte voščilnice za praznična 
 - Smrekica je narejena iz snežink. Snežinke naredi s pomočjo luknjača v obliki snežinke.
 - Več zelenih snežink kot bo, lepša bo smrekica.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/igralnica/scepeccasa/IMG_20211123_215225.jpg" alt="" loading="lazy"></figure>
 
 **Namig za ustvarjanje:**
@@ -166,3 +172,6 @@ Vzemite si tudi v ščepec časa in skupaj izdelajte voščilnice za praznična 
 <figure><img src="/images/igralnica/carobnidecember/bo-i-no-ito.png" alt="" loading="lazy"></figure>
 
 <p class="button"><a href="https://www.semenarna.si/Bozicno-zito/-Bozicno-zito/">Kako sejemo žito?</a></p>
+
+</div>
+</div>

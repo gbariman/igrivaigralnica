@@ -5,7 +5,10 @@ description: "Mesec je bil od nekdaj veseljak. Vse dneve je prespal in šele ko 
 thumbnail: /images/igralnica/mesec/naslov.png
 ---
 
-<figure><img src="/images/igralnica/mesec/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/mesec/naslov-3780dc.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Goli mesec / Ana Duša**
 
@@ -43,6 +46,9 @@ Ljudje se še danes ne morejo zediniti, kdaj je Mesec lepši, kadar je okrogel a
 
 Po ljudskih motivih
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je delal mesec, ko se je Sonce odpravilo spat?
@@ -58,9 +64,18 @@ Raziskujte gibanje lune. Zakaj se jo enkrat vidi celo, drugič le polovico, enkr
 
 Pomagaj si s spodnjima povezavama.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <p class="button"><a href="http://www.educa.fmf.uni-lj.si/izodel/sola/2003/di/cimpric/html/Gibanje%20Lune.htm">Več informacij o gibanju lune</a></p>
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="https://eucbeniki.sio.si/nit4/1306/index1.html">Še več informacij o luni</a></p>
+
+</div>
+</div>
 
 #### **Kako nastanejo senčne lutke?**
 
@@ -88,11 +103,21 @@ Otrok na karton nariše svoj motiv za lutko. Staš izreže motiv ter na spodnjo 
 
 <figure><a href="http://www.mykidsadventures.com/shadow-puppet-show/"><img src="/images/igralnica/mesec/igra-s-senco.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <http://www.mykidsadventures.com/shadow-puppet-show/>
+
+</div>
 
 V zatemnjenem prostoru prižgemo močnejšo luč in opazujemo sence predmetov. S senco se lahko tudi igramo. Postavimo se pred snop svetlobe in senčno gledališče se lahko začne (uporabite lutko, ki ste jo izdelali). Otroci s to igro spoznajo, da se za osvetljenimi predmeti pojavi senca.
 
----
+</div>
+</div>
+
+<hr>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Priporočam - seveda po zaključku karantene**
 
@@ -100,6 +125,16 @@ V zatemnjenem prostoru prižgemo močnejšo luč in opazujemo sence predmetov. S
 
 <p class="button"><a href="http://www.lgl.si/si/predstave/vse-predstave/341-Racka-Smrt-in-tulipan#.XoGAgogzaUk">O predstavi</a></p>
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><a href="https://allevents.in/ljubljana/ra%C4%8Dka-smrt-in-tulipan/398039450647344"><img src="/images/igralnica/mesec/610f677e89786a1770752660782fc0ac-rimg-w720-h405-gmir.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <https://allevents.in/ljubljana/ra%C4%8Dka-smrt-in-tulipan/398039450647344>
+
+</div>
+
+</div>
+</div>

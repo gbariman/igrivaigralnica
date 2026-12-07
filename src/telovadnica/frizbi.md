@@ -5,25 +5,62 @@ description: "MUNDOLINO"
 thumbnail: /images/telovadnica/frizbi/IMG_20210604_164344.jpg
 ---
 
-<figure><img src="/images/telovadnica/frizbi/IMG_20210604_164344.jpg" alt="" loading="lazy"></figure>
+<figure><img src="/images/telovadnica/frizbi/IMG_20210604_164344-d6fa83.jpg" alt="" loading="lazy"></figure>
 
----
+<hr>
+
+<div class="center">
 
 **Končno sem našla** [**frizbije**](https://www.mundolino.si/collections/zoge-in-frizbiji)**, ki so mehki, dobro letijo ob vsem tem pa so še priročni.**
 
 **Tako za na travnik, igrišče, telovadnico ali za na plažo.**
 
-<figure><img src="/images/telovadnica/frizbi/IMG_20210220_124440.jpg" alt="" loading="lazy"><figcaption>Frizbi je odličnega materiala – mehak (te ne bolijo prsti ko ga ujameš) in zares odlično leti.</figcaption></figure>
+</div>
 
-<figure><img src="/images/telovadnica/frizbi/IMG_20210220_124741.jpg" alt="" loading="lazy"><figcaption>Zaradi mehkega silikona ga lahko spraviš kar v žep.</figcaption></figure>
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
+<figure><img src="/images/telovadnica/frizbi/IMG_20210220_124440.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
+
+Frizbi je odličnega materiala – mehak (te ne bolijo prsti ko ga ujameš) in zares odlično leti.
+
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
+<figure><img src="/images/telovadnica/frizbi/IMG_20210220_124741.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
+
+Zaradi mehkega silikona ga lahko spraviš kar v žep.
+
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="center">
 
 #### **Scrunch slikionske frizbije** (kar v 4 simpatičnih barvah) lahko dobite na[**https://www.mundolino.si/collections/zoge-in-frizbiji**](https://www.mundolino.si/collections/zoge-in-frizbiji)
 
----
+</div>
+
+<hr>
+
+<div class="center">
 
 **Pripravila sem 6 idej za gibalne igre, od ogrevanja, do akcije in sprostitve, ki se jih lahko igrate s frizbijem. Kjerkoli in kadarkoli je gibanje zagotovljeno. 🏃‍♀️🏃‍♂️**
 
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-16.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **OGREVANJE S FRIZBIJEM**
 
@@ -41,7 +78,12 @@ thumbnail: /images/telovadnica/frizbi/IMG_20210604_164344.jpg
 
 4. Frizbi vržemo v zrak tako visoko, da ga lahko še ujamemo. Ponovimo desetkrat.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-17.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **KAKO DALEČ PA LETI TVOJ FRIZBI?**
 
@@ -55,7 +97,12 @@ Vsak igralec ima svoj frizbi. Vsi naenkrat s črte, ki jo določite pred začetk
 
 V primeru, da imate samo en frizbi, ga mečete po vrsti (začne najmlajši igralec). Z drugim predmetom označite lokacijo do kam je letel.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-18.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **ZADENI TARČO**
 
@@ -76,7 +123,15 @@ Mečite frizbije na tarčo (obroč). Kdor zadane bližje sredini je zmagovalec. 
 
 - IZVEN OBROČA – 1T
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-20.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **PODAJANJE**
 
@@ -90,9 +145,27 @@ Opis:
 
 2. Podajanje dveh frizbijev v dvojicah (vsak ima svoj frizbi in si ga hkrati podajata)
 
-<figure><img src="/images/telovadnica/frizbi/pjimage-21.jpg" alt="" loading="lazy"><figcaption>3. Podajanje frizbija v krogu (če ste trije ali več igralcev).</figcaption></figure>
+</div>
+</div>
 
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
+<figure><img src="/images/telovadnica/frizbi/pjimage-21.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
+
+3. Podajanje frizbija v krogu (če ste trije ali več igralcev).
+
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-15.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostni poligon
 
@@ -107,7 +180,12 @@ Od točke A do točke B postavite različne ovire (če smo v gozdu ali parku so 
 
 **Različica za tekmovanje:** Vsakemu igralcu merite čas, ki ga porabi, da se prebije čez poligon. Zmaga tisti, ki je najhitrejši.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/frizbi/pjimage-19.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **NARIŠI SVOJ OBRAZ**
 
@@ -121,5 +199,8 @@ Od točke A do točke B postavite različne ovire (če smo v gozdu ali parku so 
 **Opis:**
 
 Obriši frizbi na list papirja. To bo tvoja glava. Tvoja naloga je, da narišeš svoj obraz. Ne pozabi na lase in ušesa. Na koncu primerjate portrete vseh igralcev.
+
+</div>
+</div>
 
 <p class="button"><a href="https://www.mundolino.si/collections/zoge-in-frizbiji">Kje najdem silikonski frizbi SCRUNCH? KLIK KLIK</a></p>

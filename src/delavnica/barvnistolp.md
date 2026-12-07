@@ -5,6 +5,9 @@ description: ""
 thumbnail: /images/delavnica/barvnistolp/barvnistolp.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## BARVNI STOLP
 
 **SREDSTVA:**
@@ -13,7 +16,7 @@ thumbnail: /images/delavnica/barvnistolp/barvnistolp.png
 - brusni papir
 - akrilne barve
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -23,7 +26,7 @@ thumbnail: /images/delavnica/barvnistolp/barvnistolp.png
 
 3. Valj razdelimo na šest delov in vsak del pobarvamo z drugo akrilno barvo. Pri najmlajših lahko valje pustimo nepobarvane in jih pobarvamo kasneje, ko bodo že znali prirejati po barvah.
 
----
+<hr>
 
 **CILJI IGRAČE:**
 
@@ -31,8 +34,14 @@ thumbnail: /images/delavnica/barvnistolp/barvnistolp.png
 
 **Starejši otroci:** Otrok postavi valje v stolp od največjega do najmajšega in pri tem prireja smer valjev še glede na barvo.
 
----
+<hr>
+
+</div>
+<div class="col" style="--span:6">
 
 <figure><img src="/images/delavnica/barvnistolp/IMG_20210908_064020.jpg" alt="" loading="lazy"></figure>
 
 <figure><img src="/images/delavnica/barvnistolp/IMG_20210908_063943.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

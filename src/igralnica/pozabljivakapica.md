@@ -5,7 +5,10 @@ description: "Nekoč je živela deklica, ki ji je bilo ime Melita, vendar so ji 
 thumbnail: /images/igralnica/pozabljivakapica/naslov.png
 ---
 
-<figure><img src="/images/igralnica/pozabljivakapica/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/pozabljivakapica/naslov-9ed0ae.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica –** **Pozabljiva kapica/Boštjan Gorenc – Pižama**
 
@@ -69,6 +72,9 @@ Volk v gozdu pa je še kar čakal in čakal. Nazadnje je obupal, da bo še kdo p
 
 In nauk te zgodbe? Saj bi vam ga povedal, ampak sem ga pozabil. Ajej, pa ne že spet.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime pozabljivi kapici?
@@ -107,9 +113,18 @@ Nariši kako si ti predstavljaš Pozabljivo kapico. Najprej jo nariši s flomast
 
 3. Obrni in na sprednjo stran nariši volkov obraz.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/pozabljivakapica/IMG_20210104_085855.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/pozabljivakapica/IMG_20210104_090002.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 <figure><img src="/images/igralnica/pozabljivakapica/IMG_20210104_090044.jpg" alt="" loading="lazy"></figure>
 
@@ -136,3 +151,6 @@ Najprej iz različnih pripomočkov in predmetov naredite ovire oziroma poligon. 
 -        Stisk desne rame pomeni, da zavije v desno.
 
 -        Dotik na sredino hrbta pomeni, da se ustavi.
+
+</div>
+</div>

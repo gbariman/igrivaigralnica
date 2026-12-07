@@ -5,7 +5,10 @@ description: "Mračilo se je in mama se je odpravljala na lov.  »Glejta, da ne 
 thumbnail: /images/igralnica/glejjezka/naslov.png
 ---
 
-<figure><img src="/images/igralnica/glejjezka/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/glejjezka/naslov-4ce268.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Glej, ježka! / Cvetka Sokolov**
 
@@ -111,6 +114,9 @@ Pomislila sem na to, da bo Aljaž žalosten, ko bo videl, da smo se odselili. Ka
 
 Se bo že potolažil! Tudi njemu ne bi bilo všeč, če bi odločali drugi, kje bo živel s svojo mamico in očkom.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kam se je jež Žiga vedno skril?
@@ -149,10 +155,17 @@ Sledite navodilom na sliki in naredite cof iz volne, ki lahko postane mali ježe
 
 <figure><a href="https://abeautifulmess.com/2013/12/gian.html"><img src="/images/igralnica/glejjezka/cof.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <https://abeautifulmess.com/2013/12/gian.html>
+
+</div>
 
 #### **Vaja za striženje**
 
 Prenesite si datoteko na svoj računalnik, natisnite pdf in starši najprej izstržite papir po črtkanih črticah. Otrok nato striže po polnih črtah - cik cak.
 
 <p class="button"><a href="/s/drawing-cik-cak.pdf">Prenesi vajo</a></p>
+
+</div>
+</div>

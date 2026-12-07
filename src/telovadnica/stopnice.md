@@ -7,9 +7,14 @@ thumbnail: /images/telovadnica/stopnice/naslov.png
 
 <figure><img src="/images/telovadnica/stopnice/naslov.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/stopnice/pjimage-11.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **RAZLIČNA HOJA**
 
@@ -41,7 +46,15 @@ Kako vse lahko hodite:
 
 - s poskoki.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/stopnice/pjimage-14.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **OŠTEVILČENE STOPNICE**
 
@@ -53,7 +66,15 @@ Kako vse lahko hodite:
 
 Na vsako stopnico postavite po en kartonček (številke (črke) naj si sledijo po vrsti). Vodja igre nato kliče številke (ali črke) po poljubnem vrstnem redu. Ostali igralci se morajo ob klicu čim hitreje prestaviti na tisto stopnico kot jo je klical vodja. Tisti, ki se zmoti naredi 5 počepov.
 
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/stopnice/pjimage-10.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **STOPI LE NA KAMEN**
 
@@ -68,7 +89,15 @@ Kose časopisnega papirja postavimo (vsak kos dobro prilepimo z zaščitnim lepi
 
 Papir postavite čim bolj razgibano, da bo igra še bolj zapletena.
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/stopnice/pjimage-12.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **METANJE PEŠČENIH VREČK**
 
@@ -84,7 +113,15 @@ Igralec ima toliko vrečk kot imate stopnic. Cilj igre je, da vrže po vrsti eno
 
 Iz blaga zašijte majhne vrečke in v njih nasujte droben pesek, nato zašijte še zgornji rob, tako da pesek ne bo mogel ven. Namesto šivanja lahko vrečke naredite tudi s pomočjo lepilne pištole.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/stopnice/pjimage-13.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **DIHANJE S KORAKOM**
 
@@ -95,3 +132,9 @@ Iz blaga zašijte majhne vrečke in v njih nasujte droben pesek, nato zašijte �
 **Opis:**
 
 Počasi hodite po stopnicah navzgor. Na eni stopnici naredimo vdih, na drugi izdih. Hodimo počasi tako da lahko sproščeno na vsaki stopnici naredimo sproščen vdih in na drugi stopnici izdih. Ko pridete do vrha se usedete in za eno minuto zamižite.
+
+</div>
+</div>
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Bil je lep pomladni dan, ko so se otroci vračali iz šole. Toplo 
 thumbnail: /images/igralnica/krompir/naslov.png
 ---
 
-<figure><img src="/images/igralnica/krompir/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/krompir/naslov-fd53e4.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Krompirček na počitnicah / Tinka Bačič**
 
@@ -28,6 +31,9 @@ Stekel je in tekel, kolikor so ga nesle tenke nožice. Komaj je lovil sapo. Še 
 Ko je kmet zjutraj prišel mimo, je takoj opazil, da na poti leži krompir. Nadvse se je začudil. »Kaj pa ti tule? Te zadnjič nisem posadil dovolj globoko?« Zaskrbljeno se je sklonil h krompirčku in ga nežno vzel v dlani. »Saj si ves zelen in nakaljen!« je rekel. Krompirček je globoko vzdihnil: »Veš, šel sem na počitnice, v gore. Taboril sem ob jezeru, postavil sem si šotor in naredil čoln, veliko sem plezal, raziskoval naravo … Imel sem se krasno, dokler …« Kmet je pozorno poslušal krompirčkovo pripoved, se vmes nekajkrat na široko nasmejal, nato pa resno rekel: »Dragi krompirček, kakšen krompir si imel, da se je vse srečno izteklo!«
 
 Malo sta se še pogovarjala, potem pa sta skupaj poiskala najlepši prazen kotiček na njivi. Kmet je izkopal ravno prav globoko jamico, krompirček se je zadovoljno namestil vanjo in se za nekaj časa poslovil od kmeta. Še pred poletjem je pognal močna stebelca z bujnimi listi in med koreninami razvil veliko malih krompirčkov. Znova in znova jim je pripovedoval o razburljivih počitniških doživetjih.
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -68,3 +74,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 #### Aktivna Igra - PREMAGOVANJE OVIR
 
 Nekateri člani družine predstavljajo ovire, drugi jih premagujejo – plezajo pod, pred, mimo, skozi oviro … ovire so lahko drevesa v gozdu, količki na slalomski progi …
+
+</div>
+</div>

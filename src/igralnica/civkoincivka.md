@@ -5,7 +5,10 @@ description: "Vrh bahate drevesne krošnje je ždelo ptičje gnezdo. Iz njega st
 thumbnail: /images/igralnica/civkoincivka/naslov.png
 ---
 
-<figure><img src="/images/igralnica/civkoincivka/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/civkoincivka/naslov-1865d2.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Preveč pogumni letalec / Boštjan Gorenc – Pižama**
 
@@ -69,6 +72,9 @@ Znova so mu na pomoč priskočili prijatelji. Bober je priskrbel močno vejico, 
 
 Mama je sedla vrh drevesa in opazovala svoja razposajenca, kako se lovita in veselo ščebetata. Kmalu je do nje priletel Čivko, jo frcnil s perutjo in vzkliknil: »Ti loviš!« Na kljun se ji je zarisal nasmeh in pognala se je za otrokoma v brezskrben let.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo imel malima ptičkoma?
@@ -114,3 +120,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in med seboj povežite 
 PRIPOMOČKI: obroči/blazinice
 
 Vsak igralec dobi svoj obroč, ki predstavlja njegovo gnezdo. Na začetku so vsi igralci vsak v svojem gnezdu, ko pa vodja igre reče: »Ptički letajo!« igralci zapustijo gnezda in letajo (tekajo) po prostoru. Med tem vodja igre vzame eno gnezdo. Ko reče: »Ptički v gnezda!« vsak igralec steče v najbližje gnezdo. Najpočasnejši ostane brez njega in je iz igre izključen. Nato ptički ponovno letajo (tekajo), vodja igre pa odvzema gnezda. Kdor do zadnjega ne izgubi gnezda, je zmagovalec.
+
+</div>
+</div>

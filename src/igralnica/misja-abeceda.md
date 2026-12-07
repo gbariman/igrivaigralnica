@@ -5,9 +5,16 @@ description: "Otrok bo s knjigo spoznaval črke, se nasmejal ob pesmicah ter do�
 thumbnail: /images/igralnica/misja-abeceda/naslovkapng.png
 ---
 
-<figure><img src="/images/igralnica/misja-abeceda/naslovkapng.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/misja-abeceda/naslovkapng-95a6f9.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="center">
 
 #### Ta Igralnica je nastala z navdihom čudovite knjige **Mišja abeceda**, avtorice **Tatjane Pregl Kobe**.
+
+</div>
 
 Knjiga vsebuje kratke pesmice, ki se začnejo na vsako črko abecede. Otrok bo s knjigo spoznaval črke, se nasmejal ob pesmicah ter doživljal ugodje ob rimah. Ker pa so pesmice napisane z velikimi tiskanimi črkami, so idealne tudi za mlajše bralce. Ilustracije Marte Bartolj pa nas ponesejo v svet mišjega življenja in dodajo piko na i tej abecedi.
 
@@ -30,6 +37,9 @@ Toplo priporočam. 😉
 - Že poznaš vse črke v abecedi? Po vrsti naštej vse črke abecede.
 - Na katero črko se začne tvoje ime?
 - Na katero črko pa se konča tvoj priimek?
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Raziskujte**
 
@@ -88,3 +98,6 @@ Vsak igralec ima svojo karto s črkami (črke na kartico lahko zapiše otrok sam
 <figure><img src="/images/igralnica/misja-abeceda/slepe-2Bmisi.jpg" alt="" loading="lazy"></figure>
 
 Igralci izberejo nekoga, ki bo slepa miš. Čez oči ji zavežejo rutko ali prevezo za oči, tako da nič ne vidi. Potem jo zavrtijo okoli svoje osi in se razbežijo. Bistvo igre je, da miško lahko pocukajo za rokav ali kličejo ter nato bežijo. Cilj igre je, da slepa miška nekoga ujame. Pri mlajših otrocih omejite prostor igre (ali tako, da gredo ostali igralci lahko samo do določene črte ali pa da se primejo za roke in sklenejo krog - v tem primeru mora slepa miš prepoznati soigralca, ki se ga dotakne). **Igro lahko otežimo s tem**, da mora miška tudi po lovljenju še prepoznati tistega, ki ga je ujela.
+
+</div>
+</div>

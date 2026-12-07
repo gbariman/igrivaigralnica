@@ -5,7 +5,10 @@ description: "Bilo je mesto in sredi mesta knjižnica. V njej je bilo toliko knj
 thumbnail: /images/igralnica/knjige/naslov2.png
 ---
 
-<figure><img src="/images/igralnica/knjige/naslov2.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/knjige/naslov2-e98db0.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – O knjigah, ki jih za vsak slučaj nihče ni bral /Ana Duša**
 
@@ -75,6 +78,9 @@ Tako so se kregali cel dan in celo noč. Ljudje niso več vedeli, kaj naj naredi
 
 “Sedem,” so vztrajale knjige. Na koncu so se dogovorili, da mora v imenu javnega reda in miru vsak meščan prebrati vsaj pet strani. Ampak knjige so od znotraj precej bolj zanimive kot od zunaj: ko je prišel do pete strani, je vsak od njih pozabil, da lahko neha in je bral kar naprej in naprej. Ko je končal, je dregnil soseda in ga vprašal, če zamenjata: tako so knjige romale iz rok v roke. Ko so jih končno prinesli nazaj v knjižnico, so imele že čisto odrgnjene platnice; nekateri listi so bili strgani in tu pa tam se je na kakšnem poznala packa od sladoleda. Knjige so bile zadovoljne kot še nikoli. Ponosno so si kazale bojne rane in vse so potihem zavidale tisti, ki je bila največkrat prebrana in zato najbolj pošvedrana.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Zakaj se nekaterih knjig niso hoteli dotikati?
@@ -114,10 +120,13 @@ Imate tudi vi doma kakšno knjigo, ki vam jo je škoda vzeti v roke? Sedaj je č
 5. in ju zapogni v žepek (slika 5.)
 6. Dodaj ušesa, oči, nos ter zobke (slika 6.)
 
-<div class="gallery"><img src="/images/igralnica/knjige/IMG_20200405_121501.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121529.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121604.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121630.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121659.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_124602.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/knjige/IMG_20200405_121501.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121529.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121604.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121630.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_121659.jpg" alt="" loading="lazy"><img src="/images/igralnica/knjige/IMG_20200405_124602.jpg" alt="" loading="lazy"></div>
 
 #### Preštej knjige na knjižnih policah
 
 Prenesite si datoteko na svoj računalnik, natisnite pdf in preštejte knjige.
 
 <p class="button"><a href="/s/prestej-knjige.pdf">Prenesi vajo</a></p>
+
+</div>
+</div>

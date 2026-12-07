@@ -7,9 +7,11 @@ thumbnail: /images/telovadnica/vlak/NASLOV-9.png
 
 <figure><img src="/images/telovadnica/vlak/NASLOV-9.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/vlak/b-28523-29.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **ALI JE KAJ TRDEN MOST?**
 
@@ -37,7 +39,15 @@ Ujeti se odloči za en predmet in se postavi za tisti del mostu, ki predstavlja 
 
 To se ponavlja dokler ne ujamejo zadnjega igralca (lokomotive). Ko tudi lokomotiva izbere predmet in se pridruži ostalim, ki so se zvrstili v koloni na vsaki strani mostu, se trdno se primejo med seboj in začnejo vleči. Vsak del mostu s svojo ekipo vleče v svojo smer. Skupina, ki uspe ostati na nogah, je zmagovalka.
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/vlak/pjimage-12.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **VLAK IN POSTAJA**
 
@@ -49,7 +59,15 @@ To se ponavlja dokler ne ujamejo zadnjega igralca (lokomotive). Ko tudi lokomoti
 
 Igralci prosto tečejo po prostoru. Vodja igre ima piščalko in ko zapiska se morajo vsi na mestu ustaviti (so na postaji). Ko vodja ponovno zapiska lahko tečejo dalje.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/vlak/pjimage-13.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **VLAK IN OVIRE**
 
@@ -61,7 +79,15 @@ Igralci prosto tečejo po prostoru. Vodja igre ima piščalko in ko zapiska se m
 
 Igralce razdelimo v dve skupini. Eni predstavljajo vlak (hodijo drug za drugim), drugi pa predstavljajo različne ovire (ovire se pred začetkom prosto postavijo po prostoru in na mestu ostanejo dokler ne gre vlak mimo njih), skozi oziroma čez katere mora vlak pripeljati. Vlak mora mimo/čez/pod vse ovire. Ko vlak pripelje skozi vse ovire, skupini zamenjata vlogi.
 
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/vlak/pjimage-11.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **SLEPI POTNIK**
 
@@ -83,7 +109,12 @@ Vlakovodja vozi vlak po sistemu signalov, ki potujejo od otroka do otroka, dokle
 
 -        Dotik na sredino hrbta pomeni, da se vlak ustavi.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/vlak/pjimage-10.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **GREMO NA POTOVANJE**
 
@@ -96,3 +127,6 @@ Vlakovodja vozi vlak po sistemu signalov, ki potujejo od otroka do otroka, dokle
 Pripravljamo kovček za na potovanje. S seboj lahko vzamemo toliko stvari kot želimo. Igra pa gre takole.
 
 Prvi reče: »Grem na potovanje in vzamem s seboj kolo.« Naslednji po vrsti mora povedati, kaj je izbral prejšnji in doda svojo stvar, na primer: »Grem na potovanje in vzamem s seboj kolo in brisačo.« Vsak igralec si mora zapomniti stvari, ki so že del prtljage.
+
+</div>
+</div>

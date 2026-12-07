@@ -5,7 +5,10 @@ description: "Pustolovščina malega škrata entropa."
 thumbnail: /images/igralnica/zatipkinflek/naslov.png
 ---
 
-<figure><img src="/images/igralnica/zatipkinflek/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/zatipkinflek/naslovkapng.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 **Knjiga:** Zatipk in Flek
 
@@ -47,7 +50,14 @@ Poiščite najstarejšo stvar v vašem domu. Koliko je stara? Kje ste jo dobili?
 
 Vzemite navaden svinčnik in jo narišite. Poskusite zadeti čim več detajlov.
 
+</div>
+<div class="col" style="--span:6">
+
+<div class="center">
+
 #### **RECIKLIRAJTE IN USTVARJAJTE**
+
+</div>
 
 *Knjiga govori o staranju, naloga škratov entropov je, da nove stvari takoj malo pokvarijo, jih naredijo manj lepe. Kaj pa ti misliš o staranju? Je lahko reciklirana stara vaza tudi lepa in uporabna? Se lahko majica predela tudi v kaj drugega?*
 
@@ -73,9 +83,18 @@ Vzemite navaden svinčnik in jo narišite. Poskusite zadeti čim več detajlov.
 
 4. Vaza je pripravljena na šopek rož.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/zatipkinflek/IMG_20210704_094835.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/zatipkinflek/IMG_20210704_094857.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 #### **Nit iz majice**
 
@@ -127,7 +146,7 @@ Z novo nitko začnete vozlati trup od spodaj navzor (trup), tako kot kažeta spo
 
 Na koncu naredite še 4 vozle na vseh štirih tačkah.
 
-<div class="gallery"><img src="/images/igralnica/zatipkinflek/IMG_20210704_095447.jpg" alt="" loading="lazy"><img src="/images/igralnica/zatipkinflek/IMG_20210704_095513.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/zatipkinflek/IMG_20210704_095447.jpg" alt="" loading="lazy"><img src="/images/igralnica/zatipkinflek/IMG_20210704_095513.jpg" alt="" loading="lazy"></div>
 
 #### **IGRA - ločevanje odpadkov**
 
@@ -142,3 +161,6 @@ Izberite tri stvari, s katerim doprinesemo k varovanju okolja (zapiramo vodo, ug
 **Starejši otroci:** kdor se zmoti izpade iz igre (tekmovanje).
 
 **Mlajši otroci:** kdor se zmoti naredi tri počepe.
+
+</div>
+</div>

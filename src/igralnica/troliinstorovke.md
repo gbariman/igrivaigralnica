@@ -5,7 +5,10 @@ description: "V nekem gozdu je živelo pet trolov. To so bili gozdni telebani, k
 thumbnail: /images/igralnica/troliinstorovke/naslov.png
 ---
 
-<figure><img src="/images/igralnica/troliinstorovke/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/troliinstorovke/naslov-7af5e2.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Troli in matematika / Nina Mav Hrovat**
 
@@ -77,6 +80,9 @@ Verjetno so še vedno v gozdu in nabirajo gobe, saj še zdaj ne vedo, če so jih
 - Kako je štel mali trol? Je štel pravično?
 - Ti znaš šteti? Do koliko pa znaš prešteti?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Poznaš vse vrste gob? Poglejte koliko različnih vrst poznamo in si pomagajte s spodnjo povezavo.
@@ -85,7 +91,7 @@ Poznaš vse vrste gob? Poglejte koliko različnih vrst poznamo in si pomagajte s
 
 #### **Ustvarjajte - nariši Trola**
 
-<div class="gallery"><img src="/images/igralnica/troliinstorovke/received_245182730179755.jpeg" alt="" loading="lazy"><img src="/images/igralnica/troliinstorovke/received_2540691899487045.jpeg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/troliinstorovke/received_245182730179755.jpeg" alt="" loading="lazy"><img src="/images/igralnica/troliinstorovke/received_2540691899487045.jpeg" alt="" loading="lazy"></div>
 
 <figure><img src="/images/igralnica/troliinstorovke/received_230769228154184.jpeg" alt="" loading="lazy"></figure>
 
@@ -115,3 +121,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in preštej koliko gob je n
 Igra v paru. Eden z višine vrže perje, ki ga mora drugi z odprtimi dlanmi ujeti (kot bi lovil metuljčka). Ko ga ujame, si vlogi zamenjata.
 
 <figure><img src="/images/igralnica/troliinstorovke/perje.png" alt="" loading="lazy"></figure>
+
+</div>
+</div>

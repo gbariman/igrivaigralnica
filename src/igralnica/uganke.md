@@ -5,7 +5,10 @@ description: "Nekoč je živel kralj, ki se je naveličal vladanja. Nekega dne j
 thumbnail: /images/igralnica/uganke/naslov.png
 ---
 
-<figure><img src="/images/igralnica/uganke/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/uganke/naslov-61b32a.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Kraljična ugankarica / Tomo Kočar**
 
@@ -101,6 +104,9 @@ Tudi kralj in kraljica sta mu iskreno čestitala. Brž so pripravili poroko in g
 
 Če slučajno kakšnega srečate, le pazite, da vas ne potegne za nos.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Zakaj se kraljična ni hotela poročiti?
@@ -142,6 +148,9 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 
 #### **Uganke za bistre glave**
 
+<div class="row">
+<div class="col" style="--span:3">
+
 OBLEČEŠ GA, KO DEŽ PRŠI
 
 ALI V POTOKIH LIJE,
@@ -156,9 +165,18 @@ PONOVNO KAJ NE PRICURLJA.
 
 (Cvetka Sokolov)
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/DENI-PLA.jpeg">REŠITEV</a></p>
 
----
+</div>
+</div>
+
+<hr>
+
+<div class="row">
+<div class="col" style="--span:3">
 
 KOMAJ SONCE SNEG POPIJE,
 
@@ -170,9 +188,18 @@ DA POMLAD JE TU, OZNANJA.
 
 (Brigita Kobe)
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/ZVONEK.png">REŠITEV</a></p>
 
----
+</div>
+</div>
+
+<hr>
+
+<div class="row">
+<div class="col" style="--span:3">
 
 KDO
 
@@ -186,9 +213,18 @@ PAČ PA ZA KOSTI?
 
 (Mira Voglar)
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/KUA.jpg">REŠITEV</a></p>
 
----
+</div>
+</div>
+
+<hr>
+
+<div class="row">
+<div class="col" style="--span:3">
 
 KO JE MAJHEN, JE BUBA.
 
@@ -198,6 +234,19 @@ NA ROŽAH POSEDA, POLTI ŽIVI.
 
 (Ivan Cimerman)
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="/s/METULJ.jpg">REŠITEV</a></p>
 
+</div>
+</div>
+
+<div class="center">
+
 Uganke iz knjige **Kolikor pikic, toliko sreče! Uganke za malčke**
+
+</div>
+
+</div>
+</div>

@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/boberinbobrovka/NASLOV.png
 
 <figure><img src="/images/igralnica/boberinbobrovka/NASLOV.png" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Oh, to čudežno drevo/ Žiga X Gombač**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/oh-to-cudezno-drevo> ali pa jo preberete spodaj. Lahko pa jo najdete tudi na vaši najljubši podcast aplikaciji – Lahko noč, otroci!. Jaz uporabljam Castbox.
@@ -83,6 +86,9 @@ Bober in bobrovka sta se v nežni mesečini zazrla drug drugemu globoko v oči. 
 - Kdo se je do ušes zaljubil?
 - Kako sta bili srci bobrovke in bobra?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Ali veš zakaj drevesom jeseni odpadejo listi?
@@ -120,3 +126,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži listke, ki so en
 Za to igro vsak družinski član družine potrebuje eno jesensko listje. Jesensko listje najprej pihate po tleh potem ga pihate v zrak. Poskušajte ga čim dlje obdržati v zraku.
 
 <figure><img src="/images/igralnica/boberinbobrovka/rect1648.png" alt="" loading="lazy"></figure>
+
+</div>
+</div>

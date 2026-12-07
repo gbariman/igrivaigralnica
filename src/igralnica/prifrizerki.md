@@ -5,7 +5,10 @@ description: "Ko je bila Maja še majhna, je rada sedela na pručici. Rada je tu
 thumbnail: /images/igralnica/prifrizerki/naslov.png
 ---
 
-<figure><img src="/images/igralnica/prifrizerki/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/prifrizerki/naslov-bbe69b.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Pri frizerki Maji / Nina Kokelj**
 
@@ -71,6 +74,9 @@ Doma je bil očka tako navdušen nad Maticevim novim izgledom, da ga je kar foto
 
 - Ja … Frizerka Maja ga striže. Rad gre k njej, zelo rad.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime frizerki, pri kateri se je strigel Matic?
@@ -85,7 +91,7 @@ Poiščite glavnike, špangice, sponke, gumice in navijalke in se igrajte frizer
 
 #### **Ustvarjajte - Ustvari frizuro**
 
-<div class="gallery"><img src="/images/igralnica/prifrizerki/received_589341618606826.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_651084652121736.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_696773934483175.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_553075272015496.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/prifrizerki/received_589341618606826.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_651084652121736.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_696773934483175.jpg" alt="" loading="lazy"><img src="/images/igralnica/prifrizerki/received_553075272015496.jpg" alt="" loading="lazy"></div>
 
 **Pripomočki:**
 
@@ -117,10 +123,22 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in starši najprej izst
 
 <p class="button"><a href="/s/strienje-vijuge.pdf">Prenesi predlogo za striženje - vijuge</a></p>
 
+<div class="row">
+<div class="col" style="--span:3">
+
 #### **Igra - da razmigamo še prste na nogah in stopala**
 
 SPRETNI PRSTKI
 
 Imate 60 sekund časa, da s prsti nog poberete kar največ riževih vrečk, rutk, kostanjev, brisačk, papirja in jih prinesete v obroč (postavimo ga na razdaljo dveh metrov).
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/prifrizerki/nogice2..png" alt="" loading="lazy"></figure>
+
+</div>
+</div>
+
+</div>
+</div>

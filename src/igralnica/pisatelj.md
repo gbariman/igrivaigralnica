@@ -5,7 +5,10 @@ description: "Pusto petkovo popoldne je in Maja se na smrt dolgočasi. »Mama, l
 thumbnail: /images/igralnica/pisatelj/naslov.png
 ---
 
-<figure><img src="/images/igralnica/pisatelj/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/pisatelj/naslov-d0d1c7.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – O Maji, ko bo velika / Bina Štampe Žmavc**
 
@@ -36,11 +39,21 @@ Tukaj se lahko igrate igro– **Povej žensko obliko poklica**. Starš pove pokl
 
 <p class="button"><a href="https://www.mojaizbira.si/poklici">POKLICI</a></p>
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/pisatelj/IMG_20200322_185030.jpg" alt="" loading="lazy"></a></figure>
+
+<div class="center">
 
 #### **Izdelajte:**
 
 #### **Naredi si svoj zvezek**
+
+</div>
+
+<div class="row">
+<div class="col" style="--span:3">
 
 **Potrebujete:**
 
@@ -50,7 +63,13 @@ Tukaj se lahko igrate igro– **Povej žensko obliko poklica**. Starš pove pokl
 - Ravnilo
 - Olfa nož
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/pisatelj/IMG_20200322_184657.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 **Navodila za izdelavo:**
 
@@ -62,11 +81,23 @@ Tukaj se lahko igrate igro– **Povej žensko obliko poklica**. Starš pove pokl
 
 In tvoj osebni zvezek je končan.
 
+<div class="row">
+<div class="col" style="--span:2">
+
 <figure><img src="/images/igralnica/pisatelj/IMG_20200322_184801.jpg" alt="" loading="lazy"></figure>
+
+</div>
+<div class="col" style="--span:2">
 
 <figure><img src="/images/igralnica/pisatelj/IMG_20200322_184826.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:2">
+
 <figure><img src="/images/igralnica/pisatelj/IMG_20200322_185007.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 #### **Ustvarjaj**
 
@@ -80,6 +111,9 @@ V tvoj novi zvezek nariši:
 Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko začne - pri vsakem poklici nariši orodje ali napravo, ki jo oseba uporablja pri svojem delu.
 
 <p class="button"><a href="/s/10745-narisi-orodje.pdf">Prenesi nalogo</a></p>
+
+</div>
+</div>
 
 #### **Aktivna igra**
 

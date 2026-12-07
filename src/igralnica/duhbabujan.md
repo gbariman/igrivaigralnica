@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/duhbabujan/nas.jpg
 
 <figure><img src="/images/igralnica/duhbabujan/nas-c1305f.jpg" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Duh Babujan se predstavi / Sebastijan Pregelj**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/duh-babujan-se-predstavi> ali pa jo preberete spodaj.
@@ -24,6 +27,9 @@ Najprej se je neprijetnost zgodila moji sestrici. Ko je naletela na človeško m
 Dokler se ni neprijetnost zgodila mojemu očetu, ki je že tako bolj godrnjave sorte. Samo poslušajte. Neko popoldne je dremal pod mizo. Mislil je, da je varen, ampak kaj ko se je človeška mama ravno takrat spravila k pospravljanju! Ko je naletela na očeta, ki jo je samo debelo pogledal, je javknila: »Kakšna grda, umazana cunja pa je to?!« Z obema rokama ga je zgrabila in odnesla v kopalnico. Zbasala ga je v pralni stroj, vsipala pralni prašek in vključila program za zelo zamazano perilo. Ko se je stroj nehal vrteti, je bilo očetu slabo. Rigal je in kolcal in pri tem spuščal milne mehurčke. Vsi smo se mu smejali, očetu pa ni bilo do smeha. Rekel je, da mu je vsega dovolj, in nam naročil, naj spakiramo, ker odhajamo drugam. Mama in sestrica sta ga ubogali, jaz pa sem se uprl, da ne grem nikamor. »Tu imam prijatelje!« Nekaj časa smo se prepirali, nazadnje pa je oče popustil. Rekel je, da sem dovolj velik. Če želim ostati, lahko ostanem. In tako sem ostal.
 
 Sprva sem bil še kako zadovoljen! Zvečer me ni nihče podil spat in zjutraj me ni nihče budil. Televizijo sem lahko gledal, kolikor sem hotel in kadar sem hotel. Ampak stvari se spreminjajo. Človeška mladička sta odrasla in odšla od doma. Ker je bila vila za človeškega očeta in mamo prevelika, sta nekega dne odšla tudi ona dva. Čakal sem, da se vrneta ali da se vselijo novi ljudje, a se ni zgodilo. Hiša je samevala in jaz prav tako. Od takrat je tako minilo veliko let. Potem pa sem se odločil, da temu naredim konec. Vendar nisem mogel kar tako ven, na ulico. Ljudje bi se prestrašeno razbežali. Vaši očetje in mame bi kričali, da je duh in da straši. Reši se, kdor se more! Zato sem odšel med otroke. Najprej sem spoznal Petra, nato še njegove prijatelje. Zdaj je vila ob popoldnevih spet polna otrok in nikomur ni več dolgčas!
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -44,7 +50,11 @@ Kakšno zagotovo lahko preberete preden odidete v posteljo.
 
 <figure><a href="https://www.easypeasyandfun.com/paper-roll-bee-craft-for-kids/"><img src="/images/igralnica/duhbabujan/lutka.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <https://www.pinterest.com/pin/714172453384016499/>
+
+</div>
 
 #### **Ustvarjajte - Duhec lutka**
 
@@ -85,3 +95,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in izstrižite po črti
 **OGLEDALO**
 
 Igra v paru ali skupini. Eden giba, drugi mu zrcalno sledi. Najprej stoji blizu. Nato lahko otežimo nalogo z večjo razdaljo med njima. Zrcalu lahko sledi tudi več otrok ali cela družina.
+
+</div>
+</div>

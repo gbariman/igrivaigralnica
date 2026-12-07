@@ -7,9 +7,11 @@ thumbnail: /images/telovadnica/sadje/naslov12.png
 
 <figure><img src="/images/telovadnica/sadje/naslov12.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/sadje/pjimage-24.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **RDEČE ČEŠNJE RADA JEM**
 
@@ -65,7 +67,12 @@ On/ona odgovorita tako, da zapoje:
 
 **z vami bom na rajžo šla.**
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/sadje/pjimage-26.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **SADNA SOLATA**
 
@@ -77,7 +84,12 @@ On/ona odgovorita tako, da zapoje:
 
 Po prostoru razporedimo barvne papirčke. Z otroki skupaj naštevamo sadeže in ugotavljamo, katere barve so. Otroci nato prosto tekajo po prostoru. Na naš klic imena določenega sadeža stečejo k papirčkom in poberejo vse papirčke tiste barve, ki je značilna za klicani sadež.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/sadje/pjimage-25.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **LUBENICA**
 
@@ -117,7 +129,15 @@ ko želimo končati, zapojemo:
 
 **nekega dne pa je počila** (pademo na tla).
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/sadje/pjimage-27.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **SADJE – ZELENJAVA – IMENA – ŽIVALI**
 
@@ -129,7 +149,15 @@ ko želimo končati, zapojemo:
 
 S kredo narišemo na tla pravokotnik, ki ga razdelimo na šest delov. V vsak kvadrat napišemo začetno črko, nato pa po eni nogi skačemo po njih in govorimo imena sadja, zelenjave, ljudi ali živali. Primer: ananas, jabolko, limona, kivi, hruška, banana.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/sadje/pjimage-28.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **ALI JE TO?**
 
@@ -140,3 +168,9 @@ S kredo narišemo na tla pravokotnik, ki ga razdelimo na šest delov. V vsak kva
 **Opis:**
 
 Eden od igralcev si zamisli eno vrsto sadja. Ostali ugibajo za katero vrsto sadja gre. Odgovarja se lahko samo z DA ali NE.
+
+</div>
+</div>
+
+</div>
+</div>

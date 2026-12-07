@@ -5,7 +5,10 @@ description: "Nekega poletnega dne je proti večeru nad mesto prihitela besneča
 thumbnail: /images/igralnica/nevihta/naslovnica.png
 ---
 
-<figure><img src="/images/igralnica/nevihta/naslovnica.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/nevihta/naslovnica-14b97e.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica –** **Malo velikanske čarovnije / Žiga X Gombač**
 
@@ -123,6 +126,9 @@ Mihec je odkimal.
 
 “Na moč podobnega,“ se je nasmehnila babica. “Iz ta velike skodelice.“
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Je tudi tebe strah, ko grmi?
@@ -204,3 +210,6 @@ Pobarvanko na temo vremena lahko dobiš na spodnji povezavi. Uživajte v barvanj
 <p class="button"><a href="/s/vreme-pobarvanka.pdf">Pobarvanka - vreme</a></p>
 
 ####
+
+</div>
+</div>

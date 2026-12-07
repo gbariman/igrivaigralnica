@@ -5,9 +5,11 @@ description: ""
 thumbnail: /images/igralnica/kootrokzboli/naslov-bolnisnica.png
 ---
 
-<figure><img src="/images/igralnica/kootrokzboli/naslov-bolnisnica.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/kootrokzboli/naslov-bolnisnica-308c5b.png" alt="" loading="lazy"></figure>
 
----
+<hr>
+
+<div class="center">
 
 #### Ni vedno vse tako lepo, kot si zamislimo. Ko otrok zboli, je naša največja želja, da bi ozdravel. Še posebno hudo je, ko je v bolnišnici.
 
@@ -17,7 +19,12 @@ thumbnail: /images/igralnica/kootrokzboli/naslov-bolnisnica.png
 
 #### **Le pogumno, mali junaki!**
 
----
+</div>
+
+<hr>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### ⭐️**BRANJE PRAVLJIC**
 
@@ -133,6 +140,9 @@ Naprstne lutke so nadvse praktične saj so majhne, mehke in z njimi se lahko igr
 
 Starš vozi avtomobilček po otroku in ga masira. Pri tem lahko opisuje, kje se avto pelje, koga vse sreča, kaj vse se mu zgodi na cesti. Vlogi lahko tudi zamenjata.
 
+</div>
+<div class="col" style="--span:6">
+
 #### ⭐️**BRANJE PESMIC**
 
 Priporočam LONČEK NA PIKE (Anja Štefan). Pesmice so kratke in nadvse simpatične. Jaz že skoraj vse znam na pamet 😁 .
@@ -233,3 +243,6 @@ Otrok uredi tulce najmanjšega do največjega. Nato poskusi ponovno, le da ima t
 #### ⭐️**KNJIGA ŠTIRI ČRNE MRAVLJICE**
 
 V knjigi ŠTIRI ČRNE MRAVLJICE (Anja Štefan) so kratke, hudomušne in navihane zgodbice, ki jih bo otrok hotel poslušati ves čas. Meni je najljubša tista, v kateri so mravlje jedle mandarine.
+
+</div>
+</div>

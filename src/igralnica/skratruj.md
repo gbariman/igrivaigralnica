@@ -5,7 +5,10 @@ description: "V krošnji divje jablane je v skritem duplu spal škrat Ruj. Sonč
 thumbnail: /images/igralnica/skratruj/naslov.png
 ---
 
-<figure><img src="/images/igralnica/skratruj/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/skratruj/naslov-187dad.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Škrat Ruj si želi leteti / Tinka Bačič**
 
@@ -129,6 +132,9 @@ Ob koncu zime so bila velika dela zaključena in na prvi pomladni dan so Bober, 
 
 In že je vzletel pustolovščinam naproti. Letel je nad gozdom, nad reko, ki se je kot srebrn trak vila daleč spodaj, se dvignil visoko med oblake, zavil proti goram, ki so se risale na obzorju … In bilo je še bolje kakor v sanjah – ker je bilo resnično.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je sanjal škrat Ruj?
@@ -161,7 +167,11 @@ Sledite navodilom na sliki. Na koncu lahko letalo tudi pobarvate.
 
 <figure><a href="https://www.pngitem.com/middle/mwmwhw_make-paper-airplane-step-by-step-hd-png/"><img src="/images/igralnica/skratruj/na-rt-za-letalo.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <https://www.pngitem.com/middle/mwmwhw_make-paper-airplane-step-by-step-hd-png/>
+
+</div>
 
 #### **Vaja - poveži predmet in njegovo senco**
 
@@ -174,3 +184,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 LETALA – POTRES – POPLAVA
 
 Družinski člani prosto tekajo po prostoru, na ukaz morajo opraviti dogovorjeno nalogo. Uporabljamo tri različne ukaze, ki jih dajemo v poljubnem vrstnem redu, Nalogo poskušajo opraviti čim hitreje. Na ukaz: »POTRES« vsi stečejo k steni in se naslonijo nanjo, »POPLAVA« vsi splezajo na najbližji predmet (kavč, stol…), »LETALA« vsi počepnejo.
+
+</div>
+</div>

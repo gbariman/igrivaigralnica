@@ -5,7 +5,10 @@ description: "Medved Mitja je zapustil svoj dom na Jelševi planoti, da bi si og
 thumbnail: /images/igralnica/medvedjadogodivscina/naslov.png
 ---
 
-<figure><img src="/images/igralnica/medvedjadogodivscina/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/medvedjadogodivscina/naslov-4aff69.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – V tujem gozdu / Boštjan Gorenc - Pižama**
 
@@ -22,6 +25,9 @@ Preostali trije medvedi so se sprva zastrmeli v Mitjo, se spogledali in še sami
 Tedaj pa se je pripetila nezgoda. Ko se je Brane krohotal z nazaj usločeno glavo, je s hrasta, pod katerim je stal, padel želod in pristal naravnost v njegovem sapniku. Brane je zakašljal, a želod se ni premaknil. Začelo ga je dušiti in hlastal je za zrakom. Njegovi prijatelji so kot okamneli strmeli vanj in začeli klicati na pomoč. Branetu to vpitje ni čisto nič pomagalo. Zato pa mu je pomagal Mitja. Planil je za njegov hrbet, ga objel čez prsi in ga stiskal toliko časa, da je želod poletel Branetu iz grla in se z vso silo zapičil v lubje sosednjega drevesa.
 
 Brane se je sesedel na tla in globoko sopel, da bi prišel k sebi. Ko si je dovolj opomogel, je vstal in objel Mitjo. »Hvala za pomoč, čeprav smo se norčevali iz tebe,« je rekel s tresočim glasom. »In oprosti za vse predsodke. Ta prijem sem videl prvič. Očitno Jelšanarji le niste tako zaostali, kot se govori.« Mitja ga je prijateljsko boksnil v ramo. »Seveda sem ti pomagal. Le res brezčuten medved ne bi pomagal drugemu medvedu v stiski. Veš kaj? Od dolge poti sem kar sestradan. Če imate kaj dobrega za pod zob, vam rade volje povem, kako živimo na Jelševi planoti.« Brane je prikimal in skupaj z drugimi Želodnikovci so popotniku pripravili obed. Med cmokanjem jim je Mitja pojasnil vse o svojem domačem kraju, in ko so zvečer legli k počitku, niso imeli bolj polnih samo želodcev, ampak so bile bolj polne tudi njihove glave.
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -65,3 +71,6 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in starši najprej izst
 **BOBNANJE**
 
 Bobnanje lahko izvajamo kot odmev danega ritma. Lahko pa začnemo z enostavnim bobnanjem po tleh – ko vsi ujamemo ritem, lahko udarjamo tudi po sebi.
+
+</div>
+</div>

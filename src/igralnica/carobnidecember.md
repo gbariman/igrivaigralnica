@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/carobnidecember/NASLOV.png
 
 <figure><img src="/images/igralnica/carobnidecember/NASLOV.png" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Čarobni ježek/Tomo Kočar**
 
 Pravljico lahko najdete na povezavi: [https://www.lahkonocnice.si/pravljice/carobni-jezek](https://www.lahkonocnice.si/pravljice/spelin-stor) ali pa jo preberete spodaj. Lahko pa jo najdete tudi na vaši najljubši podcast aplikaciji – Lahko noč, otroci! Jaz uporabljam Castbox.
@@ -120,6 +123,9 @@ Izbrana oseba zapusti prostor. Ostali igralci v tem času skrijejo en predmet, p
 - Smrečico lahko izdelaš tudi iz več kvadratov.
 - Pikice nariši z zlatim flomastrom.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/igralnica/carobnidecember/IMG_20201129_095855K.jpg" alt="" loading="lazy"></figure>
 
 **Namig za ustvarjanje:**
@@ -184,3 +190,6 @@ Izbrana oseba zapusti prostor. Ostali igralci v tem času skrijejo en predmet, p
 <figure><img src="/images/igralnica/carobnidecember/bo-i-no-ito.png" alt="" loading="lazy"></figure>
 
 <p class="button"><a href="https://www.semenarna.si/Bozicno-zito/-Bozicno-zito/">Kako sejemo žito?</a></p>
+
+</div>
+</div>

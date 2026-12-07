@@ -5,7 +5,10 @@ description: "Nekega dne se je rovka odločila, da bo na vrtu posadila radič. Z
 thumbnail: /images/igralnica/vrtnaprigoda/NASLOV.png
 ---
 
-<figure><img src="/images/igralnica/vrtnaprigoda/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/vrtnaprigoda/NASLOV-c3b457.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Rovkin radič / Nina Mav Hrovat**
 
@@ -85,6 +88,9 @@ Kaj pa požrešni bramor? Poslušajte, morda se na vrtu še vedno sliši njegov 
 
 Odlično! Brez skrbi, te prigode s koprivami bramor zlepa ne bo pozabil, vi pa za vsak slučaj vsak dan vadite: brrrru, trrru, drrrru…
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kaj je posadila rovka na vrtu?
@@ -106,7 +112,7 @@ Veš kdo so varuhi našega vrta? Raziskuj in si pomagaj s spodnjo povezavo.
 
 #### **Ustvarjajte - Urejen vrtiček**
 
-<div class="gallery"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142111.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142126.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142159.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142214.jpg" alt="" loading="lazy"></div>
+<div class="gallery" style="--per-row:2"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142111.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142126.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142159.jpg" alt="" loading="lazy"><img src="/images/igralnica/vrtnaprigoda/IMG_20200604_142214.jpg" alt="" loading="lazy"></div>
 
 **Potrebujete:**
 
@@ -147,3 +153,6 @@ V PRVI LUKNJI MIŠKA SPI, (palec skrijemo v levo dlan)
 V DRUGI LUKNJI KRTEK SPI: (palec skrijemo v desno dlan)
 
 NINAJ, NINAJ, NINAJ, NI! (zazibamo obe dlani)
+
+</div>
+</div>

@@ -5,7 +5,10 @@ description: "Že podnevi je začelo padati in proti večeru se je dež še okre
 thumbnail: /images/igralnica/misjadruzina/naslov.png
 ---
 
-<figure><img src="/images/igralnica/misjadruzina/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/misjadruzina/naslov-cbad58.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Miškam na pomoč / Tomo Kočar**
 
@@ -83,6 +86,9 @@ Mišak je skomignil. Pri vseh spretnostih, ki so jih pokazali prebivalci gozda, 
 
 »Jaz pa upam, da ima vsak koga, s katerim lahko deli pogled nanjo,« se je Mišika stisnila k njemu in zazehala.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Za koga ni bilo jutro prav nič lepo?
@@ -152,3 +158,6 @@ Pri nas pa stene pleskamo, pleskam, pleskamo, pri nas pa stene pleskamo od jutra
 Potem pa v hiško zlezemo, zlezemo, zlezemo in radi se imamo od jutra do večera. (se objamemo)
 
 <div class="video"><iframe src="https://www.dailymotion.com/embed/video/xcx4ef" title="Video" loading="lazy" allowfullscreen></iframe></div>
+
+</div>
+</div>

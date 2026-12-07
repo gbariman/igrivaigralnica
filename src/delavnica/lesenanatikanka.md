@@ -5,6 +5,9 @@ description: "Lesena igrača za otroke, izdelaj si jo sam, vaja za finomotoriko"
 thumbnail: /images/delavnica/lesenanatikanka/lesenanatikanka.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## LESENA NATIKANKA
 
 **SREDSTVA:**
@@ -16,7 +19,7 @@ thumbnail: /images/delavnica/lesenanatikanka/lesenanatikanka.png
 - vrvica
 - škatla
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -25,10 +28,16 @@ thumbnail: /images/delavnica/lesenanatikanka/lesenanatikanka.png
 3. Vse kolutke dobro zbrusi z brusnim papirjem.
 4. Kolutke pospravi v škatlico in dodaj krajšo vrvico, ki ji na koncu narediš večji vozel.
 
----
+<hr>
 
 **CILJI IGRE/IGRAČE:**
 
 Otrok niza lesene kolutke na vrvico in s tem razvija fino motoriko.
 
+</div>
+<div class="col" style="--span:6">
+
 <figure><img src="/images/delavnica/lesenanatikanka/IMG_20201230_184250.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

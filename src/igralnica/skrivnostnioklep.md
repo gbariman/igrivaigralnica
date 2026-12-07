@@ -5,7 +5,10 @@ description: "V Mladem gozdu so bile same nove hiše, same mlade družine. Le en
 thumbnail: /images/igralnica/skrivnostnioklep/naslov.png
 ---
 
-<figure><img src="/images/igralnica/skrivnostnioklep/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/skrivnostnioklep/naslov-e2dc4f.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica –** **Skrivnostni oklep / Damjana Kenda Hussuali**
 
@@ -46,6 +49,9 @@ V Mladem gozdu je še vedno slišati otroški živ-žav. Kadar pa otrok ni nikje
 - Kaj je šla nabirat veverica Mimi?
 - Kaj se ji je pripetilo ko je šla po marelice?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Klikni na spodnji link in se nauči kaj novega o želvi.
@@ -83,3 +89,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži sliko z njegovo 
 Vodja igre skrit igra na male inštrumente. Ostali morajo ugotoviti na kateri inštrument igra. Tisti, ki po zvoku prepozna inštrument, je naslednji vodja.
 
 <figure><img src="/images/igralnica/skrivnostnioklep/liistrumenti.png" alt="" loading="lazy"></figure>
+
+</div>
+</div>

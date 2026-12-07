@@ -5,7 +5,10 @@ description: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar
 thumbnail: /images/igralnica/jureinsreca/2..png
 ---
 
-<figure><img src="/images/igralnica/jureinsreca/2..png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/jureinsreca/2.-02d862.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Maček Jure in prijatelji: Sreča / Sebastijan Pregelj**
 
@@ -64,6 +67,9 @@ Medtem ko je prijatelj nepremično stal, sem se sam počasi približal otrokom.
 - Kako še drugače rečemo prehodu za pešce?
 - Kaj pomeni pregovor: Konec dober, vse dobro?
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Znaš pravilno prečkati cesto? Na spodnji povezavi lahko obnoviš svoje znanje in se mogoče še kaj novega naučiš.
@@ -74,9 +80,18 @@ Znaš pravilno prečkati cesto? Na spodnji povezavi lahko obnoviš svoje znanje 
 
 #### **Izdelaj igro - ŽOGICE NA PLADNJU**
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/jureinsreca/IMG_20200818_155746.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/jureinsreca/IMG_20200818_155900.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 **Potrebujete:**
 
@@ -106,3 +121,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži žogi, ki sta en
 #### **IGRA Z ŽOGO -** PAZI, DA ŽOGA NE UIDE
 
 Družina stopi v krog z razkrečenimi nogami, tako, da se dotikajo drug drugega s stopali. Sredi kroga je žoga (ki je lahko enkrat večja, drugič manjša), ki si jo z rokami podajate ter jo poskušate drugemu skotaliti med nogami (kot bi želeli dati gol). To lahko preprečite samo z rokami. Žoga se sme kotaliti samo po tleh.
+
+</div>
+</div>

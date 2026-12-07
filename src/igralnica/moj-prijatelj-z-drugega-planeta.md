@@ -5,11 +5,18 @@ description: "Zakaj?"
 thumbnail: /images/igralnica/moj-prijatelj-z-drugega-planeta/naslovnica.png
 ---
 
-<figure><img src="/images/igralnica/moj-prijatelj-z-drugega-planeta/naslovnica.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/moj-prijatelj-z-drugega-planeta/naslovnica-790d74.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="center">
 
 Tale igralnica je pa malo drugačna kot ponavadi. :)
 
 #### Temelji na knjigi **MOJ PRIJATELJ Z DRUGEGA PLANETA**, avtorice Rocio Bonilla.
+
+</div>
 
 Kratka pravljica s čudovitimi ilustracijami me je navdušila, ker poudarja razmišljanje s svojo glavo in postavlja vprašanje, ki si ga lahko pogosto zastavimo - zakaj? Zakaj se prepustimo okoliščinam, ne da bi zares razmislili, zakaj nekdo nekaj stori ali reče?
 
@@ -36,6 +43,9 @@ Toplo priporočam. 😉
 
 ####
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Raziskujte**
 
 Imate doma še kakšno knjigo v kateri nastopajo vesoljci oziroma bitja z drugega planeta? Raziskujte med knjižnimi policami. Kaj ste našli? Sporočite mi preko FB strani ali pošljite fotografijo knjige s kratkim vtisom - kaj vam je bilo najbolj všeč in česa ste se naučili. 😊
@@ -60,9 +70,18 @@ Imate doma še kakšno knjigo v kateri nastopajo vesoljci oziroma bitja z drugeg
 3. Ko se barva posuši, nalepite oči iz papirja ter narišite noge in roke, da nastane zanimiv in skrivnosten prijatelj iz vesolja.
 4. Poimenujte ga in ime napišite ob sliko. :)
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/moj-prijatelj-z-drugega-planeta/vesolj-ek-bobi.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/moj-prijatelj-z-drugega-planeta/vesolj-ek-estera.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 #### **Vaje za opazovanje in grafomotoriko**
 
@@ -83,3 +102,6 @@ V tej igri se igralci pretvarjajo, da so prišli na zemljo in v roke dobili neka
 Njihova naloga je, da skupaj ugotovijo kaj je. Igrajo se, kot da stvar prvič vidijo. Najprej jo opišejo (kakšne je oblike, kakšne je barve), potem preverijo trdoto (je mehka, je trda), preverijo temperaturo (je topla, je hladna), ugotavljajo kakšnega vonja je in na koncu jo okušajo. Najprej jo samo poližejo, nato pa dajo celo v usta in jo počasi topijo in grizejo. Ugotavljajo, kakšnega okusa je. Je dobra, je sladka, je slana?
 
 Za celotno igro si vzemite dovolj časa, tako da zares prebudite vse čute. Pa ne skrbite glede packanja - tudi to je zabava. :)
+
+</div>
+</div>

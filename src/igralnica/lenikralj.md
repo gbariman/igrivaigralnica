@@ -5,7 +5,10 @@ description: "Nekoč je živel kralj, tako len, da se mu še zehati ni ljubilo. 
 thumbnail: /images/igralnica/lenikralj/naslov.png
 ---
 
-<figure><img src="/images/igralnica/lenikralj/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/lenikralj/naslov-e9668c.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Lenobni kralj in strašni zmaj / Tomo Kočar**
 
@@ -99,6 +102,9 @@ Zmaj je tako ostal med drevesi, minister pa je kralja s posteljo vred odpeljal p
 
 »Oni imajo v nogah, drugi pa v glavi,« je skomignil kralj in se lenobno pretegnil.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako len je bil kralj?
@@ -142,9 +148,18 @@ Poznaš še kakšno zgodbo v kateri nastopa zmaj? Raziskuj po knjižnih policah.
 
 **Zmaja lahko uporabite tudi za umiritev jeze. Ko je nekdo jezen mora 5x pihniti v zmaja. Prepričana sem, da se bo jeza v trenutku umirila.**
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/lenikralj/IMG_20210113_131231.jpg" alt="" loading="lazy"></figure>
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/lenikralj/IMG_20210113_131445.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
 
 #### **Vaje za opazovanje in grafomotoriko**
 
@@ -157,3 +172,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži kroni, ki sta en
 <figure><img src="/images/igralnica/lenikralj/g1677.png" alt="" loading="lazy"></figure>
 
 En igralec leži na tleh kot speči zmaj in miži. Zraven njega položimo ključ. Ostali igralci ga morajo skrivoma vzeti. Če jih zmaj zasliši, se prebudi in zarjove. Tisti, ki mu uspe ukrasi ključ, je potem v naslednjem krogu zmaj.
+
+</div>
+</div>

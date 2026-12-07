@@ -7,9 +7,11 @@ thumbnail: /images/telovadnica/zabe/NASLOV5.png
 
 <figure><img src="/images/telovadnica/zabe/NASLOV5.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="card card-left">
 <figure><img src="/images/telovadnica/zabe/pjimage-22.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **ŽABE IN ŠTORKLJA**
 
@@ -21,7 +23,12 @@ thumbnail: /images/telovadnica/zabe/NASLOV5.png
 
 Izberete si nekoga, ki predstavlja štorkljo. Ostali se uležejo na trebuh v obliki kroga, tako da imajo glave proti sredini. Iztegnejo noge in se primejo za roke. Žabice so čisto pri miru. Štorklja hodi okoli njih in tistega, ki se premakne, povleče za noge ven iz kroga. Ostale žabice mu lahko pomagajo tako, da ga držijo za roke. Tisti, ki ga štorklja potegne ven iz kroga se spremeni v štorkljo in mu pomaga. Zadnji ki ostane je zmagovalec in v novi igri postane štorklja.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/zabe/pjimage-19.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **LOVLJENJE**
 
@@ -41,7 +48,12 @@ Na tleh označite štiri luže (trak, rjuha). V lužah prebivajo žabe, ki hodij
 
                                DA TE ŠTORKLJA NE POJE!
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/zabe/pjimage-23.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **ŽABJI POLIGON**
 
@@ -66,7 +78,15 @@ Te štiri naloge razporedimo 10 metrov narazen tako, da naredite krog. (razdaljo
 
 Otrok in odrasel gresta lahko večkrat čez poligon.
 
+</div>
+</div>
+
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/zabe/pjimage-20.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **ŽABICA IZ PAPIRJA – MINI POLIGON**
 
@@ -80,9 +100,17 @@ Otrok in odrasel gresta lahko večkrat čez poligon.
 
 Izdelajte žabo iz papirja. Nato pa z različnimi predmeti postavite pot. Vaša naloga je, da žabico popeljete (žabica skače) skozi poligon, tako da se ne dotakne ovir, ki so na poti.
 
+</div>
+</div>
+
 <p class="button"><a href="/s/aba.jpg">Kako narediš žabico iz papirja</a></p>
 
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/zabe/pjimage-21.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev:
 
@@ -95,3 +123,9 @@ Izdelajte žabo iz papirja. Nato pa z različnimi predmeti postavite pot. Vaša 
 **Opis:**
 
 Vsak poišče večji ploščat kamenček. Postavite se na črto, kamenček pa si položite na nart noge in ga skušajte prenesti do dogovorjenega mesta. Zmaga tisti, ki prvi uspe priti do cilja, ne da mu pade kamen na tla.
+
+</div>
+</div>
+
+</div>
+</div>

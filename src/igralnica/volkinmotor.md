@@ -5,7 +5,10 @@ description: "V gozdu je živel volk, ki je imel strašno rad novotarije. Vsako 
 thumbnail: /images/igralnica/volkinmotor/naslov.png
 ---
 
-<figure><img src="/images/igralnica/volkinmotor/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/volkinmotor/naslov-9e8d22.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Zakaj hodi volk po svetu peš / Ana Duša**
 
@@ -60,6 +63,9 @@ In od takrat naprej hodi volk po svetu samo še peš.
 po rezijanski ljudski
 
 VIR: Zverinice iz Rezije, ujel in udomačil Milko Matičetov. Ljubljana: Mladinska knjiga, 2010
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -118,3 +124,6 @@ In si reče: » To ni zame.
 Sem pač volk in ne gospod!«
 
 **(Iz knjige: Lonček na pike - Anja Štefan)**
+
+</div>
+</div>

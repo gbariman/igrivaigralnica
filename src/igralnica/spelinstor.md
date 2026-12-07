@@ -5,7 +5,10 @@ description: "V nekem gozdu je živela škratinja Špela, ki si je dom ustvarila
 thumbnail: /images/igralnica/spelinstor/naslov.png
 ---
 
-<figure><img src="/images/igralnica/spelinstor/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/spelinstor/naslov-f41ca2.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Špelin štor / Nina Mav Hrovat**
 
@@ -105,6 +108,9 @@ plešem, pojem, juhuhu!
 
 ko prijatelji so tu!«
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kje je živela Špela?
@@ -162,3 +168,6 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in poveži sliko z njegovo 
 <figure><img src="/images/igralnica/spelinstor/IMG_20200623_181105NOVA.jpg" alt="" loading="lazy"></figure>
 
 Igra se odvija tako, da izbrani slepi miši, ki so jo določili z izštevanko, okoli oči zavežejo trak ali šal, tako trdno, da jih ne more videti. Potem jo zavrtijo okoli osi in se razbežijo. Bistvo igre je, da miško lahko cukamo, jo kličemo in ko se obrne proti nam, zbežimo. Igra je končana, ko miška nekoga ujame. Nato je na vrsti naslednji igralec.
+
+</div>
+</div>

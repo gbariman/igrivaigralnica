@@ -5,7 +5,10 @@ description: "Miška ima rojstni dan. Danes si bo privoščila največji oreh, k
 thumbnail: /images/igralnica/omiski/NASLOV.png
 ---
 
-<figure><img src="/images/igralnica/omiski/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/omiski/NASLOV-caeacc.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – O miški, ki je oklofutala medveda / Aksinja Kermauner**
 
@@ -87,6 +90,9 @@ Uh, uh. Zdaj je miško postalo pošteno sram! Saj bi skoraj premikastila mišjak
 
 In nazaj!
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Ali je miška našla oreh v shrambi?
@@ -142,11 +148,18 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in štetje se lahko za�
 
 <p class="button"><a href="/s/tevilke.pdf">Številke</a></p>
 
----
+</div>
+</div>
+
+<hr>
 
 <figure><a href="http://www.buca.si/display.php?id=406f5b9d1be9d4813acfb525d0b3c172"><img src="/images/igralnica/omiski/pi-an-ek-pik.jpg" alt="" loading="lazy"></a></figure>
 
+<div class="caption">
+
 Vir slike: <http://www.buca.si/display.php?id=406f5b9d1be9d4813acfb525d0b3c172>
+
+</div>
 
 #### Priporočam - knjiga PIŠČANČEK PIK (Marja Manček)
 

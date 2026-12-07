@@ -7,6 +7,9 @@ thumbnail: /images/igralnica/vitez/vitez_naslov.png
 
 <figure><img src="/images/igralnica/vitez/vitez_naslov.jpg" alt="" loading="lazy"></figure>
 
+<div class="row">
+<div class="col" style="--span:6">
+
 #### **Pravljica – Pravo delo za pravega viteza  / Tomo Kočar**
 
 Pravljico lahko najdete na povezavi: <https://www.lahkonocnice.si/pravljice/pravo-delo-za-pravega-viteza> ali pa jo preberete spodaj.
@@ -22,6 +25,9 @@ Hrabri vitez je nadaljeval pot. Ko se je potoček umiril in razširil, je opazil
 Pot ga je vodila skozi gozdič, na koncu katerega se je odprl pogled na mesto. Velike hiše in hrup ga niso zmedli. Za viteza se pač povsod najde priložnost. In res je zaslišal presunljivo kričanje. Pred seboj je zagledal množico, zbrano ob vznožju hribčka, vrh katerega je mlado dekle v čipkastih oblačilih vpilo na pomoč. Na glavi je imelo zlato kronico. Nedvomno je bila princesa! Grozeče se ji je približeval velikan. Vitez se je za hip začudil množici, ki je samo strmela v ubogo princesko v težavah, a se takoj za tem pognal po hribčku in s palico neusmiljeno zamahnil proti velikanu. Od nekod sta pritekla v pisane cunje oblečena možaka in ga poskusila ustaviti, toda mladi vitez je neustrašno podil velikana, ki se je nerodno izmikal, dokler ni telebnil vznak in pri tem požel bučen aplavz. »Si znorel! Vse boš uničil,« je nekdo le zgrabil viteza, da ni mogel več udrihati naokrog. »Pusti ga, Beno, publika je navdušena,« je rekla princeska in objela zmedenega viteza. Iz ozadja se je prikazalo še več pisano oblečenih ljudi. Celo velikan se je nekako spravil na noge, le da se je zdaj zdel pol manjši. Skupaj so se obrnili proti množici pod hribčkom. »Ne glej tako neumno, no,« je rekel tisti, ki ga princesa nagovorila z Benom. »Prikloni se že!« Vitez se je priklonil in ljudje spodaj so navdušeno zaploskali. Potem so se priklonili še skupaj, pa princeska posebej, pa Beno in velikan in nato še vitez s princesko, tako da so postali že pošteno utrujeni, preden se je množica spodaj razšla. »Ga bomo vzeli v gledališko skupino, kajne?« je rekla princeska. »Če mi ne bo vsakič polomil hodulj,« je kislo prikimal velikan.
 
 Vitez je zmedeno pogledoval naokrog, a dekle, ki je med tem že snelo krono, mu je bilo všeč, pa čeprav očitno ni bila prava princeska. »Napad ste le zaigrali, kajne?« je uganil. »Seveda, vse je bila le igra,« je dejal Beno. »Ampak ploskali so pa zares?« je vprašal vitez. »Vsak večer,« je pokimala princeska, ki to ni bila. »Ob sobotah in nedeljah po dvakrat. Boš naš vitez?« Fant se je po dolgem času široko nasmehnil: »Seveda! Pravi vitez je pripravljen na vse!«
+
+</div>
+<div class="col" style="--span:6">
 
 #### **Pogovor z otrokom**
 
@@ -65,6 +71,9 @@ Prenesite si datoteko na svoj računalnik, natisnite pdf in reševanje se lahko 
 #### **Igra - Nasprotujoči otroci**
 
 Vodja igre daje navodila, ostali pa delajo ravno nasprotno. Če vodja igre na primer reče, naj bodo tiho, naj ostali govorijo, če jim reče naj sedejo, naj vstanejo in tako dalje.
+
+</div>
+</div>
 
 #### **Dodatek**
 

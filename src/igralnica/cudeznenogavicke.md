@@ -5,7 +5,10 @@ description: "V stari hiši je živela babica, ki je imela najraje na svetu svoj
 thumbnail: /images/igralnica/cudeznenogavicke/naslov.png
 ---
 
-<figure><img src="/images/igralnica/cudeznenogavicke/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/cudeznenogavicke/naslov-7cd99e.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Čudežne nogavičke/Neja Verbek**
 
@@ -32,6 +35,9 @@ Poiščite najstarejšo knjigo, ki jo najdete doma. Raziskujte in si odgovorite 
 - Znaš kaj prebrati?
 - V katerem jeziku je napisana?
 - Ima kakšne ilustracije?
+
+</div>
+<div class="col" style="--span:6">
 
 <figure><img src="/images/igralnica/cudeznenogavicke/131274401_298693881529143_7681401334211265692_nK.jpg" alt="" loading="lazy"></figure>
 
@@ -66,6 +72,18 @@ Prenesi si datoteko na svoj računalnik, natisni pdf in pobarvaj drugo nogavico 
 
 #### **Igra POSLUŠANJE**
 
+<div class="row">
+<div class="col" style="--span:3">
+
 Uporabimo zvončke, triangel ali drug mali inštrument, ki nekaj časa zveni (zveneč mali inštrument lahko izdelaš tudi doma – uporabi dva večja žeblja (10 cm ali večje). Enega priveži na vrvico, drugega pa uporabo za igranje). Otroci zaprejo oči in poslušajo – ko zvoka ne slišijo več, dvignejo roke ali naredijo katero od dogovorjenih poz (počep, se vležejo na tla, stopijo ob steno, se vsedejo na stol...).
 
+</div>
+<div class="col" style="--span:3">
+
 <figure><img src="/images/igralnica/cudeznenogavicke/rect2473.png" alt="" loading="lazy"></figure>
+
+</div>
+</div>
+
+</div>
+</div>

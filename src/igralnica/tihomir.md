@@ -5,7 +5,10 @@ description: "V hosti blizu Strahomira je živel medved po imenu Tihomir. Če ne
 thumbnail: /images/igralnica/tihomir/naslov.png
 ---
 
-<figure><img src="/images/igralnica/tihomir/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/tihomir/naslov-91f966.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Tihomir iz Strahomirja / Ida Mlakar Črnič**
 
@@ -103,6 +106,9 @@ Pa saj so mu vsi govorili, da bo nekoč srečal zverino.
 
 Tihomir pa je stopil v shrambo in prinesel velik lonček medu. In potem sta s prijateljico mravljico med večerjo mirno spregovorila o tem in onem.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo ime medvedu?
@@ -169,3 +175,6 @@ Na e-novice se lahko naročite na dnu strani [https://www.igrivaigralnica.com/](
 **OD KJE PRIHAJA ZVOK**
 
 Sedite v krogu, sredi kroga sedi eden izmed družinskih članov z zavezanimi očmi. Določimo enega člana in ta poškrablja z roko po tleh (kot miška). Srednji mora pokazati smer, od koder je slišal šum. Če ugane, zamenjata vlogi, sicer določimo drugega, ki bo poškrabljal z roko po tleh (ki bo miška).
+
+</div>
+</div>

@@ -5,11 +5,16 @@ description: ""
 thumbnail: /images/telovadnica/dnevnasoba/naslov.png
 ---
 
-<figure><img src="/images/telovadnica/dnevnasoba/naslov.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/telovadnica/dnevnasoba/naslov-90d1ce.png" alt="" loading="lazy"></figure>
 
----
+<hr>
 
+<div class="row">
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/dnevnasoba/pjimage-23.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Igra za ogrevanje: **1, 2, 3, 4**
 
@@ -25,7 +30,15 @@ Igralci prosto plešejo po prostoru. Vodja igre nato zakliče eno od številk od
 
 Izberete število (seštevek vseh rok in nog, ki jih imajo igralci). Nato morajo igralci skupaj prešteti koliko nog in rok je na kavču in koliko jih je na tleh.
 
+</div>
+</div>
+
+</div>
+<div class="col" style="--span:6">
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/dnevnasoba/pjimage-24.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **POKAŽI BARVO**
 
@@ -41,7 +54,15 @@ Dvema igralcema na hrbet pripnemo kos barvnega papirja. Oba igralca se postavita
 
 Dodajte še like. Igralca morata tako ugotoviti barvo in še lik (kvadrat, trikotnik, zvezda, srce...).
 
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/dnevnasoba/pjimage-25.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### **KDO JE VODJA?**
 
@@ -53,7 +74,12 @@ Dodajte še like. Igralca morata tako ugotoviti barvo in še lik (kvadrat, triko
 
 Igralec, ki ima na glavi klobuk, je vodja. Vsi ostali igralci ga morajo posnemati. Za njim morajo ponavljati vse kar dela, skače, hodi, se plazi,... Med igro vodja nenapovedano zakliče ime naslednjega igralca, ki vzame klobuk, si ga nadene na glavo in prevzame vlogo vodje.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/dnevnasoba/pjimage-27.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Spretnostna igra: **NOGOMET**
 
@@ -71,7 +97,12 @@ Cilj igre je, da samo s pihanjem v čez slamico spraviš žogico nasprotniku v g
 
 Po želji lahko na rob mize naložite kocke in s tem naredite ograjo. Tako vam žogica ne bo padala iz mizice.
 
+</div>
+</div>
+
+<div class="card card-left">
 <figure><img src="/images/telovadnica/dnevnasoba/pjimage-28.jpg" alt="" loading="lazy"></figure>
+<div class="card-text">
 
 #### Sprostitev: **DLAN NA DLAN**
 
@@ -82,3 +113,6 @@ Po želji lahko na rob mize naložite kocke in s tem naredite ograjo. Tako vam �
 **Opis:**
 
 Prvi igralec položi levo roko, z dlanjo obrnjeno navzdol, na sredo kroga. Naslednji igralci ponovijo enako. Ko naredijo tako z levoroko, položijo gor vsak še desno roko. Ko je kup zgrajen, potegne prvi igralec svojo roko izpod kupa in jo položi na vrh. Po vrsti naredijo enako, toda vsakokrat hitreje.
+
+</div>
+</div>

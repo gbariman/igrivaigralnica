@@ -5,7 +5,10 @@ description: "Medved Miha, jazbec Janez in rakun Rajko so sedeli okrog štora v 
 thumbnail: /images/igralnica/cebeljekarte/NASLOV.png
 ---
 
-<figure><img src="/images/igralnica/cebeljekarte/NASLOV.png" alt="" loading="lazy"></figure>
+<figure><img src="/images/igralnica/cebeljekarte/NASLOV-e407ca.png" alt="" loading="lazy"></figure>
+
+<div class="row">
+<div class="col" style="--span:6">
 
 #### **Pravljica – Čebelje karte / Sebastijan Pregelj**
 
@@ -77,6 +80,9 @@ In so odšli. Medved Miha, jazbec Janez in rakun Rajko.
 
 Gozdni postopači imajo radi med, k sreči pa jih ni težko zamotiti. Nastaviš jim čebelje karte in hitro pozabijo, po kaj so pravzaprav prišli.
 
+</div>
+<div class="col" style="--span:6">
+
 #### **Pogovor z otrokom**
 
 - Kako je bilo medvedu, jazbecu in rakunu?
@@ -90,9 +96,18 @@ Gozdni postopači imajo radi med, k sreči pa jih ni težko zamotiti. Nastaviš 
 
 Poznaš kranjsko sivko? Raziskuj in si pomagaj s spodnjo povezavo.
 
+<div class="row">
+<div class="col" style="--span:3">
+
 <p class="button"><a href="http://www.czs.si/content/D51">O kranjski sivki</a></p>
 
+</div>
+<div class="col" style="--span:3">
+
 <p class="button"><a href="http://www.storzek.net/cebelarstvo-ma-ja/kranjska_sivka.html">Še več o kranjski sivki</a></p>
+
+</div>
+</div>
 
 <p class="button"><a href="http://www.ohranimo-cebele.si/cebelice/index.php">Interaktivna stran za otroke</a></p>
 
@@ -123,3 +138,6 @@ Prenesite si datoteko na svoj računalnik, sprintajte pdf 2x , izreži po črti 
 #### **Igra - Narobe svet**
 
 Vodja igre si izmišljuje gibe. Ostali člani pa morajo delati ravno obratno kot kaže on. Namesto, da bi ga oponašali, morajo delati vse narobe. Če naprimer vodja sede, morajo oni vstati, če se zasmeje, se morajo kremžiti, če dvigne roko, morajo oni roko spustiti itd.
+
+</div>
+</div>

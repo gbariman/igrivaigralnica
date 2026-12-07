@@ -5,6 +5,9 @@ description: ""
 thumbnail: /images/delavnica/stampiljke-abeceda/stampiljke-abeceda.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## **ŠTAMPILJKE - ABECEDA**
 
 **SREDSTVA:**
@@ -14,13 +17,13 @@ thumbnail: /images/delavnica/stampiljke-abeceda/stampiljke-abeceda.png
 - lepilo
 - škarje
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
 Iz moos gume izreži črke ter jih prilepi na zamašeke. Za odtiskovanje lahko uporabiš blazinico za štampiljke ali pa tempera barve.
 
----
+<hr>
 
 **CILJI IGRAČE:**
 
@@ -28,7 +31,7 @@ Otrok odtiskuje črke in se pri tem uri v finomotoriki (držanje pokrovčka, nat
 
 Otrok prepoznava črke, jih primerja med seboj ter s posameznimi črkami sestavlja besede.
 
----
+<hr>
 
 **POVEŽI IGRAČO S KNJIGO:**
 
@@ -44,8 +47,14 @@ Toplo priporočam. 😉
 
 <p class="button"><a href="/igralnica/misja-abeceda">Še več dejavnosti na temo knjige Mišja abeceda pa najdeš v Igralnici. Klik, klik.😊</a></p>
 
----
+<hr>
+
+</div>
+<div class="col" style="--span:6">
 
 <figure><img src="/images/delavnica/stampiljke-abeceda/IMG_20210410_101810.jpg" alt="" loading="lazy"></figure>
 
 <figure><img src="/images/delavnica/stampiljke-abeceda/IMG_20210410_125312.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>

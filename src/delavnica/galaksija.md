@@ -5,6 +5,9 @@ description: ""
 thumbnail: /images/delavnica/galaksija/GALAKSIJA.png
 ---
 
+<div class="row">
+<div class="col" style="--span:6">
+
 ## **GALAKSIJA**
 
 **SREDSTVA:**
@@ -14,7 +17,7 @@ thumbnail: /images/delavnica/galaksija/GALAKSIJA.png
 - čopič
 - črn filc ali črn papir
 
----
+<hr>
 
 **NAVODILA ZA IZDELAVO:**
 
@@ -26,13 +29,13 @@ thumbnail: /images/delavnica/galaksija/GALAKSIJA.png
 
 4. Fotografiraj planete, postavljene v pravilnem vrstnem redu. Fotografijo natisni, jo plastificiraj ter priloži poleg igre.
 
----
+<hr>
 
 **CILJI IGRAČE:**
 
 Otrok spoznava planete iz našega osončja in jih zna pravilno razvrstiti glede na položaj sonca.
 
----
+<hr>
 
 **POVEŽI IGRAČO S KNJIGO:**
 
@@ -48,8 +51,14 @@ Toplo priporočam. 😉
 
 <p class="button"><a href="/igralnica/mojaprvaknjigaovesolju">Še več dejavnosti na temo knjige MOJA PRVA KNJIGA O VESOLJU najdeš v Igralnici. Klik, klik.😊</a></p>
 
----
+<hr>
+
+</div>
+<div class="col" style="--span:6">
 
 <figure><img src="/images/delavnica/galaksija/IMG_20210410_101810.jpg" alt="" loading="lazy"></figure>
 
 <figure><img src="/images/delavnica/galaksija/IMG_20210604_163528.jpg" alt="" loading="lazy"></figure>
+
+</div>
+</div>
