@@ -3,6 +3,7 @@ title: "Medvedja dogodivščina"
 date: 2020-03-27
 description: "Medved Mitja je zapustil svoj dom na Jelševi planoti, da bi si ogledal svet, a po osmih dneh hoje še ni videl drugega medveda, razen lastnega odseva v vodi. Ko je tistega popoldneva dospel do obronka gostega mešanega gozda, je zaznal znan vonj. Zajel je sapo in na ves glas zarjul: »Hej, hej! Je kdo doma?«"
 thumbnail: /images/igralnica/medvedjadogodivscina/naslov.png
+excerpt: "Medved Mitja je zapustil svoj dom na Jelševi planoti, da bi si ogledal svet, a po osmih dneh hoje še ni videl drugega medveda, razen lastnega odseva v vodi. Ko je tistega popoldneva dospel do obronka gostega mešanega gozda, je zaznal znan vonj. Zajel je sapo in na ves glas zarjul: »Hej, hej! Je kdo doma?«"
 ---
 
 <figure><img src="/images/igralnica/medvedjadogodivscina/naslov-4aff69.png" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Moja prva knjiga o vesolju"
 date: 2021-06-08
 description: "Kako se rodijo zvezde?"
 thumbnail: /images/igralnica/mojaprvaknjigaovesolju/naslov.png
+excerpt: "Kako se rodijo zvezde?"
 ---
 
 <figure><img src="/images/igralnica/mojaprvaknjigaovesolju/naslov-f36349.png" alt="" loading="lazy"></figure>

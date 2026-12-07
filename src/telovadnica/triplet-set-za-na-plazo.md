@@ -3,6 +3,7 @@ title: "TRIPLET - set za na plažo"
 date: 2021-02-28
 description: "QUUT"
 thumbnail: /images/telovadnica/triplet-set-za-na-plazo/IMG_20210220_124904.jpg
+excerpt: "QUUT"
 ---
 
 <figure><img src="/images/telovadnica/triplet-set-za-na-plazo/IMG_20210220_124904.jpg" alt="" loading="lazy"></figure>

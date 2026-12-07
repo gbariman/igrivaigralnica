@@ -3,6 +3,7 @@ title: "Čokoladni dan"
 date: 2020-03-22
 description: "»Ups!« je rekel Igor, ko mu je na kožušček kanila kapljica smole. In to skoraj tik zatem, ko si ga je na čast veselemu dogodku natančno pokrtačil!  Igor je ups. Upsi so dlakasta, svetlo rjava bitja velikosti rakunov, ki obožujejo kampiranje."
 thumbnail: /images/igralnica/cokoladnidan/naslov.png
+excerpt: "»Ups!« je rekel Igor, ko mu je na kožušček kanila kapljica smole. In to skoraj tik zatem, ko si ga je na čast veselemu dogodku natančno pokrtačil!\nIgor je ups. Upsi so dlakasta, svetlo rjava bitja velikosti rakunov, ki obožujejo kampiranje."
 ---
 
 <figure><img src="/images/igralnica/cokoladnidan/naslov-7b3012.png" alt="" loading="lazy"></figure>

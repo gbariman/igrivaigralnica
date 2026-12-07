@@ -3,6 +3,7 @@ title: "Metulji"
 date: 2020-03-23
 description: "Viola je deklica, ki ljubi glasbo. Vsak dan ure in ure igra klavir. Z glasbo zna pričarati vse barve tega sveta, ustvariti pisane melodije, v različnih odtenkih in svetlostih. Modre barve jo dvignejo do sinjega neba, rožnate jo spominjajo na svežino jutra, zelene jo nesejo na travnik, vijolične pa jo okopljejo v vonju španskega bezga. Potem so tu še rumeni, rdeči, oranžni, topli toni, ki jo približajo pesku na pregretih obalah in večernim barvam neba. Vanje se Viola zateče ob mračnih zimskih večerih. Kaj pa črna barva? O, ne, te pa ne mara."
 thumbnail: /images/igralnica/metulji/NASLOV.png
+excerpt: "Viola je deklica, ki ljubi glasbo. Vsak dan ure in ure igra klavir. Z glasbo zna pričarati vse barve tega sveta, ustvariti pisane melodije, v različnih odtenkih in svetlostih. Modre barve jo dvignejo do sinjega neba, rožnate jo spominjajo na svežino jutra, zelene jo nesejo na travnik, vijolične pa jo okopljejo v vonju španskega bezga. Potem so tu še rumeni, rdeči, oranžni, topli toni, ki jo približajo pesku na pregretih obalah in večernim barvam neba. Vanje se Viola zateče ob mračnih zimskih večerih. Kaj pa črna barva? O, ne, te pa ne mara."
 ---
 
 <figure><img src="/images/igralnica/metulji/NASLOV.jpg" alt="" loading="lazy"></figure>

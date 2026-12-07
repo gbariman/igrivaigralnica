@@ -3,6 +3,7 @@ title: "TOP 3 DEJAVNOSTI po mnenju obiskovalcev"
 date: 2020-04-24
 description: "Predstavljam ti top tri brezplačne dejavnosti v Igrivi igralnici, ki so bile v zadnjem mesecu največkrat obiskane ;)"
 thumbnail: /images/igralnica/toptri/NASLOV.png
+excerpt: "Predstavljam ti top tri brezplačne dejavnosti v Igrivi igralnici, ki so bile v zadnjem mesecu največkrat obiskane ;)"
 ---
 
 <div class="row">

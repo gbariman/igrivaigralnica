@@ -3,6 +3,7 @@ title: "Žabica Žuža"
 date: 2020-07-07
 description: "Žabon je bil žabji kralj z železnim žezlom, ki je bil v resnici naveden železni žebelj, in z žadom okrašeno krono. Imel je eno samo hčerko, žabico Žužo."
 thumbnail: /images/igralnica/zabazuza/naslov.png
+excerpt: "Žabon je bil žabji kralj z železnim žezlom, ki je bil v resnici naveden železni žebelj, in z žadom okrašeno krono. Imel je eno samo hčerko, žabico Žužo."
 ---
 
 <figure><img src="/images/igralnica/zabazuza/naslov-eed272.png" alt="" loading="lazy"></figure>

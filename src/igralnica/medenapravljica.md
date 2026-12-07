@@ -3,6 +3,7 @@ title: "Medena pravljica"
 date: 2020-04-02
 description: "»To morate slišati!« je maček Jure pritekel k prijateljem, ki so počivali v senci za šolo. »Na vrhu zadnjega bloka stoji čebelnjak!«  »Tu, v mestu?« je bil začuden pes Brane."
 thumbnail: /images/igralnica/medenapravljica/naslov.png
+excerpt: "»To morate slišati!« je maček Jure pritekel k prijateljem, ki so počivali v senci za šolo. »Na vrhu zadnjega bloka stoji čebelnjak!«\n»Tu, v mestu?« je bil začuden pes Brane."
 ---
 
 <figure><img src="/images/igralnica/medenapravljica/naslov-898d32.png" alt="" loading="lazy"></figure>

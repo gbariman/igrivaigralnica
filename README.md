@@ -33,4 +33,4 @@ Then open http://localhost:8080.
 
 ## Migration tools
 
-`tools/` holds the scripts used to move the site from Squarespace (`convert.py` turns the saved Squarespace pages into Markdown, `verify.py` checks every page, file and link, `dedupe_images.py` removes duplicate images). They are only needed if the migration is ever redone.
+`tools/` holds the scripts used to move the site from Squarespace (`convert.py` turns the saved Squarespace pages into Markdown, `verify.py` checks every page, file and link, `dedupe_images.py` removes duplicate images, `add_excerpts.py` adds the list summaries; run it after `convert.py`). They are only needed if the migration is ever redone.

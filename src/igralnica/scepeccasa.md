@@ -3,6 +3,7 @@ title: "Ščepec časa"
 date: 2021-12-11
 description: "Tisti torek je snežilo. Tilen se je v vrtcu naučil novo pesmico. O snežinkah, ki nežno padajo proti tlom. O Božičku, ki pripravlja svoje sani za pot okoli sveta. O debeli sneženi odeji, ki bo kmalu prekrila hribe in doline. Pesmica je bila Tilnu zelo všeč. Z otroci in vzgojiteljicama se jo je učil nekaj dni in komaj je čakal, da jo zapoje mami, očetu in sestri."
 thumbnail: /images/igralnica/scepeccasa/NASLOV.png
+excerpt: "Tisti torek je snežilo. Tilen se je v vrtcu naučil novo pesmico. O snežinkah, ki nežno padajo proti tlom. O Božičku, ki pripravlja svoje sani za pot okoli sveta. O debeli sneženi odeji, ki bo kmalu prekrila hribe in doline. Pesmica je bila Tilnu zelo všeč. Z otroci in vzgojiteljicama se jo je učil nekaj dni in komaj je čakal, da jo zapoje mami, očetu in sestri."
 ---
 
 <figure><img src="/images/igralnica/scepeccasa/NASLOV-07aa61.png" alt="" loading="lazy"></figure>

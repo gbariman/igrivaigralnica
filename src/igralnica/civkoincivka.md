@@ -3,6 +3,7 @@ title: "Čivko in Čivka"
 date: 2020-06-23
 description: "Vrh bahate drevesne krošnje je ždelo ptičje gnezdo. Iz njega sta moleli glavici in glasno čivkali. To sta bila Čivko in Čivka, ki sta čakala, da se njuna mama Ščebetka vrne s kosilom. Strinjala sta se, da mama resda nima prav veliko domišljije pri izbiri imen, zato pa ji pri iskanju slastnih črvičkov ni nihče kos. Niti črni kos, ki je vsak dan glasno žvrgolel na sosednjem hrastu in veselo poplesoval na svojo melodijo."
 thumbnail: /images/igralnica/civkoincivka/naslov.png
+excerpt: "Vrh bahate drevesne krošnje je ždelo ptičje gnezdo. Iz njega sta moleli glavici in glasno čivkali. To sta bila Čivko in Čivka, ki sta čakala, da se njuna mama Ščebetka vrne s kosilom. Strinjala sta se, da mama resda nima prav veliko domišljije pri izbiri imen, zato pa ji pri iskanju slastnih črvičkov ni nihče kos. Niti črni kos, ki je vsak dan glasno žvrgolel na sosednjem hrastu in veselo poplesoval na svojo melodijo."
 ---
 
 <figure><img src="/images/igralnica/civkoincivka/naslov-1865d2.png" alt="" loading="lazy"></figure>

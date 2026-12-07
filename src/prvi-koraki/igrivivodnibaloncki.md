@@ -3,6 +3,7 @@ title: "Igrivi vodni balončki"
 date: 2020-08-23
 description: "Ni poletja brez vodnih balončkov."
 thumbnail: /images/prvi-koraki/igrivivodnibaloncki/IMG_20200823_173026.jpg
+excerpt: "Ni poletja brez vodnih balončkov."
 ---
 
 <figure><img src="/images/prvi-koraki/igrivivodnibaloncki/IMG_20200823_173026-3a3d7f.jpg" alt="" loading="lazy"></figure>

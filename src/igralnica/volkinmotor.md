@@ -3,6 +3,7 @@ title: "Volk in motor"
 date: 2020-04-14
 description: "V gozdu je živel volk, ki je imel strašno rad novotarije. Vsako soboto je šel v mesto in kupil, kar so imeli v trgovinah novega. Prvi v gozdu je imel plazma televizor, prvi je imel robotski sesalnik, prvi tride tiskalnik, pa videoprojektor s ta velikim platnom, blutuf slušalke in kar je še teh finih reči. Oblačil se je zmeraj v hlače do kolen in vrhnji gumb na srajci je imel zmeraj odpet. Tak gizdalinski volk je bil to."
 thumbnail: /images/igralnica/volkinmotor/naslov.png
+excerpt: "V gozdu je živel volk, ki je imel strašno rad novotarije. Vsako soboto je šel v mesto in kupil, kar so imeli v trgovinah novega. Prvi v gozdu je imel plazma televizor, prvi je imel robotski sesalnik, prvi tride tiskalnik, pa videoprojektor s ta velikim platnom, blutuf slušalke in kar je še teh finih reči. Oblačil se je zmeraj v hlače do kolen in vrhnji gumb na srajci je imel zmeraj odpet. Tak gizdalinski volk je bil to."
 ---
 
 <figure><img src="/images/igralnica/volkinmotor/naslov-9e8d22.png" alt="" loading="lazy"></figure>

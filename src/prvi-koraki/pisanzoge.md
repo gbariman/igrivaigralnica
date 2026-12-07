@@ -3,6 +3,7 @@ title: "Pisane žoge"
 date: 2020-06-14
 description: "Z žogami je vedno zabavno."
 thumbnail: /images/prvi-koraki/pisanzoge/IMG_20200506_173115.jpg
+excerpt: "Z žogami je vedno zabavno."
 ---
 
 <figure><img src="/images/prvi-koraki/pisanzoge/IMG_20200506_173115-e96a8f.jpg" alt="" loading="lazy"></figure>

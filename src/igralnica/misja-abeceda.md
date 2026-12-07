@@ -3,6 +3,7 @@ title: "Mišja abeceda"
 date: 2021-05-02
 description: "Otrok bo s knjigo spoznaval črke, se nasmejal ob pesmicah ter doživljal ugodje ob rimah. Ker pa so pesmice napisane z velikimi tiskanimi črkami so idealne tudi za mlajše bralce. Ilustracije Marte Bartolj pa nas ponesejo v svet mišjega življenja kar dodajo piko na i tej abecedi."
 thumbnail: /images/igralnica/misja-abeceda/naslovkapng.png
+excerpt: "Spoznajmo abecedo"
 ---
 
 <figure><img src="/images/igralnica/misja-abeceda/naslovkapng-95a6f9.png" alt="" loading="lazy"></figure>

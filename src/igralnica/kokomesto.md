@@ -3,6 +3,7 @@ title: "Koko mesto"
 date: 2021-08-02
 description: "Le kaj vse se zgodi Koko Dajsi v mestu?"
 thumbnail: /images/igralnica/kokomesto/rect7322.png
+excerpt: "Le kaj vse se zgodi Koko Dajsi v mestu?"
 ---
 
 <figure><img src="/images/igralnica/kokomesto/rect7322-b899f4.png" alt="" loading="lazy"></figure>

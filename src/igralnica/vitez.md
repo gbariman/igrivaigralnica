@@ -3,6 +3,7 @@ title: "Pogumni vitez"
 date: 2020-03-18
 description: "Nekoč je živel fant, ki je oboževal pripovedi o vitezih, princeskah, zmajih in čarovnikih. Ko je nekega dne v vasi zmanjkalo zgodb, se je odločil oditi po svetu in kakšno prigodo doživeti še sam. Postal bo vitez!"
 thumbnail: /images/igralnica/vitez/vitez_naslov.png
+excerpt: "Nekoč je živel fant, ki je oboževal pripovedi o vitezih, princeskah, zmajih in čarovnikih. Ko je nekega dne v vasi zmanjkalo zgodb, se je odločil oditi po svetu in kakšno prigodo doživeti še sam. Postal bo vitez!"
 ---
 
 <figure><img src="/images/igralnica/vitez/vitez_naslov.jpg" alt="" loading="lazy"></figure>

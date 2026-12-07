@@ -3,6 +3,7 @@ title: "Knjige"
 date: 2020-04-05
 description: "Bilo je mesto in sredi mesta knjižnica. V njej je bilo toliko knjig, da so zasedale police od stropa do tal. Nekatere so bile že zelo stare in zato veliko vredne. Vsak dan so prihajali ljudje, od daleč so jih gledali in govorili: »O, kako dragocene knjige imamo! Nikar se jih ne dotikajmo: stare so in občutljive; lahko jih ponesreči poškodujemo.«"
 thumbnail: /images/igralnica/knjige/naslov2.png
+excerpt: "Bilo je mesto in sredi mesta knjižnica. V njej je bilo toliko knjig, da so zasedale police od stropa do tal. Nekatere so bile že zelo stare in zato veliko vredne. Vsak dan so prihajali ljudje, od daleč so jih gledali in govorili: »O, kako dragocene knjige imamo! Nikar se jih ne dotikajmo: stare so in občutljive; lahko jih ponesreči poškodujemo.«"
 ---
 
 <figure><img src="/images/igralnica/knjige/naslov2-e98db0.png" alt="" loading="lazy"></figure>

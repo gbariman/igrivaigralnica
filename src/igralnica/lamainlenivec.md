@@ -3,6 +3,7 @@ title: "Lama in lenivec"
 date: 2020-05-11
 description: "Nekoč se je v živalskem vrtu lama zaljubila v lenivca.  »Le-le-le-lenivec je najle-le-le-lepši,« je modrovala in ga zaljubljeno gledala, ko je spal na palmi. Od zaljubljenosti je bila rdeča kot pikapolonica."
 thumbnail: /images/igralnica/lamainlenivec/naslov.png
+excerpt: "Nekoč se je v živalskem vrtu lama zaljubila v lenivca.\n»Le-le-le-lenivec je najle-le-le-lepši,« je modrovala in ga zaljubljeno gledala, ko je spal na palmi. Od zaljubljenosti je bila rdeča kot pikapolonica."
 ---
 
 <figure><img src="/images/igralnica/lamainlenivec/naslov-1c1154.png" alt="" loading="lazy"></figure>

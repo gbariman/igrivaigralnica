@@ -3,6 +3,7 @@ title: "Tihomir"
 date: 2020-05-13
 description: "V hosti blizu Strahomira je živel medved po imenu Tihomir. Če nekomu rečemo, da je pogumen in močan kakor medved, je to pohvala. A Tihomir ni bi tak.  Bil je pravo nasprotje pogumnega medveda. Z eno besedo: bil je boječka. Pravi zajček plahunček v medvedjem kožuhu."
 thumbnail: /images/igralnica/tihomir/naslov.png
+excerpt: "V hosti blizu Strahomira je živel medved po imenu Tihomir. Če nekomu rečemo, da je pogumen in močan kakor medved, je to pohvala. A Tihomir ni bi tak.\nBil je pravo nasprotje pogumnega medveda. Z eno besedo: bil je boječka. Pravi zajček plahunček v medvedjem kožuhu."
 ---
 
 <figure><img src="/images/igralnica/tihomir/naslov-91f966.png" alt="" loading="lazy"></figure>

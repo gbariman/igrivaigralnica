@@ -3,6 +3,7 @@ title: "Mravlja in prijatelji"
 date: 2020-04-04
 description: "Travne bilke in cvetlice so se zibale v vetru in se med valovanjem šepetaje pritoževale nad sušo. Pisanega travnika že dolgo ni bil zalil dež. Zemlja je bila suha kot poper, le ena luža je še ostala. Pri njej so se zbirale žuželke, da bi si potešile žejo."
 thumbnail: /images/igralnica/mravlja/naslov2.png
+excerpt: "Travne bilke in cvetlice so se zibale v vetru in se med valovanjem šepetaje pritoževale nad sušo. Pisanega travnika že dolgo ni bil zalil dež. Zemlja je bila suha kot poper, le ena luža je še ostala. Pri njej so se zbirale žuželke, da bi si potešile žejo."
 ---
 
 <figure><img src="/images/igralnica/mravlja/naslov2-e3aaab.png" alt="" loading="lazy"></figure>

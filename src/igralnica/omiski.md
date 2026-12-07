@@ -3,6 +3,7 @@ title: "O miški"
 date: 2020-05-25
 description: "Miška ima rojstni dan. Danes si bo privoščila največji oreh, ki ga je prihranila za to priložnost. Le streti ga še mora.  Malo jo skrbi. So njene šapice dovolj močne? Včeraj je potožila sosedu mišjaku, pa se je le namuznil.  Uh, kako se veseli oreha! Bo že kako prišla do njega.  Vsa v pričakovanju steče v shrambo."
 thumbnail: /images/igralnica/omiski/NASLOV.png
+excerpt: "Miška ima rojstni dan. Danes si bo privoščila največji oreh, ki ga je prihranila za to priložnost. Le streti ga še mora.\nMalo jo skrbi. So njene šapice dovolj močne? Včeraj je potožila sosedu mišjaku, pa se je le namuznil.\nUh, kako se veseli oreha! Bo že kako prišla do njega.\nVsa v pričakovanju steče v shrambo."
 ---
 
 <figure><img src="/images/igralnica/omiski/NASLOV-caeacc.png" alt="" loading="lazy"></figure>

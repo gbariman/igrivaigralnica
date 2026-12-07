@@ -299,8 +299,14 @@ class Converter:
         return parts
 
 
+EMAIL_CHANGES = {'tanja@igrivaigralnica.com': 'tanja.holcar@gmail.com'}
+
+
 def convert(container, folder, key):
-    return '\n\n'.join(Converter(folder, key).walk(container)) + '\n'
+    out = '\n\n'.join(Converter(folder, key).walk(container)) + '\n'
+    for old, new in EMAIL_CHANGES.items():
+        out = out.replace(old, new)
+    return out
 
 
 def ld_json(soup):

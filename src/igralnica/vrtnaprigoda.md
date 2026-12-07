@@ -3,6 +3,7 @@ title: "Vrtna prigoda"
 date: 2020-06-09
 description: "Nekega dne se je rovka odločila, da bo na vrtu posadila radič. Za sladkanje in za zdravje, seveda.  »Ra-ra-ra, ro-ro-ro,  ta radič za rovko bo!  Ro-ro-ro, ra-ra-ra,  rovka sladko se smehlja!« je pela in se veselila."
 thumbnail: /images/igralnica/vrtnaprigoda/NASLOV.png
+excerpt: "Nekega dne se je rovka odločila, da bo na vrtu posadila radič. Za sladkanje in za zdravje, seveda.\n»Ra-ra-ra, ro-ro-ro,\nta radič za rovko bo!\nRo-ro-ro, ra-ra-ra,\nrovka sladko se smehlja!« je pela in se veselila."
 ---
 
 <figure><img src="/images/igralnica/vrtnaprigoda/NASLOV-c3b457.png" alt="" loading="lazy"></figure>

@@ -6,7 +6,7 @@ permalink: /o-meni/
 ---
 
 <div class="card card-right">
-<figure><a href="mailto:tanja@igrivaigralnica.com"><img src="/images/pages/o-meni/IMG_7185.jpg" alt="" loading="lazy"></a></figure>
+<figure><a href="mailto:tanja.holcar@gmail.com"><img src="/images/pages/o-meni/IMG_7185.jpg" alt="" loading="lazy"></a></figure>
 <div class="card-text">
 
 ### Zdravo!
@@ -25,7 +25,7 @@ V moji ekipi je tudi **Gašper**, brez katerega ne bi bilo te strani. On skrbi, 
 
 Hvala vsem, ki naju tako ali drugače spodbujate in podpirate, da delava dobre stvari.
 
-Pišite mi na [tanja@igrivaigralnica.com](mailto:tanja@igrivaigralnica.com)
+Pišite mi na [tanja.holcar@gmail.com](mailto:tanja.holcar@gmail.com)
 
 </div>
 </div>

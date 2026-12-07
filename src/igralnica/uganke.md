@@ -3,6 +3,7 @@ title: "Uganke"
 date: 2020-03-31
 description: "Nekoč je živel kralj, ki se je naveličal vladanja. Nekega dne je poklical hčer. »S tvojo materjo bi šla na morje, kjer bi vse dni poležavala na plaži in zvečer vrgla kakšno partijo kart. Morda bi celo zaplesala.« »Le kdo ti brani, očka, saj si vendar kralj,« je rekla kraljična. »Že, že,« je previdno pokimal, saj si ni želel, da bi mu padla krona. »Toda nekdo bo moral prevzeti prestol. V navadi je, da se kraljev otrok poroči in nato zakonca skupaj vladata.«"
 thumbnail: /images/igralnica/uganke/naslov.png
+excerpt: "Nekoč je živel kralj, ki se je naveličal vladanja. Nekega dne je poklical hčer. »S tvojo materjo bi šla na morje, kjer bi vse dni poležavala na plaži in zvečer vrgla kakšno partijo kart. Morda bi celo zaplesala.« »Le kdo ti brani, očka, saj si vendar kralj,« je rekla kraljična. »Že, že,« je previdno pokimal, saj si ni želel, da bi mu padla krona. »Toda nekdo bo moral prevzeti prestol. V navadi je, da se kraljev otrok poroči in nato zakonca skupaj vladata.«"
 ---
 
 <figure><img src="/images/igralnica/uganke/naslov-61b32a.png" alt="" loading="lazy"></figure>

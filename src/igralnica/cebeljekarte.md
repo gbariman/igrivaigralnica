@@ -3,6 +3,7 @@ title: "Čebelje karte"
 date: 2020-05-04
 description: "Medved Miha, jazbec Janez in rakun Rajko so sedeli okrog štora v bližini čebelnjaka. Ker se niso mogli dogovoriti, čigav bo med, je medved odločil:  »Zmešajmo čebelje karte. Tisti, ki zmaga, dobi med.«"
 thumbnail: /images/igralnica/cebeljekarte/NASLOV.png
+excerpt: "Medved Miha, jazbec Janez in rakun Rajko so sedeli okrog štora v bližini čebelnjaka. Ker se niso mogli dogovoriti, čigav bo med, je medved odločil:\n»Zmešajmo čebelje karte. Tisti, ki zmaga, dobi med.«"
 ---
 
 <figure><img src="/images/igralnica/cebeljekarte/NASLOV-e407ca.png" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Ogromni baloni"
 date: 2020-06-03
 description: "Baloni so vedno super."
 thumbnail: /images/prvi-koraki/baloni/IMG_20200505_085212.jpg
+excerpt: "Baloni so vedno super."
 ---
 
 <figure><img src="/images/prvi-koraki/baloni/IMG_20200505_085212-69886d.jpg" alt="" loading="lazy"></figure>

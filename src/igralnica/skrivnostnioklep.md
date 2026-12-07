@@ -3,6 +3,7 @@ title: "Skrivnostni oklep"
 date: 2020-11-09
 description: "V Mladem gozdu so bile same nove hiše, same mlade družine. Le ena hiša je bila stara. V njej je domovala še starejša želva Valentina. Bila je zgubana in njen nekoč sijoč oklep je bil opraskan in brazgotinast; v dolgem življenju je marsikaj prestal. Pripovedovali so, da je želva stara krepko čez sto let."
 thumbnail: /images/igralnica/skrivnostnioklep/naslov.png
+excerpt: "V Mladem gozdu so bile same nove hiše, same mlade družine. Le ena hiša je bila stara. V njej je domovala še starejša želva Valentina. Bila je zgubana in njen nekoč sijoč oklep je bil opraskan in brazgotinast; v dolgem življenju je marsikaj prestal. Pripovedovali so, da je želva stara krepko čez sto let."
 ---
 
 <figure><img src="/images/igralnica/skrivnostnioklep/naslov-e2dc4f.png" alt="" loading="lazy"></figure>

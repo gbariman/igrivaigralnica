@@ -3,6 +3,7 @@ title: "Zimske počitnice"
 date: 2020-12-27
 description: "Jutra so bila hladna, listja na drevju skoraj ni bilo več. Na vejah se je namesto rose nabiralo ivje. Dnevi so postali kratki, noči dolge, zima je z velikimi koraki vstopila v gozd. Ježek Bunkec, veveriček Storžek, zajček Hops in drugi obiskovalci gozdne šole so komaj čakali novoletnih počitnic."
 thumbnail: /images/igralnica/zimskepocitnice/naslov.png
+excerpt: "Jutra so bila hladna, listja na drevju skoraj ni bilo več. Na vejah se je namesto rose nabiralo ivje. Dnevi so postali kratki, noči dolge, zima je z velikimi koraki vstopila v gozd. Ježek Bunkec, veveriček Storžek, zajček Hops in drugi obiskovalci gozdne šole so komaj čakali novoletnih počitnic."
 ---
 
 <figure><img src="/images/igralnica/zimskepocitnice/naslov-c6d5e1.png" alt="" loading="lazy"></figure>

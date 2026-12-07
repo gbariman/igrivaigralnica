@@ -3,6 +3,7 @@ title: "Moj prijatelj z drugega planeta"
 date: 2021-03-14
 description: "Zakaj?"
 thumbnail: /images/igralnica/moj-prijatelj-z-drugega-planeta/naslovnica.png
+excerpt: "Zakaj?"
 ---
 
 <figure><img src="/images/igralnica/moj-prijatelj-z-drugega-planeta/naslovnica-790d74.png" alt="" loading="lazy"></figure>

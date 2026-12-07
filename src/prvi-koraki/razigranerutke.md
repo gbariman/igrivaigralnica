@@ -3,6 +3,7 @@ title: "Razigrane rutke"
 date: 2020-07-12
 description: "Ples z rutkami."
 thumbnail: /images/prvi-koraki/razigranerutke/IMG_20200705_094206.jpg
+excerpt: "Ples z rutkami."
 ---
 
 <figure><img src="/images/prvi-koraki/razigranerutke/IMG_20200705_094206-43bc36.jpg" alt="" loading="lazy"></figure>

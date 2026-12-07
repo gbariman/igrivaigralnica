@@ -3,6 +3,7 @@ title: "Bober in bobrovka"
 date: 2020-09-26
 description: "To je zgodba o čudežnem drevesu, ki stoji ob majhnem jezeru. No, pravzaprav je to zgodba o zlatorumenem listu s čudežnega drevesa, ki stoji ob majhnem jezeru. In zgodba o dveh bobrih. Dveh do ušes zaljubljenih bobrih."
 thumbnail: /images/igralnica/boberinbobrovka/NASLOV.png
+excerpt: "To je zgodba o čudežnem drevesu, ki stoji ob majhnem jezeru. No, pravzaprav je to zgodba o zlatorumenem listu s čudežnega drevesa, ki stoji ob majhnem jezeru. In zgodba o dveh bobrih. Dveh do ušes zaljubljenih bobrih."
 ---
 
 <figure><img src="/images/igralnica/boberinbobrovka/NASLOV.png" alt="" loading="lazy"></figure>

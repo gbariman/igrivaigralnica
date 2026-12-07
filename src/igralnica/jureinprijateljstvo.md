@@ -3,6 +3,7 @@ title: "Jure in PRIJATELJSTVO"
 date: 2020-07-24
 description: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar in sem hkrati od vseh, zato mi ni hudega. V glavnem sem tam, kjer se kaj dogaja, ali pa tam, kjer kaj dobim. Mački smo takšni.   Za lažjo predstavo povem, da sem bele barve, le rep in levo uho imam črno. Rad opazujem okolico in se družim s prijatelji.   »Povej, kaj je pravo prijateljstvo,« me je nekega dne vprašal pes Brane."
 thumbnail: /images/igralnica/jureinprijateljstvo/1.png
+excerpt: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar in sem hkrati od vseh, zato mi ni hudega. V glavnem sem tam, kjer se kaj dogaja, ali pa tam, kjer kaj dobim. Mački smo takšni.\nZa lažjo predstavo povem, da sem bele barve, le rep in levo uho imam črno. Rad opazujem okolico in se družim s prijatelji.\n»Povej, kaj je pravo prijateljstvo,« me je nekega dne vprašal pes Brane."
 ---
 
 <figure><img src="/images/igralnica/jureinprijateljstvo/1-0c1872.png" alt="" loading="lazy"></figure>

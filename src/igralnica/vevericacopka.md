@@ -3,6 +3,7 @@ title: "Veverica Čopka"
 date: 2020-03-28
 description: "Veverica Čopka in lastovka Zofka sta najboljši prijateljici. Skoraj vsak dan skupaj zajtrkujeta, opoldne skočita na kosilo, večino večerov prebijeta skupaj. Ob lešnikovem pecivu in želodovi kavici jima urice hitro minevajo."
 thumbnail: /images/igralnica/vevericacopka/nas4.png
+excerpt: "Veverica Čopka in lastovka Zofka sta najboljši prijateljici. Skoraj vsak dan skupaj zajtrkujeta, opoldne skočita na kosilo, večino večerov prebijeta skupaj. Ob lešnikovem pecivu in želodovi kavici jima urice hitro minevajo."
 ---
 
 <figure><img src="/images/igralnica/vevericacopka/nas4-fd7c66.png" alt="" loading="lazy"></figure>

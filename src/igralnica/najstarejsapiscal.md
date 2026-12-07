@@ -3,6 +3,7 @@ title: "Najstarejša piščal"
 date: 2020-04-03
 description: "Žan se je nestrpno presedal na avtobusnem sedežu. Z vrtcem so obiskali Narodni in prirodoslovni muzej in komaj je čakal, da pride domov, da bo lahko vsem povedal, kaj je videl. Misli so mu švigale sem ter tja, ko je podoživljal obisk. V veliki dvorani je videl okostje mamuta. Bilo je skoraj tako veliko kot avtobus, s katerim se je peljal. Pa majhni jamski hrošči. Pa veliki jamski medved. Pa minerali. Pa ribji fosili. Pa še in še. Vse do najstarejše piščali na svetu, ki so jo iz medvedje kosti naredili neandertalci v Divjih babah."
 thumbnail: /images/igralnica/najstarejsapiscal/naslov.png
+excerpt: "Žan se je nestrpno presedal na avtobusnem sedežu. Z vrtcem so obiskali Narodni in prirodoslovni muzej in komaj je čakal, da pride domov, da bo lahko vsem povedal, kaj je videl. Misli so mu švigale sem ter tja, ko je podoživljal obisk. V veliki dvorani je videl okostje mamuta. Bilo je skoraj tako veliko kot avtobus, s katerim se je peljal. Pa majhni jamski hrošči. Pa veliki jamski medved. Pa minerali. Pa ribji fosili. Pa še in še. Vse do najstarejše piščali na svetu, ki so jo iz medvedje kosti naredili neandertalci v Divjih babah."
 ---
 
 <figure><img src="/images/igralnica/najstarejsapiscal/naslov-d87c5c.png" alt="" loading="lazy"></figure>

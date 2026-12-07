@@ -3,6 +3,7 @@ title: "Črta"
 date: 2021-08-29
 description: "Kam nas bo odpeljala črta?"
 thumbnail: /images/igralnica/crta/naslov.png
+excerpt: "Kam nas bo odpeljala črta?"
 ---
 
 <figure><img src="/images/igralnica/crta/rect7322.png" alt="" loading="lazy"></figure>

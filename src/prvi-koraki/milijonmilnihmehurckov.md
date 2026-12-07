@@ -3,6 +3,7 @@ title: "Milijon milnih mehurčkov"
 date: 2020-09-13
 description: "Milni mehurčki za lepši dan."
 thumbnail: /images/prvi-koraki/milijonmilnihmehurckov/IMG_20200913_105015.jpg
+excerpt: "Milni mehurčki za lepši dan."
 ---
 
 <figure><img src="/images/prvi-koraki/milijonmilnihmehurckov/IMG_20200913_105015-0e3c7a.jpg" alt="" loading="lazy"></figure>

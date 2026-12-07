@@ -3,6 +3,7 @@ title: "Nagajive nogavičke"
 date: 2020-06-02
 description: "Pisane nogavičke - le kdo bo našel pare?"
 thumbnail: /images/prvi-koraki/nagajivenogavicke/IMG_20200506_172533.jpg
+excerpt: "Pisane nogavičke - le kdo bo našel pare?"
 ---
 
 <figure><img src="/images/prvi-koraki/nagajivenogavicke/IMG_20200506_172533-b385cb.jpg" alt="" loading="lazy"></figure>

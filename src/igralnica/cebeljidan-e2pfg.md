@@ -3,6 +3,7 @@ title: "Čebelji dan"
 date: 2020-03-17
 description: "Bil je topel sončen dan. Rahla sapa je pozibavala trave in pisane cvetlice. Okrog čebelnjakov je bilo že od jutra živahno. Čebele delavke so odhajale na pašo in se vračale s polnimi košaricami peloda in nektarja. Veselo so si prepevale in mežikale soncu. To jutro so se jim prvikrat pridružile tudi mlade čebele, ki so komaj čakale, da odletijo iz panja."
 thumbnail: /images/igralnica/cebeljidan-e2pfg/naslovka.jpg
+excerpt: "Bil je topel sončen dan. Rahla sapa je pozibavala trave in pisane cvetlice. Okrog čebelnjakov je bilo že od jutra živahno. Čebele delavke so odhajale na pašo in se vračale s polnimi košaricami peloda in nektarja. Veselo so si prepevale in mežikale soncu. To jutro so se jim prvikrat pridružile tudi mlade čebele, ki so komaj čakale, da odletijo iz panja."
 ---
 
 <figure><img src="/images/igralnica/cebeljidan-e2pfg/naslovka-170f2f.jpg" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Ure"
 date: 2020-04-07
 description: "Filip je bil preudaren in milosten, le nekoliko svojeglav kralj.  Bil je že v letih, še vedno pa zdrav kot dren ter močan in okreten, da je na turnirjih kot za šalo premagoval mlajše viteze in največje junake kraljestva. Le slišal je vedno slabše."
 thumbnail: /images/igralnica/ure/naslov.png
+excerpt: "Filip je bil preudaren in milosten, le nekoliko svojeglav kralj.\nBil je že v letih, še vedno pa zdrav kot dren ter močan in okreten, da je na turnirjih kot za šalo premagoval mlajše viteze in največje junake kraljestva. Le slišal je vedno slabše."
 ---
 
 <figure><img src="/images/igralnica/ure/naslov-a7cd33.png" alt="" loading="lazy"></figure>

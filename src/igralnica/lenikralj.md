@@ -3,6 +3,7 @@ title: "Leni kralj"
 date: 2021-02-08
 description: "Nekoč je živel kralj, tako len, da se mu še zehati ni ljubilo. Vse ljube dni je preležal v postelji na kolescih in razmišljal, kako bi si življenje napravil še udobnejše. Ker je bil dober kralj, ga je skrbelo tudi za svoje ljudstvo. Tako je nekega dne odpustil vse grajske kuharje in ukazal, naj na drevesih začnejo rasti pohane piške."
 thumbnail: /images/igralnica/lenikralj/naslov.png
+excerpt: "Nekoč je živel kralj, tako len, da se mu še zehati ni ljubilo. Vse ljube dni je preležal v postelji na kolescih in razmišljal, kako bi si življenje napravil še udobnejše. Ker je bil dober kralj, ga je skrbelo tudi za svoje ljudstvo. Tako je nekega dne odpustil vse grajske kuharje in ukazal, naj na drevesih začnejo rasti pohane piške."
 ---
 
 <figure><img src="/images/igralnica/lenikralj/naslov-e9668c.png" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Štiriperesna deteljica"
 date: 2020-04-18
 description: "Pri Zajčevih na robu Globokega gozda so se skotili štirje zajčki. Oče in mama sta jih ponosno opazovala in jih poimenovala po njihovih lastnostih: Marko Skače, Lenko, Bombažek in Maks Veliki."
 thumbnail: /images/igralnica/stiriperesnadeteljica/naslov.png
+excerpt: "Pri Zajčevih na robu Globokega gozda so se skotili štirje zajčki. Oče in mama sta jih ponosno opazovala in jih poimenovala po njihovih lastnostih: Marko Skače, Lenko, Bombažek in Maks Veliki."
 ---
 
 <figure><img src="/images/igralnica/stiriperesnadeteljica/naslov-c2de46.png" alt="" loading="lazy"></figure>

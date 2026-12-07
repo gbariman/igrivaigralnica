@@ -3,6 +3,7 @@ title: "Nevihta"
 date: 2022-01-30
 description: "Nekega poletnega dne je proti večeru nad mesto prihitela besneča nevihta. Iz sivih oblakov so sikale strele in grmelo je tako glasno, da je se tu in tam celo stresla zemlja.   “Te je strah?” je svojega vnuka Mihca skrbno vprašala babica."
 thumbnail: /images/igralnica/nevihta/naslovnica.png
+excerpt: "Nekega poletnega dne je proti večeru nad mesto prihitela besneča nevihta. Iz sivih oblakov so sikale strele in grmelo je tako glasno, da je se tu in tam celo stresla zemlja.\n“Te je strah?” je svojega vnuka Mihca skrbno vprašala babica."
 ---
 
 <figure><img src="/images/igralnica/nevihta/naslovnica-14b97e.png" alt="" loading="lazy"></figure>

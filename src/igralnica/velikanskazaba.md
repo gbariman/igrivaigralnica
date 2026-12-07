@@ -3,6 +3,7 @@ title: "Velikanska žaba"
 date: 2020-03-29
 description: "V veliki mlaki je živela majhna žaba. Nekega dne se je odločila, da gre v mesto na izlet."
 thumbnail: /images/igralnica/velikanskazaba/naslov.png
+excerpt: "V veliki mlaki je živela majhna žaba. Nekega dne se je odločila, da gre v mesto na izlet."
 ---
 
 <figure><img src="/images/igralnica/velikanskazaba/naslov-6060bd.png" alt="" loading="lazy"></figure>

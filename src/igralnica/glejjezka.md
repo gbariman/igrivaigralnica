@@ -3,6 +3,7 @@ title: "Glej, ježka!"
 date: 2020-04-08
 description: "Mračilo se je in mama se je odpravljala na lov.  »Glejta, da ne bosta razgrajala,« je opomnila naju z bratcem. »Samo še tega se nam manjka, da nas odkrijejo ljudje.«"
 thumbnail: /images/igralnica/glejjezka/naslov.png
+excerpt: "Mračilo se je in mama se je odpravljala na lov.\n»Glejta, da ne bosta razgrajala,« je opomnila naju z bratcem. »Samo še tega se nam manjka, da nas odkrijejo ljudje.«"
 ---
 
 <figure><img src="/images/igralnica/glejjezka/naslov-4ce268.png" alt="" loading="lazy"></figure>

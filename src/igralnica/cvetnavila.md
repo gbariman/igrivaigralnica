@@ -3,6 +3,7 @@ title: "Cvetna vila"
 date: 2021-03-28
 description: "Nekega zasneženega zimskega dne se je v ptičjo hišico pred Laurinim vrtcem zatekla cvetna vila. Čarobne vile so različnih vrst, nekatere so velike, druge majhne, lahko imajo krila ali pa ne. Cvetne vile so najmanjše med vsemi. Velike so komaj za dlan in naokoli letajo samo v toplih sončnih dneh. Njihova naloga je, da pomladi prebudijo naravo: spodbudijo drevje, da ozeleni, odprejo cvetove in predramijo žuželke, da spet začnejo letati. Videti cvetno vilo sredi mrzle zime, to je zelo nenavadno."
 thumbnail: /images/igralnica/cvetnavila/naslov.png
+excerpt: "Nekega zasneženega zimskega dne se je v ptičjo hišico pred Laurinim vrtcem zatekla cvetna vila. Čarobne vile so različnih vrst, nekatere so velike, druge majhne, lahko imajo krila ali pa ne. Cvetne vile so najmanjše med vsemi. Velike so komaj za dlan in naokoli letajo samo v toplih sončnih dneh. Njihova naloga je, da pomladi prebudijo naravo: spodbudijo drevje, da ozeleni, odprejo cvetove in predramijo žuželke, da spet začnejo letati. Videti cvetno vilo sredi mrzle zime, to je zelo nenavadno."
 ---
 
 <figure><img src="/images/igralnica/cvetnavila/naslov-5f9941.png" alt="" loading="lazy"></figure>

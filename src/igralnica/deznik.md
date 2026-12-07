@@ -3,6 +3,7 @@ title: "Dežnik"
 date: 2021-05-16
 description: "Komaj je sonce vzšlo nad jaso, že so ga zagrnili temni oblaki. Veveriček Storžek se je zamišljeno ozrl navzgor.   »Hja, nič ne morem za to,« si je zamrmral v brčice. »Če bo padalo, bo pač padalo. Sicer pa je lahko prav prijetno, če se sprehajaš v dežju. Če le imaš dežnik …«"
 thumbnail: /images/igralnica/deznik/naslov-deznik.png
+excerpt: "Komaj je sonce vzšlo nad jaso, že so ga zagrnili temni oblaki. Veveriček Storžek se je zamišljeno ozrl navzgor.\n»Hja, nič ne morem za to,« si je zamrmral v brčice. »Če bo padalo, bo pač padalo. Sicer pa je lahko prav prijetno, če se sprehajaš v dežju. Če le imaš dežnik …«"
 ---
 
 <figure><img src="/images/igralnica/deznik/naslov-deznik-1c9e30.png" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Škrat Ruj si želi leteti"
 date: 2020-04-06
 description: "V krošnji divje jablane je v skritem duplu spal škrat Ruj. Sončni žarki tja notri skoraj nikoli ne posijejo, danes pa so se tiho prikradli v temo in požgečkali škrata po licu. Ruj je skočil pokonci, pokukal v beli dan in se pretegnil.  »Aaah, pa tako lepo sem spal …« je glasno zazehal. »In tako lepo sanjal …«"
 thumbnail: /images/igralnica/skratruj/naslov.png
+excerpt: "V krošnji divje jablane je v skritem duplu spal škrat Ruj. Sončni žarki tja notri skoraj nikoli ne posijejo, danes pa so se tiho prikradli v temo in požgečkali škrata po licu. Ruj je skočil pokonci, pokukal v beli dan in se pretegnil.\n»Aaah, pa tako lepo sem spal …« je glasno zazehal. »In tako lepo sanjal …«"
 ---
 
 <figure><img src="/images/igralnica/skratruj/naslov-187dad.png" alt="" loading="lazy"></figure>

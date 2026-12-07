@@ -3,6 +3,7 @@ title: "Duh Babujan"
 date: 2020-03-26
 description: "Moje ime je Babujan. Sem duh in živim v zapuščeni vili na koncu ulice. Odrasli se vili izogibajo, ker se jim zdi grda. Če bi bilo po njihovo, bi jo kar porušili. Otrokom ves čas ponavljajo, da v njej straši. Odrasli me seveda še nikoli niso videli, vendar nočejo, da bi otroci hodili noter. Pravijo, da stare, zapuščene zgradbe niso primerne za igranje, ker so nevarne."
 thumbnail: /images/igralnica/duhbabujan/nas.jpg
+excerpt: "Moje ime je Babujan. Sem duh in živim v zapuščeni vili na koncu ulice. Odrasli se vili izogibajo, ker se jim zdi grda. Če bi bilo po njihovo, bi jo kar porušili. Otrokom ves čas ponavljajo, da v njej straši. Odrasli me seveda še nikoli niso videli, vendar nočejo, da bi otroci hodili noter. Pravijo, da stare, zapuščene zgradbe niso primerne za igranje, ker so nevarne."
 ---
 
 <figure><img src="/images/igralnica/duhbabujan/nas-c1305f.jpg" alt="" loading="lazy"></figure>

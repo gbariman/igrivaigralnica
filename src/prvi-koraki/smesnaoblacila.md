@@ -3,6 +3,7 @@ title: "Smešna oblačila"
 date: 2020-12-21
 description: "Z oblačili je vedno zabavno in smešno."
 thumbnail: /images/prvi-koraki/smesnaoblacila/IMG_20201118_093741K.jpg
+excerpt: "Z oblačili je vedno zabavno in smešno."
 ---
 
 <figure><img src="/images/prvi-koraki/smesnaoblacila/IMG_20201118_093741K-767529.jpg" alt="" loading="lazy"></figure>

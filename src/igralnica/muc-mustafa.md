@@ -3,6 +3,7 @@ title: "Maček Mustafa"
 date: 2020-03-18
 description: "»No, pa sva ostala sama!« je rekla teta Pia mačku Mustafi. Preostali del Muckove družine je namreč pravkar odpotoval na počitnice. »Mijav!« je žalostno zamijavkal Mustafa ter se divje počohljal po levem uhlju."
 thumbnail: /images/igralnica/muc-mustafa/mucmustafa.png
+excerpt: "»No, pa sva ostala sama!« je rekla teta Pia mačku Mustafi. Preostali del Muckove družine je namreč pravkar odpotoval na počitnice. »Mijav!« je žalostno zamijavkal Mustafa ter se divje počohljal po levem uhlju."
 ---
 
 <figure><img src="/images/igralnica/muc-mustafa/mucmustafa-58d8ee.png" alt="" loading="lazy"></figure>

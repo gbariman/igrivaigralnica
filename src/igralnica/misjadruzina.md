@@ -3,6 +3,7 @@ title: "Mišja družina"
 date: 2020-04-11
 description: "Že podnevi je začelo padati in proti večeru se je dež še okrepil. Gozdni prebivalci so se stisnili v svoja zavetja in čakali, da mine. Toda deževati kar ni in ni nehalo. Voda je zmočila prav vsak kotiček v gozdu, prepojila zemljo in vdrla v vsako luknjo."
 thumbnail: /images/igralnica/misjadruzina/naslov.png
+excerpt: "Že podnevi je začelo padati in proti večeru se je dež še okrepil. Gozdni prebivalci so se stisnili v svoja zavetja in čakali, da mine. Toda deževati kar ni in ni nehalo. Voda je zmočila prav vsak kotiček v gozdu, prepojila zemljo in vdrla v vsako luknjo."
 ---
 
 <figure><img src="/images/igralnica/misjadruzina/naslov-cbad58.png" alt="" loading="lazy"></figure>

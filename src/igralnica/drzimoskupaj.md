@@ -3,6 +3,7 @@ title: "Držimo skupaj"
 date: 2020-04-17
 description: "»Kdaj bo že nehalo deževati!« se je jezila veverica Ernestina. »V takem vremenu me niti čiščenje ne veseli!«"
 thumbnail: /images/igralnica/drzimoskupaj/naslov.png
+excerpt: "»Kdaj bo že nehalo deževati!« se je jezila veverica Ernestina. »V takem vremenu me niti čiščenje ne veseli!«"
 ---
 
 <figure><img src="/images/igralnica/drzimoskupaj/naslov-7a9af3.png" alt="" loading="lazy"></figure>

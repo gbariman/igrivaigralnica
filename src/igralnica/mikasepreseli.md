@@ -3,6 +3,7 @@ title: "Miška se preseli"
 date: 2021-02-20
 description: "Nekega dne se je k babici in dedku vselila miška. Kar sama se je povabila in prav nič ni spraševala za dovoljenje. Prišla je, prinesla s sabo vse svoje stvari in si uredila prostorček v eni od lukenj v zidu. Babica in dedek sta za novo prebivalko izvedela šele zvečer, ko je bilo v hiši vse mirno. Sedela sta pri čaju in slišala skrivnostno škrabljanje."
 thumbnail: /images/igralnica/mikasepreseli/naslov.png
+excerpt: "Nekega dne se je k babici in dedku vselila miška. Kar sama se je povabila in prav nič ni spraševala za dovoljenje. Prišla je, prinesla s sabo vse svoje stvari in si uredila prostorček v eni od lukenj v zidu. Babica in dedek sta za novo prebivalko izvedela šele zvečer, ko je bilo v hiši vse mirno. Sedela sta pri čaju in slišala skrivnostno škrabljanje."
 ---
 
 <figure><img src="/images/igralnica/mikasepreseli/naslov-54053c.png" alt="" loading="lazy"></figure>

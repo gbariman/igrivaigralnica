@@ -3,6 +3,7 @@ title: "Čudežne nogavičke"
 date: 2020-12-13
 description: "V stari hiši je živela babica, ki je imela najraje na svetu svojo vnučko Klaro. Klara je bila zelo radovedna deklica in tako je nekega dne našla v babičini omari staro knjigo in povečevalno steklo. V tej knjigi so bile zapisane pravljice. Babica jih je brala kar s povečevalnim steklom, ker ni imela očal. Klara je vedno rada poslušala, ko ji je babico brala pravljice."
 thumbnail: /images/igralnica/cudeznenogavicke/naslov.png
+excerpt: "V stari hiši je živela babica, ki je imela najraje na svetu svojo vnučko Klaro. Klara je bila zelo radovedna deklica in tako je nekega dne našla v babičini omari staro knjigo in povečevalno steklo. V tej knjigi so bile zapisane pravljice. Babica jih je brala kar s povečevalnim steklom, ker ni imela očal. Klara je vedno rada poslušala, ko ji je babico brala pravljice."
 ---
 
 <figure><img src="/images/igralnica/cudeznenogavicke/naslov-7cd99e.png" alt="" loading="lazy"></figure>

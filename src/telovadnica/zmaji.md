@@ -3,6 +3,7 @@ title: "ZMAJI"
 date: 2021-04-18
 description: "G - SPORT in ZMAJI"
 thumbnail: /images/telovadnica/zmaji/IMG_20210410_130555-281-29.jpg
+excerpt: "G - SPORT in ZMAJI"
 ---
 
 <figure><img src="/images/telovadnica/zmaji/IMG_20210410_130555-2B-25281-2529.jpg" alt="" loading="lazy"></figure>

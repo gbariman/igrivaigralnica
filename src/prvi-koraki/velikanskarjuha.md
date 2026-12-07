@@ -3,6 +3,7 @@ title: "Velikanska rjuha"
 date: 2020-06-28
 description: "Ko rjuha postane šotor."
 thumbnail: /images/prvi-koraki/velikanskarjuha/IMG_20200628_145133.jpg
+excerpt: "Ko rjuha postane šotor."
 ---
 
 <figure><img src="/images/prvi-koraki/velikanskarjuha/IMG_20200628_145133-d73426.jpg" alt="" loading="lazy"></figure>

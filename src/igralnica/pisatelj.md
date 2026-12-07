@@ -3,6 +3,7 @@ title: "Pisatelj"
 date: 2020-03-24
 description: "Pusto petkovo popoldne je in Maja se na smrt dolgočasi. »Mama, lahko obiščem pisateljico?« vpraša mamo. »Kar se mene tiče, lahko!« pravi mama. »Kar se pisateljice tiče, pa ne vem!« Maja urno steče iz hiše, pohiti čez ulico, prečka vrt in pritisne na pisateljičin zvonec."
 thumbnail: /images/igralnica/pisatelj/naslov.png
+excerpt: "Pusto petkovo popoldne je in Maja se na smrt dolgočasi. »Mama, lahko obiščem pisateljico?« vpraša mamo. »Kar se mene tiče, lahko!« pravi mama. »Kar se pisateljice tiče, pa ne vem!« Maja urno steče iz hiše, pohiti čez ulico, prečka vrt in pritisne na pisateljičin zvonec."
 ---
 
 <figure><img src="/images/igralnica/pisatelj/naslov-d0d1c7.png" alt="" loading="lazy"></figure>

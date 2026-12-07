@@ -3,6 +3,7 @@ title: "Dobra volja"
 date: 2020-04-20
 description: "»Mami, žoga mi je padla na sosedov vrt,« je razburjeno povedala Ana. V kuhinjo je pritekla kar v čevljih in bila je na robu solz.  »Na vrt soseda Kalana?« jo je zaskrbljeno vprašala mama."
 thumbnail: /images/igralnica/dobravolja/naslov.png
+excerpt: "»Mami, žoga mi je padla na sosedov vrt,« je razburjeno povedala Ana. V kuhinjo je pritekla kar v čevljih in bila je na robu solz.\n»Na vrt soseda Kalana?« jo je zaskrbljeno vprašala mama."
 ---
 
 <figure><img src="/images/igralnica/dobravolja/naslov-2a13e7.png" alt="" loading="lazy"></figure>

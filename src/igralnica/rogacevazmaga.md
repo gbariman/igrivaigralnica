@@ -3,6 +3,7 @@ title: "Rogačeva zmaga"
 date: 2020-05-08
 description: "Na močvirnatem delu travnika, ki so mu rekli Blatno, je živela gruča žužkov. Njihovo življenje je bilo sicer lepo, a pogosto jih je pestila blatna moča, zato se je rogač nečesa domislil.  »Poglejte me, na suhem sem, vi pa v blatu! Haha!« se je šopiril rogač, ki si je privlekel kupček kamenja in stal na njem."
 thumbnail: /images/igralnica/rogacevazmaga/naslov.png
+excerpt: "Na močvirnatem delu travnika, ki so mu rekli Blatno, je živela gruča žužkov. Njihovo življenje je bilo sicer lepo, a pogosto jih je pestila blatna moča, zato se je rogač nečesa domislil.\n»Poglejte me, na suhem sem, vi pa v blatu! Haha!« se je šopiril rogač, ki si je privlekel kupček kamenja in stal na njem."
 ---
 
 <figure><img src="/images/igralnica/rogacevazmaga/naslov-5c8b2a.png" alt="" loading="lazy"></figure>

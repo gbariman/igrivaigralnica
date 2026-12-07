@@ -3,6 +3,7 @@ title: "Jure in SREČA"
 date: 2020-08-18
 description: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar in sem hkrati od vseh, zato mi ni hudega. V glavnem sem tam, kjer se kaj dogaja, ali pa tam, kjer kaj dobim. Mački smo takšni.   Za lažjo predstavo povem, da sem bele barve, le rep in levo uho imam črno. Rad opazujem okolico in se družim s prijatelji. Eden od njih je jež Igor. Ravno danes je ves zadihan pritekel do mene."
 thumbnail: /images/igralnica/jureinsreca/2..png
+excerpt: "Moje ime je Jure. Sem maček, ki živi med bloki. Nisem od nikogar in sem hkrati od vseh, zato mi ni hudega. V glavnem sem tam, kjer se kaj dogaja, ali pa tam, kjer kaj dobim. Mački smo takšni.\nZa lažjo predstavo povem, da sem bele barve, le rep in levo uho imam črno. Rad opazujem okolico in se družim s prijatelji. Eden od njih je jež Igor. Ravno danes je ves zadihan pritekel do mene."
 ---
 
 <figure><img src="/images/igralnica/jureinsreca/2.-02d862.png" alt="" loading="lazy"></figure>

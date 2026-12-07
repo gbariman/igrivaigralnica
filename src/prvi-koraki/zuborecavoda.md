@@ -3,6 +3,7 @@ title: "Žuboreča voda"
 date: 2020-08-04
 description: "Neskončna zabava z vodo."
 thumbnail: /images/prvi-koraki/zuborecavoda/IMG_20200804_172310.jpg
+excerpt: "Neskončna zabava z vodo."
 ---
 
 <figure><img src="/images/prvi-koraki/zuborecavoda/IMG_20200804_172310-f85367.jpg" alt="" loading="lazy"></figure>

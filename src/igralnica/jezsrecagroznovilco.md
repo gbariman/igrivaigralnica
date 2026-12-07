@@ -3,6 +3,7 @@ title: "Jež sreča Groznovilco"
 date: 2020-11-02
 description: "Neke jesenske sobote je v Hudi hosti pristal balon s čajnikom namesto košare. Iz čajnika je zlezla groznovilca. Tista, ki rada kaže jezik, ki grdo preklinja in brca gobe v gozdu."
 thumbnail: /images/igralnica/jezsrecagroznovilco/NASLOV.png
+excerpt: "Neke jesenske sobote je v Hudi hosti pristal balon s čajnikom namesto košare. Iz čajnika je zlezla groznovilca. Tista, ki rada kaže jezik, ki grdo preklinja in brca gobe v gozdu."
 ---
 
 <figure><img src="/images/igralnica/jezsrecagroznovilco/NASLOV-a6daac.png" alt="" loading="lazy"></figure>

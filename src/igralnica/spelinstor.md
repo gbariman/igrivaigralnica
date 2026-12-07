@@ -3,6 +3,7 @@ title: "Špelin štor"
 date: 2020-12-09
 description: "V nekem gozdu je živela škratinja Špela, ki si je dom ustvarila pod štorom."
 thumbnail: /images/igralnica/spelinstor/naslov.png
+excerpt: "V nekem gozdu je živela škratinja Špela, ki si je dom ustvarila pod štorom."
 ---
 
 <figure><img src="/images/igralnica/spelinstor/naslov-f41ca2.png" alt="" loading="lazy"></figure>

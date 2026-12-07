@@ -3,6 +3,7 @@ title: "Skrivnostne škatle"
 date: 2020-07-05
 description: "Avto ali hiša iz kartonske škatle?"
 thumbnail: /images/prvi-koraki/skrivnostneskatle/IMG_20200705_094019.jpg
+excerpt: "Avto ali hiša iz kartonske škatle?"
 ---
 
 <figure><img src="/images/prvi-koraki/skrivnostneskatle/IMG_20200705_094019-9385e1.jpg" alt="" loading="lazy"></figure>

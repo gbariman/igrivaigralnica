@@ -3,6 +3,7 @@ title: "Zaljubljena snežaka"
 date: 2021-01-24
 description: "Tisto leto je zapadlo veliko snega. Toliko, da ga je bilo treba odmetavati tri dni in noči, da so ljudje lahko prišli iz svojih hiš. Odrasli so godrnjali in tarnali, otroci pa so bili veseli kot že dolgo ne. Toplo so se oblekli in se odpravili na zasnežene poljane, travnike in griče, kjer so se sankali, kepali in postavljali snežene može."
 thumbnail: /images/igralnica/zaljubljenasnezaka/naslov-sne-ak.png
+excerpt: "Tisto leto je zapadlo veliko snega. Toliko, da ga je bilo treba odmetavati tri dni in noči, da so ljudje lahko prišli iz svojih hiš. Odrasli so godrnjali in tarnali, otroci pa so bili veseli kot že dolgo ne. Toplo so se oblekli in se odpravili na zasnežene poljane, travnike in griče, kjer so se sankali, kepali in postavljali snežene može."
 ---
 
 <figure><img src="/images/igralnica/zaljubljenasnezaka/naslov-sne-ak-fad93c.png" alt="" loading="lazy"></figure>

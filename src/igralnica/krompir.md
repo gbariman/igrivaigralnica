@@ -3,6 +3,7 @@ title: "Krompirček na počitnicah"
 date: 2020-03-25
 description: "Bil je lep pomladni dan, ko so se otroci vračali iz šole. Toplo sonce jih je spodbudilo, da so se začeli pogovarjati o počitnicah. »Mi gremo poleti vedno na morje,« se je pohvalila neka deklica. »Tam plavamo in se sončimo.« »Mi gremo pa v hribe,« je rekla druga. »Taborimo ob gorskem jezeru, plezamo po skalah, opazujemo gamse ...« »Jaz imam najraje zimske počitnice, ker gremo smučat,« se je zaslišal fantovski glas. »Poleti smo ponavadi kar doma. Z bratom greva vsak dan k reki, kjer doživiva veliko zanimivega.« Tako so klepetali, ko jih je pot vodila mimo krompirjeve njive."
 thumbnail: /images/igralnica/krompir/naslov.png
+excerpt: "Bil je lep pomladni dan, ko so se otroci vračali iz šole. Toplo sonce jih je spodbudilo, da so se začeli pogovarjati o počitnicah. »Mi gremo poleti vedno na morje,« se je pohvalila neka deklica. »Tam plavamo in se sončimo.« »Mi gremo pa v hribe,« je rekla druga. »Taborimo ob gorskem jezeru, plezamo po skalah, opazujemo gamse ...« »Jaz imam najraje zimske počitnice, ker gremo smučat,« se je zaslišal fantovski glas. »Poleti smo ponavadi kar doma. Z bratom greva vsak dan k reki, kjer doživiva veliko zanimivega.« Tako so klepetali, ko jih je pot vodila mimo krompirjeve njive."
 ---
 
 <figure><img src="/images/igralnica/krompir/naslov-fd53e4.png" alt="" loading="lazy"></figure>

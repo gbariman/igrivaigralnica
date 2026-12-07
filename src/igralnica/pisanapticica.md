@@ -3,6 +3,7 @@ title: "Pisana ptičica"
 date: 2020-03-21
 description: "Bilo je sončno sobotno jutro. Naselje se je šele prebujalo, ko se je čez travnik razlegel strašen vik in krik. »Vuf!« sem zalajal. »Kaj pa se dogaja?« Stekel sem mimo dreves in obstal ob poti, ki vodi k trgovini. Tam so vrana Olga, golob Stanko in sraka Karmen na ves glas vreščali: »Stran! Takoj stran! Ne moreš biti tu!«"
 thumbnail: /images/igralnica/pisanapticica/NASLOV.jpg
+excerpt: "Bilo je sončno sobotno jutro. Naselje se je šele prebujalo, ko se je čez travnik razlegel strašen vik in krik. »Vuf!« sem zalajal. »Kaj pa se dogaja?« Stekel sem mimo dreves in obstal ob poti, ki vodi k trgovini. Tam so vrana Olga, golob Stanko in sraka Karmen na ves glas vreščali: »Stran! Takoj stran! Ne moreš biti tu!«"
 ---
 
 <figure><img src="/images/igralnica/pisanapticica/NASLOV-2B.jpg" alt="" loading="lazy"></figure>

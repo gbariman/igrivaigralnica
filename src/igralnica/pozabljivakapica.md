@@ -3,6 +3,7 @@ title: "Pozabljiva kapica"
 date: 2021-01-11
 description: "Nekoč je živela deklica, ki ji je bilo ime Melita, vendar so ji vsi pravili Pozabljiva kapica. Babica ji je nekoč za rojstni dan podarila lepo rdečo kapico, ki je bila Meliti tako všeč, da se ni nikdar ločila od nje … razen, kadar jo je kje pozabila."
 thumbnail: /images/igralnica/pozabljivakapica/naslov.png
+excerpt: "Nekoč je živela deklica, ki ji je bilo ime Melita, vendar so ji vsi pravili Pozabljiva kapica. Babica ji je nekoč za rojstni dan podarila lepo rdečo kapico, ki je bila Meliti tako všeč, da se ni nikdar ločila od nje … razen, kadar jo je kje pozabila."
 ---
 
 <figure><img src="/images/igralnica/pozabljivakapica/naslov-9ed0ae.png" alt="" loading="lazy"></figure>

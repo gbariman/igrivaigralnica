@@ -3,6 +3,7 @@ title: "Troli in štorovke"
 date: 2020-05-01
 description: "V nekem gozdu je živelo pet trolov. To so bili gozdni telebani, ki so si vrtali po nosu in počeli same traparije. Enkrat so lovili veter, drugič pa metali kamne v oblake, dokler jim niso prileteli nazaj in z buško okrasili njihove trde betice. Potem so se z glavo zaletavali v skale in se jezili: »Av! To, to, to boli! Ti, ti, ti butasta skala!« Z buškami in lačni so se odločili, da je čas za malico. Nabrali so štorovke; to so gobe, ki rastejo na štorih in jih šteli, da si jih bodo lahko razdelili. »Takole. Ta, ta, ta, ta, ta,« je štel prvi. »Štejte z mano, da bo prav. Ta, ta, ta, ta, ta.«"
 thumbnail: /images/igralnica/troliinstorovke/naslov.png
+excerpt: "V nekem gozdu je živelo pet trolov. To so bili gozdni telebani, ki so si vrtali po nosu in počeli same traparije. Enkrat so lovili veter, drugič pa metali kamne v oblake, dokler jim niso prileteli nazaj in z buško okrasili njihove trde betice. Potem so se z glavo zaletavali v skale in se jezili: »Av! To, to, to boli! Ti, ti, ti butasta skala!« Z buškami in lačni so se odločili, da je čas za malico. Nabrali so štorovke; to so gobe, ki rastejo na štorih in jih šteli, da si jih bodo lahko razdelili. »Takole. Ta, ta, ta, ta, ta,« je štel prvi. »Štejte z mano, da bo prav. Ta, ta, ta, ta, ta.«"
 ---
 
 <figure><img src="/images/igralnica/troliinstorovke/naslov-7af5e2.png" alt="" loading="lazy"></figure>

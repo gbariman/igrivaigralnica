@@ -3,6 +3,7 @@ title: "Stiroporčki"
 date: 2021-02-13
 description: "Odvečni material, ki ga lahko uporabimo za igro."
 thumbnail: /images/prvi-koraki/stiriporcki/IMG_20210111_123200.jpg
+excerpt: "Odvečni material, ki ga lahko uporabimo za igro."
 ---
 
 <figure><img src="/images/prvi-koraki/stiriporcki/IMG_20210111_123200-89e4eb.jpg" alt="" loading="lazy"></figure>

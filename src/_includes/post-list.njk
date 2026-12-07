@@ -1,11 +1,15 @@
 <ul class="post-grid">
   {% for post in posts %}
   <li>
-    <a href="{{ post.url }}">
+    <a class="post-image" href="{{ post.url }}" tabindex="-1" aria-hidden="true">
       {% if post.data.thumbnail %}<img src="{{ post.data.thumbnail }}" alt="" loading="lazy">{% else %}<span class="no-thumb"></span>{% endif %}
-      <span class="post-date">{{ post.date | slDate }}</span>
-      <span class="post-title">{{ post.data.title }}</span>
     </a>
+    <span class="post-date">{{ post.date | slDate }}</span>
+    <h2 class="post-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+    {% if post.data.excerpt %}
+    <div class="post-excerpt">{% for line in post.data.excerpt.split("\n") %}<p>{{ line }}</p>{% endfor %}</div>
+    {% endif %}
+    <a class="read-more" href="{{ post.url }}">Read More</a>
   </li>
   {% endfor %}
 </ul>

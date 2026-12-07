@@ -3,6 +3,7 @@ title: "Navihani tulci"
 date: 2020-06-07
 description: "Odpadni tulci lahko dajo neskončno možnosti za igro."
 thumbnail: /images/prvi-koraki/navihanitulci/IMG_20200505_085743.jpg
+excerpt: "Odpadni tulci lahko dajo neskončno možnosti za igro."
 ---
 
 <figure><img src="/images/prvi-koraki/navihanitulci/IMG_20200505_085743-ca3e6c.jpg" alt="" loading="lazy"></figure>

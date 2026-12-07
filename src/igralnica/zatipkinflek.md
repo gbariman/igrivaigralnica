@@ -3,6 +3,7 @@ title: "Zatipk in Flek"
 date: 2021-07-09
 description: "Pustolovščina malega škrata entropa."
 thumbnail: /images/igralnica/zatipkinflek/naslov.png
+excerpt: "Pustolovščina malega škrata entropa."
 ---
 
 <figure><img src="/images/igralnica/zatipkinflek/naslovkapng.png" alt="" loading="lazy"></figure>

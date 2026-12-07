@@ -3,6 +3,7 @@ title: "Goli mesec"
 date: 2020-03-30
 description: "Mesec je bil od nekdaj veseljak. Vse dneve je prespal in šele ko se je Sonce zvečer spravilo spat, je vstal, se pretegnil in šel špancirat po nebu. Sonce je bilo nanj jezno, ker ni nič svetil in grel, pa tudi nobene druge koristi ni bilo od njega. Ampak ker je bil lep, so ga imeli ljudje vseeno radi."
 thumbnail: /images/igralnica/mesec/naslov.png
+excerpt: "Mesec je bil od nekdaj veseljak. Vse dneve je prespal in šele ko se je Sonce zvečer spravilo spat, je vstal, se pretegnil in šel špancirat po nebu. Sonce je bilo nanj jezno, ker ni nič svetil in grel, pa tudi nobene druge koristi ni bilo od njega. Ampak ker je bil lep, so ga imeli ljudje vseeno radi."
 ---
 
 <figure><img src="/images/igralnica/mesec/naslov-3780dc.png" alt="" loading="lazy"></figure>

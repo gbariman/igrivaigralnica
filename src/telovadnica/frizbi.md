@@ -3,6 +3,7 @@ title: "Scrunch: SILIKONSKI FRIZBI"
 date: 2021-06-20
 description: "MUNDOLINO"
 thumbnail: /images/telovadnica/frizbi/IMG_20210604_164344.jpg
+excerpt: "MUNDOLINO"
 ---
 
 <figure><img src="/images/telovadnica/frizbi/IMG_20210604_164344-d6fa83.jpg" alt="" loading="lazy"></figure>

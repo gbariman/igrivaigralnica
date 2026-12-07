@@ -122,10 +122,15 @@ main { max-width: var(--max); margin: 0 auto; padding: 1rem 1.5rem 4rem; }
 /* Lists */
 .post-grid { list-style: none; padding: 0; margin: 0;
   display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2.5rem 2rem; }
-.post-grid a { display: block; text-decoration: none; }
+.post-grid li { display: flex; flex-direction: column; }
+.post-grid a { text-decoration: none; }
+.post-grid .post-image { display: block; }
 .post-grid img, .post-grid .no-thumb { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--card); display: block; }
 .post-grid .post-date { display: block; font-size: 13px; color: var(--muted); margin-top: .7rem; }
-.post-grid .post-title { display: block; font-weight: 500; font-size: 18px; line-height: 1.35; }
-.post-grid a:hover .post-title { text-decoration: underline; }
+.post-grid .post-title { font-weight: 500; font-size: 18px; line-height: 1.35; margin: .1rem 0 0; }
+.post-grid .post-title a:hover { text-decoration: underline; }
+.post-grid .post-excerpt { font-size: 15px; line-height: 1.6; margin-top: .5rem; }
+.post-grid .post-excerpt p { margin: 0 0 .4rem; }
+.post-grid .read-more { margin-top: .5rem; font-size: 14px; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; align-self: flex-start; }
 
 .site-footer { text-align: center; font-size: 13px; color: var(--muted); padding: 2rem 1rem 3rem; }

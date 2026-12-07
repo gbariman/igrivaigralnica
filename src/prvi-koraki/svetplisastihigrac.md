@@ -3,6 +3,7 @@ title: "Svet plišastih igrač"
 date: 2020-06-21
 description: "Najljubše otroške igrače."
 thumbnail: /images/prvi-koraki/svetplisastihigrac/IMG_20200506_172802.jpg
+excerpt: "Najljubše otroške igrače."
 ---
 
 <figure><img src="/images/prvi-koraki/svetplisastihigrac/IMG_20200506_172802-9f5fb7.jpg" alt="" loading="lazy"></figure>

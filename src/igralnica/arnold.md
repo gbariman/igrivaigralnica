@@ -3,6 +3,7 @@ title: "Arnold"
 date: 2020-04-13
 description: "Mravljinček Arnold je po pouku neučakano pohitel naravnost domov in že s praga veselo mahal s spričevalom. »O, kako lep uspeh! Same petice! Zelo sva ponosna nate,« sta ga pohvalila mama in oče. Mama je pripravila praznično kosilo in Arnold je za poobedek smel pojesti kar tri kristalčke sladkorja. »Sinko, uživaj v zadnjih počitnicah,« ga je s tipalkami pobožal oče, »jeseni pa resno delo. Si že kaj razmišljal, kakšno službo bi rad opravljal v mravljišču?«"
 thumbnail: /images/igralnica/arnold/NASLOV.png
+excerpt: "Mravljinček Arnold je po pouku neučakano pohitel naravnost domov in že s praga veselo mahal s spričevalom. »O, kako lep uspeh! Same petice! Zelo sva ponosna nate,« sta ga pohvalila mama in oče. Mama je pripravila praznično kosilo in Arnold je za poobedek smel pojesti kar tri kristalčke sladkorja. »Sinko, uživaj v zadnjih počitnicah,« ga je s tipalkami pobožal oče, »jeseni pa resno delo. Si že kaj razmišljal, kakšno službo bi rad opravljal v mravljišču?«"
 ---
 
 <figure><img src="/images/igralnica/arnold/NASLOV.png" alt="" loading="lazy"></figure>

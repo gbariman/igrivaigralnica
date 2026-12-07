@@ -3,6 +3,7 @@ title: "Čarobni časopis"
 date: 2019-03-11
 description: "Ko časopisni papir ni samo za branje."
 thumbnail: /images/prvi-koraki/carobnicasopis/IMG_20200505_090013.jpg
+excerpt: "Ko časopisni papir ni samo za branje."
 ---
 
 <figure><img src="/images/prvi-koraki/carobnicasopis/IMG_20200505_090013-a46051.jpg" alt="" loading="lazy"></figure>

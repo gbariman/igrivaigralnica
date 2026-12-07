@@ -3,6 +3,7 @@ title: "Jesenska igra"
 date: 2021-10-10
 description: "»Ježkanje! Ježkanje!« sta Jana in Jani Jazbec med tuljenjem drvela mimo zajčka Zaupka.   »Prav slišim? Ježkanje? Je to kakšna nova igra?« je glasno pomislil."
 thumbnail: /images/igralnica/jesenskaigra/naslov.png
+excerpt: "»Ježkanje! Ježkanje!« sta Jana in Jani Jazbec med tuljenjem drvela mimo zajčka Zaupka.\n»Prav slišim? Ježkanje? Je to kakšna nova igra?« je glasno pomislil."
 ---
 
 <figure><img src="/images/igralnica/jesenskaigra/naslov-b18697.png" alt="" loading="lazy"></figure>

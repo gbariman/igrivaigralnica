@@ -3,6 +3,7 @@ title: "Gorila Goga"
 date: 2020-04-27
 description: "Nekoč je v živalskem vrtu živela gorila Goga. Bila je zelo nesrečna. Godrnjala je sama zase in nergala, a nihče ni vedel, kaj je narobe. »Go-ga, Go-ga, zakaj tako žalostno gledaš?« so jo ogovarjali, pa ni nič odgovorila."
 thumbnail: /images/igralnica/gorilagoga/naslov.png
+excerpt: "Nekoč je v živalskem vrtu živela gorila Goga. Bila je zelo nesrečna. Godrnjala je sama zase in nergala, a nihče ni vedel, kaj je narobe. »Go-ga, Go-ga, zakaj tako žalostno gledaš?« so jo ogovarjali, pa ni nič odgovorila."
 ---
 
 <figure><img src="/images/igralnica/gorilagoga/naslov-bed7c6.png" alt="" loading="lazy"></figure>

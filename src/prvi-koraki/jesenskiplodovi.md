@@ -3,6 +3,7 @@ title: "Jesenski plodovi"
 date: 2020-10-18
 description: "Kaj vse nam ponuja ta barvita jesen."
 thumbnail: /images/prvi-koraki/jesenskiplodovi/IMG_20201018_122844.jpg
+excerpt: "Kaj vse nam ponuja ta barvita jesen."
 ---
 
 <figure><img src="/images/prvi-koraki/jesenskiplodovi/IMG_20201018_122844-da19b3.jpg" alt="" loading="lazy"></figure>

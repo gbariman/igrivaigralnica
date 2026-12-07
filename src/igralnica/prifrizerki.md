@@ -3,6 +3,7 @@ title: "Pri frizerki"
 date: 2020-04-22
 description: "Ko je bila Maja še majhna, je rada sedela na pručici. Rada je tudi tekala po travniku za modrimi metulji, obuta v gumijaste škornje čofotala po lužah in se gugala na poslikanem lesenem konjičku, najraje pa je sedela na pručici. Imela je tri punčke, tri gospodične, obute v bleščeče se copatke, ki jih je Majina teta Zoja prinesla z enega svojih potovanj.  Maja je punčke česala s srebrnim glavnikom. Prvi je spletla kitke, drugi je lase počesala v čop in ga povezala z modrim svilenim trakom. Lase tretje pa je nakodrala, da so bili kakor valovi na morju."
 thumbnail: /images/igralnica/prifrizerki/naslov.png
+excerpt: "Ko je bila Maja še majhna, je rada sedela na pručici. Rada je tudi tekala po travniku za modrimi metulji, obuta v gumijaste škornje čofotala po lužah in se gugala na poslikanem lesenem konjičku, najraje pa je sedela na pručici. Imela je tri punčke, tri gospodične, obute v bleščeče se copatke, ki jih je Majina teta Zoja prinesla z enega svojih potovanj.\nMaja je punčke česala s srebrnim glavnikom. Prvi je spletla kitke, drugi je lase počesala v čop in ga povezala z modrim svilenim trakom. Lase tretje pa je nakodrala, da so bili kakor valovi na morju."
 ---
 
 <figure><img src="/images/igralnica/prifrizerki/naslov-bbe69b.png" alt="" loading="lazy"></figure>

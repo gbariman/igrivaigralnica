@@ -3,6 +3,7 @@ title: "Zmaj Kihaj"
 date: 2020-04-10
 description: "Zmaj Kihaj si je na vso moč želel biti prijazen zmaj. Hotel se je družiti z ljudmi, z njimi igrati nogomet in čohljati psičke za uhlji. A kaj, ko je zmaja Kihaja mučila nadloga po imenu seneni nahod. Kadarkoli je zavohal kakšno rastlino, je dobil napad kihanja. Zmajsko kihanje pa ni šala, saj jim takrat skozi nosnice bušne ogenj, kar pomeni, da med kihanjem ni pametno čohljati psičkov."
 thumbnail: /images/igralnica/zmajkihaj/naslov.png
+excerpt: "Zmaj Kihaj si je na vso moč želel biti prijazen zmaj. Hotel se je družiti z ljudmi, z njimi igrati nogomet in čohljati psičke za uhlji. A kaj, ko je zmaja Kihaja mučila nadloga po imenu seneni nahod. Kadarkoli je zavohal kakšno rastlino, je dobil napad kihanja. Zmajsko kihanje pa ni šala, saj jim takrat skozi nosnice bušne ogenj, kar pomeni, da med kihanjem ni pametno čohljati psičkov."
 ---
 
 <figure><img src="/images/igralnica/zmajkihaj/naslov-5345d1.png" alt="" loading="lazy"></figure>

@@ -3,6 +3,7 @@ title: "Čarobni december"
 date: 2020-12-01
 description: "Ježek Špikec se rad potepa. Pot ga pogosto zanese do roba gozda, kjer se začenjajo vrtički mestnih hiš. Veliko zanimivega je videl."
 thumbnail: /images/igralnica/carobnidecember/NASLOV.png
+excerpt: "Ježek Špikec se rad potepa. Pot ga pogosto zanese do roba gozda, kjer se začenjajo vrtički mestnih hiš. Veliko zanimivega je videl."
 ---
 
 <figure><img src="/images/igralnica/carobnidecember/NASLOV.png" alt="" loading="lazy"></figure>

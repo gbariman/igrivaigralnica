@@ -3,6 +3,7 @@ title: "Pomladni zajček"
 date: 2020-04-01
 description: "Vsi zajčki, kar jih je živelo v gozdu, so imeli bratce ali sestrice. Vsi razen Uhca. \"Zakaj pa jaz nimam bratca ali sestrice?\" je vprašal mamico. \"Počakaj do pomladi,\" mu je odvrnila."
 thumbnail: /images/igralnica/pomladnizajcek/naslov.jpg
+excerpt: "Vsi zajčki, kar jih je živelo v gozdu, so imeli bratce ali sestrice. Vsi razen Uhca. \"Zakaj pa jaz nimam bratca ali sestrice?\" je vprašal mamico. \"Počakaj do pomladi,\" mu je odvrnila."
 ---
 
 <figure><img src="/images/igralnica/pomladnizajcek/naslov-e92eb8.jpg" alt="" loading="lazy"></figure>
