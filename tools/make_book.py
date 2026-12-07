@@ -110,7 +110,7 @@ def any_url(href):
 # Addresses typed as plain text (not links) become links, so they get a QR code too.
 URL_RE = re.compile(r'(https?://[^\s<>"«»]+|www\.[a-z0-9-]+\.[a-z]{2,}[^\s<>"«»]*)', re.I)
 from bs4 import NavigableString
-for node in list(soup.select('article.post .content')):
+for node in list(soup.select('article.post .content, section.about .content')):
     for s in list(node.find_all(string=URL_RE)):
         if s.find_parent(['a', 'script', 'style']) or s.find_parent(class_='qr-box'):
             continue
@@ -125,7 +125,7 @@ for node in list(soup.select('article.post .content')):
         s.replace_with(BeautifulSoup(''.join(parts), 'html.parser'))
 
 stats = {'printables': 0, 'links': 0, 'videos': 0, 'podcast_removed': removed_podcast}
-for post in soup.select('article.post'):
+for post in soup.select('article.post, section.about'):
     seen = set()
     for a in list(post.select('.content a[href]')):
         if a.find_parent(class_='qr-box'):

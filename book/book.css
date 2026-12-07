@@ -42,7 +42,7 @@ blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--a
 .cover-years { font-size: 10pt; color: var(--muted); }
 
 /* Table of contents */
-.toc { page: front; break-before: page; }
+.toc { page: front; break-before: right; }
 .toc h1 { font-size: 22pt; margin: 0 0 8mm; }
 .toc ol { list-style: none; padding: 0; margin: 0; }
 .toc-chapter { margin-bottom: 5mm; }
@@ -50,6 +50,12 @@ blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--a
 .toc-chapter ol { columns: 2; column-gap: 10mm; font-size: 9pt; }
 .toc-chapter ol li { break-inside: avoid; }
 .toc a::after { content: leader('.') target-counter(attr(href), page); color: var(--muted); }
+
+/* O projektu — first page after the cover, on a right-hand page */
+.about { page: front; break-before: right; }
+.about-title { font-size: 26pt; margin: 0 0 3mm; padding-bottom: 3mm; border-bottom: 2pt solid var(--accent); }
+.about .content h2 { font-size: 15pt; margin: 6mm 0 2mm; }
+.about figure img { max-height: 90mm; }
 
 /* Chapters */
 .chapter-opener { page: opener; break-before: right; height: 230mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: var(--pink); margin: -20mm -18mm 0; padding: 40mm 30mm; }

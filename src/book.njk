@@ -17,20 +17,13 @@ eleventyExcludeFromCollections: true
   <p class="cover-years">2020–2022</p>
 </section>
 
-<nav class="toc">
-  <h1>Kazalo</h1>
-  <ol>
-  {% for sec in site.sections %}
-    <li class="toc-chapter"><a href="#ch-{{ sec.key }}">{{ sec.title }}</a>
-      <ol>
-      {% for post in collections[sec.key] | reverse %}
-        <li><a href="#{{ sec.key }}-{{ post.fileSlug }}">{{ post.data.title }}</a></li>
-      {% endfor %}
-      </ol>
-    </li>
-  {% endfor %}
-  </ol>
-</nav>
+
+<section class="about" id="o-projektu">
+  <h1 class="about-title">O projektu</h1>
+  <div class="content">
+  {%- for p in collections.all %}{% if p.url == "/o-projektu/" %}{{ p.content | safe }}{% endif %}{% endfor -%}
+  </div>
+</section>
 
 {% for sec in site.sections %}
 <section class="chapter" data-chapter="{{ sec.title }}">
@@ -53,6 +46,21 @@ eleventyExcludeFromCollections: true
   {% endfor %}
 </section>
 {% endfor %}
+
+<nav class="toc">
+  <h1>Kazalo</h1>
+  <ol>
+  {% for sec in site.sections %}
+    <li class="toc-chapter"><a href="#ch-{{ sec.key }}">{{ sec.title }}</a>
+      <ol>
+      {% for post in collections[sec.key] | reverse %}
+        <li><a href="#{{ sec.key }}-{{ post.fileSlug }}">{{ post.data.title }}</a></li>
+      {% endfor %}
+      </ol>
+    </li>
+  {% endfor %}
+  </ol>
+</nav>
 
 </body>
 </html>
