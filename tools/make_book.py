@@ -82,6 +82,25 @@ for post in soup.select('article.post'):
         toc.string = text
     h.decompose()
 
+# O projektu: no picture; section links become page references ("V zavihku Igralnica (stran 5)").
+about = soup.select_one('section.about')
+if about:
+    for fig in about.select('figure'):
+        fig.decompose()
+    sections = {'/': 'igralnica', '/igralnica': 'igralnica', '/prvi-koraki': 'prvi-koraki',
+                '/telovadnica': 'telovadnica', '/delavnica': 'delavnica'}
+    titles = {'igralnica': 'Igralnica', 'prvi-koraki': 'Prvi koraki', 'telovadnica': 'Telovadnica', 'delavnica': 'Delavnica'}
+    for a in about.select('a[href]'):
+        key = sections.get(a['href'].rstrip('/') or '/')
+        before = a.previous_sibling if isinstance(a.previous_sibling, str) else ''
+        if key and not before.rstrip().endswith('zavihku'):
+            a.unwrap()  # other links to the website's sections stay as plain text
+            continue
+        if key and soup.select_one(f'#ch-{key}'):
+            ref = soup.new_tag('a', href=f'#ch-{key}', attrs={'class': 'page-ref'})
+            ref.string = titles[key]
+            a.replace_with(ref)
+
 # Not in the book: the podcast tip ("Pravljico lahko poslušate tudi v vaši najljubši podcast aplikaciji ...").
 removed_podcast = 0
 for p in soup.select('article.post p'):

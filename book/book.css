@@ -10,13 +10,14 @@
 
 @page {
   size: A4;
+  bleed: 3mm;
   margin: 20mm 18mm 22mm 18mm;
   @top-center { content: string(chapter); font: 400 8pt BookPoppins; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
   @bottom-center { content: counter(page); font: 400 9pt BookPoppins; color: var(--muted); }
 }
-@page cover { margin: 0; @top-center { content: none; } @bottom-center { content: none; } }
+@page cover { margin: 0; background: #f8dfdb; @top-center { content: none; } @bottom-center { content: none; } }
 @page front { @top-center { content: none; } }
-@page opener { @top-center { content: none; } @bottom-center { content: none; } }
+@page opener { background: #f8dfdb; @top-center { content: none; } @bottom-center { content: none; } }
 
 html { font: 400 10.5pt/1.5 BookPoppins, sans-serif; color: #111; }
 body { margin: 0; }
@@ -34,7 +35,7 @@ hr { border: 0; border-top: .5pt solid #d6c4c1; margin: 1em 0; }
 blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--accent); font-style: italic; }
 
 /* Cover */
-.cover { page: cover; height: 297mm; background: var(--pink); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.cover { page: cover; height: 297mm; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
 .cover-logo { width: 120mm; margin-bottom: 18mm; }
 .cover-title { font-size: 34pt; margin: 0 0 4mm; }
 .cover-tagline { font-size: 13pt; font-weight: 300; margin: 0 0 30mm; }
@@ -55,10 +56,11 @@ blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--a
 .about { page: front; break-before: right; }
 .about-title { font-size: 26pt; margin: 0 0 3mm; padding-bottom: 3mm; border-bottom: 2pt solid var(--accent); }
 .about .content h2 { font-size: 15pt; margin: 6mm 0 2mm; }
-.about figure img { max-height: 90mm; }
+.about .page-ref::after { content: " (stran " target-counter(attr(href), page) ")"; }
+.about .card > .card-text { width: auto; }
 
 /* Chapters */
-.chapter-opener { page: opener; break-before: right; height: 230mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: var(--pink); margin: -20mm -18mm 0; padding: 40mm 30mm; }
+.chapter-opener { page: opener; break-before: right; height: 250mm; display: flex; flex-direction: column; justify-content: center; text-align: center; padding: 0 12mm; }
 .chapter-number { font-size: 11pt; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; margin-bottom: 4mm; }
 .chapter-title { string-set: chapter content(); font-size: 36pt; margin: 0 0 10mm; }
 .chapter-intro h4 { font-weight: 400; font-size: 12pt; margin: 0 0 3mm; }
