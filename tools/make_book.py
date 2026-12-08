@@ -89,7 +89,8 @@ if about:
         fig.decompose()
     sections = {'/': 'igralnica', '/igralnica': 'igralnica', '/prvi-koraki': 'prvi-koraki',
                 '/telovadnica': 'telovadnica', '/delavnica': 'delavnica'}
-    titles = {'igralnica': 'Igralnica', 'prvi-koraki': 'Prvi koraki', 'telovadnica': 'Telovadnica', 'delavnica': 'Delavnica'}
+    # "V zavihku igralnica" becomes "V Igralnici (stran 5)"
+    titles = {'igralnica': 'Igralnici', 'prvi-koraki': 'Prvih Korakih', 'telovadnica': 'Telovadnici', 'delavnica': 'Delavnici'}
     for a in about.select('a[href]'):
         key = sections.get(a['href'].rstrip('/') or '/')
         before = a.previous_sibling if isinstance(a.previous_sibling, str) else ''
@@ -97,6 +98,7 @@ if about:
             continue  # stays a link, so it gets a QR code below
         # keep the website link (QR code below) and add the page number in the book
         a.string = titles[key]
+        a.previous_sibling.replace_with(re.sub(r'zavihku\s*$', '', str(a.previous_sibling)))
         a['href'] = f'/{key}/'
         a.insert_after(soup.new_tag('a', href=f'#ch-{key}', attrs={'class': 'page-ref'}))
 
@@ -259,6 +261,23 @@ for fig in soup.select('figure.moved-fig'):
     prev = fig.find_previous_sibling()
     if prev is not None and ('qr-box' in (prev.get('class') or []) or 'qr-grid' in (prev.get('class') or [])):
         prev.insert_before(fig.extract())
+
+# Not in the book: "Pravljico lahko najdete na povezavi: … ali pa jo preberete spodaj."
+# The QR code to the story stays, labelled "Pravljica".
+story_sentences = 0
+for p in soup.select('article.post p'):
+    if not p.get_text(' ', strip=True).startswith('Pravljico lahko najdete na povezavi'):
+        continue
+    box = p.find_next_sibling()
+    if box is not None and 'qr-box' in (box.get('class') or []):
+        box.select_one('.qr-label').string = 'Pravljica'
+    rest = re.sub(r'^\s*Pravljico lahko najdete na povezavi.*?spodaj\.\s*', '', p.decode_contents(), flags=re.S)
+    if BeautifulSoup(rest, 'html.parser').get_text(strip=True):
+        p.clear(); p.append(BeautifulSoup(rest, 'html.parser'))
+    else:
+        p.decompose()
+    story_sentences += 1
+stats['story_sentences'] = story_sentences
 
 # layout classes for print (WeasyPrint does not read the website's CSS variables)
 orig_span = {}
@@ -647,4 +666,4 @@ for rnd in range(4):
 
 pdf_path = os.path.join(OUT_DIR, name + '.pdf')
 doc.write_pdf(pdf_path, optimize_images=True, jpeg_quality=88, dpi=300)
-print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} links={stats["links"]} videos={stats["videos"]} podcast_removed={stats["podcast_removed"]} size={os.path.getsize(pdf_path)/1e6:.1f}MB')
+print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} links={stats["links"]} videos={stats["videos"]} podcast_removed={stats["podcast_removed"]} story_sentence_removed={stats.get("story_sentences")} size={os.path.getsize(pdf_path)/1e6:.1f}MB')
