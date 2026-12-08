@@ -291,16 +291,22 @@ for box in soup.select('section.about .qr-box'):
         if what:
             what.decompose()
 
-# No "Povezava" anywhere: "Povezava: X" becomes "X"; a description takes the title's place;
-# otherwise the box shows only the address.
+# Picture sources are not needed in a book: "Vir slike" boxes go entirely.
+for box in soup.select('.qr-box'):
+    label = box.select_one('.qr-label')
+    if label is not None and label.get_text(strip=True).startswith('Vir slike'):
+        box.decompose()
+
+# No "Povezava" and no "Natisljiv material": "Povezava: X" / "Natisljiv material: X" becomes "X";
+# a description takes the title's place; otherwise the box shows only the address.
 for box in soup.select('.qr-box'):
     label = box.select_one('.qr-label')
     if label is not None and label.get_text(strip=True) == 'Povezava do knjižice':
         label.string = 'Knjižica'
         continue
-    if label is None or not label.get_text(strip=True).startswith('Povezava'):
+    if label is None or not label.get_text(strip=True).startswith(('Povezava', 'Natisljiv material')):
         continue
-    rest = re.sub(r'^Povezava\s*:?\s*', '', label.get_text(strip=True))
+    rest = re.sub(r'^(Povezava|Natisljiv material)\s*:?\s*', '', label.get_text(strip=True))
     if rest == 'Povezava do knjižice':
         rest = 'Knjižica'
     what = box.select_one('.qr-what')
