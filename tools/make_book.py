@@ -291,6 +291,25 @@ for box in soup.select('section.about .qr-box'):
         if what:
             what.decompose()
 
+# No "Povezava" anywhere: "Povezava: X" becomes "X"; a description takes the title's place;
+# otherwise the box shows only the address.
+for box in soup.select('.qr-box'):
+    label = box.select_one('.qr-label')
+    if label is not None and label.get_text(strip=True) == 'Povezava do knjižice':
+        label.string = 'Knjižica'
+        continue
+    if label is None or not label.get_text(strip=True).startswith('Povezava'):
+        continue
+    rest = re.sub(r'^Povezava\s*:?\s*', '', label.get_text(strip=True))
+    what = box.select_one('.qr-what')
+    if rest:
+        label.string = rest
+    elif what is not None and what.get_text(strip=True):
+        label.string = what.get_text(strip=True)
+        what.decompose()
+    else:
+        label.decompose()
+
 # layout classes for print (WeasyPrint does not read the website's CSS variables)
 orig_span = {}
 for col in soup.select('.col[style]'):
