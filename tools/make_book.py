@@ -279,6 +279,18 @@ for p in soup.select('article.post p'):
     story_sentences += 1
 stats['story_sentences'] = story_sentences
 
+# O projektu: QR boxes titled with the name of the place they lead to.
+ABOUT_QR_TITLES = {'': 'Igriva igralnica', 'igralnica': 'Igralnica', 'telovadnica': 'Telovadnica',
+                   'prvi-koraki': 'Prvi koraki', 'delavnica': 'Delavnica'}
+for box in soup.select('section.about .qr-box'):
+    url = box.select_one('.qr-url').get_text(strip=True)
+    path = re.sub(r'^(www\.)?igrivaigralnica\.com/?', '', url).strip('/')
+    if path in ABOUT_QR_TITLES:
+        box.select_one('.qr-label').string = ABOUT_QR_TITLES[path]
+        what = box.select_one('.qr-what')
+        if what:
+            what.decompose()
+
 # layout classes for print (WeasyPrint does not read the website's CSS variables)
 orig_span = {}
 for col in soup.select('.col[style]'):
