@@ -100,6 +100,38 @@ if about:
         a['href'] = f'/{key}/'
         a.insert_after(soup.new_tag('a', href=f'#ch-{key}', attrs={'class': 'page-ref'}))
 
+# A picture that links to the same address as the text just after it (e.g. a book cover above
+# "Priporočam – knjiga …") moves under that text, so picture and text stay together.
+moved_figs = 0
+for fig in soup.select('article.post .content figure'):
+    a = fig.find('a', href=True)
+    if not a or not a['href'].startswith('http'):
+        continue
+    target = a['href'].rstrip('/')
+    nxt, steps, found, sources = fig, 0, None, []
+    while steps < 8:
+        nxt = nxt.find_next(['p', 'li', 'h2', 'h3', 'h4', 'figure'])
+        if nxt is None or nxt.find_parent('article') is not fig.find_parent('article'):
+            break
+        steps += 1
+        if nxt.name == 'figure':
+            break
+        if nxt.name in ('p', 'li') and nxt.get_text(' ', strip=True).lower().startswith('vir slike'):
+            sources.append(nxt)
+            continue
+        if any(x.get('href', '').rstrip('/') == target for x in nxt.find_all('a')) or target in nxt.get_text():
+            if steps > 1:
+                found = nxt
+            break
+    if found is not None:
+        fig['class'] = fig.get('class', []) + ['moved-fig']
+        found.insert_after(fig.extract())
+        for src in sources:   # "Vir slike" of the same page is the same link: not needed twice
+            if target in src.get_text() or any(x.get('href', '').rstrip('/') == target for x in src.find_all('a')):
+                src.decompose()
+        moved_figs += 1
+print('pictures moved under their recommendation text:', moved_figs)
+
 # Not in the book: the podcast tip ("Pravljico lahko poslušate tudi v vaši najljubši podcast aplikaciji ...").
 removed_podcast = 0
 for p in soup.select('article.post p'):
@@ -189,7 +221,11 @@ for post in soup.select('article.post, section.about'):
         while anchor.next_sibling is not None and getattr(anchor.next_sibling, 'get', lambda *_: None)('class') == ['qr-box']:
             anchor = anchor.next_sibling
         box = qr_box(url, label, what)
-        anchor.insert_after(box)
+        card_text = anchor.find_parent(class_='card').select_one('.card-text') if (anchor.name == 'figure' and anchor.find_parent(class_='card')) else None
+        if card_text is not None:
+            card_text.append(box)      # picture card: text beside the picture, QR code below the text
+        else:
+            anchor.insert_after(box)
         if button:
             button.decompose()
         elif plain:
@@ -217,6 +253,12 @@ for post in soup.select('article.post, section.about'):
             url = src
         v.replace_with(qr_box(url, 'Video', 'Posnetek si oglejte s telefonom.'))
         stats['videos'] += 1
+
+# Moved pictures come before the QR code of their text: heading → text → picture → QR code.
+for fig in soup.select('figure.moved-fig'):
+    prev = fig.find_previous_sibling()
+    if prev is not None and ('qr-box' in (prev.get('class') or []) or 'qr-grid' in (prev.get('class') or [])):
+        prev.insert_before(fig.extract())
 
 # layout classes for print (WeasyPrint does not read the website's CSS variables)
 orig_span = {}
@@ -393,6 +435,10 @@ for post in soup.select('article.post[id^="delavnica-"]'):
         c.decompose()
     set_span(text, 12)
     row['class'] = ['row', 'stack']
+
+# TOP 3 dejavnosti: the frog picture on the left, like the other two.
+for card in soup.select('#igralnica-toptri .card.card-right'):
+    card['class'] = [c for c in card['class'] if c != 'card-right'] + ['card-left']
 
 # Prvi koraki: activities one below the other, no columns.
 for post in soup.select('article.post[id^="prvi-koraki-"]'):

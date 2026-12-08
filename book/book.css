@@ -150,3 +150,6 @@ h2, h3, h4, h5 { break-after: avoid; }
 .card .qr-box, .card .qr-grid, .card-text .qr-box, .card-text .qr-grid { clear: both; }
 /* Short lists stay unbroken even when their section may split */
 .keep-list { break-inside: avoid; }
+
+/* A picture moved under its recommendation text (e.g. a book cover) */
+figure.moved-fig img { max-height: 70mm; }
