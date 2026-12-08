@@ -301,6 +301,8 @@ for box in soup.select('.qr-box'):
     if label is None or not label.get_text(strip=True).startswith('Povezava'):
         continue
     rest = re.sub(r'^Povezava\s*:?\s*', '', label.get_text(strip=True))
+    if rest == 'Povezava do knjižice':
+        rest = 'Knjižica'
     what = box.select_one('.qr-what')
     if rest:
         label.string = rest
