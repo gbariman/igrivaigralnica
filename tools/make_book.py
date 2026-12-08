@@ -513,14 +513,92 @@ css = open(os.path.join(ROOT, 'book', 'book.css'), encoding='utf-8').read().repl
 style = soup.new_tag('style'); style.string = css
 soup.head.append(style)
 
+# Short lists (up to 10 items) never split across pages.
+for lst in soup.select('article.post ul, article.post ol'):
+    if len(lst.find_all('li', recursive=False)) <= 10:
+        lst['class'] = lst.get('class', []) + ['keep-list']
+
+# Tag the blocks that are kept together, so the layout check below can loosen them.
+for k, el in enumerate(soup.select('.keep, .row.side')):
+    el['data-k'] = str(k)
+
 name = 'igriva-igralnica' + ('-' + '-'.join(only) if only else '')
 html_path = os.path.join(OUT_DIR, name + '.html')
-open(html_path, 'w', encoding='utf-8').write(str(soup))
 
 from weasyprint import HTML
 from weasyprint.text.fonts import FontConfiguration
+
+PX_MM = 25.4 / 96
+GAP_MM = 70   # a kept-together block that jumped to the next page and left this much empty space is loosened
+
+
+def boxes_with(page):
+    out = []
+    def walk(b):
+        el = getattr(b, 'element', None)
+        if el is not None and hasattr(b, 'position_y') and type(b).__name__ in ('LineBox', 'InlineReplacedBox', 'BlockReplacedBox'):
+            out.append(b)
+        for c in getattr(b, 'children', []):
+            walk(c)
+    for c in page._page_box.children:
+        if type(c).__name__ != 'MarginBox':
+            walk(c)
+    return out
+
+
+def first_boxes(page):
+    """data-k of kept blocks whose first fragment starts at the top of this page."""
+    seen = {}
+    def walk(b):
+        el = getattr(b, 'element', None)
+        if el is not None and el.get('data-k') is not None and el.get('data-k') not in seen and hasattr(b, 'position_y'):
+            seen[el.get('data-k')] = b.position_y
+        for c in getattr(b, 'children', []):
+            walk(c)
+    for c in page._page_box.children:
+        if type(c).__name__ != 'MarginBox':
+            walk(c)
+    return seen
+
+
+def loosen_gaps(doc):
+    keys = set()
+    for i in range(1, len(doc.pages)):
+        prev, page = doc.pages[i - 1], doc.pages[i]
+        pb = prev._page_box
+        bottom = pb.content_box_y() + pb.height
+        leaves = boxes_with(prev)
+        if not leaves:
+            continue
+        free_mm = (bottom - max(b.position_y + b.height for b in leaves)) * PX_MM
+        if free_mm < GAP_MM:
+            continue
+        top = page._page_box.content_box_y()
+        for k, y in first_boxes(page).items():
+            if (y - top) * PX_MM < 8:
+                keys.add(k)
+    return keys
+
+
 font_config = FontConfiguration()
-doc = HTML(filename=html_path).render(font_config=font_config)
+for rnd in range(4):
+    open(html_path, 'w', encoding='utf-8').write(str(soup))
+    doc = HTML(filename=html_path).render(font_config=font_config)
+    keys = loosen_gaps(doc)
+    print(f'layout pass {rnd + 1}: {len(doc.pages)} pages, {len(keys)} blocks leave a gap')
+    if not keys:
+        break
+    for k in keys:
+        el = soup.select_one(f'[data-k="{k}"]')
+        if el is None:
+            continue
+        cls = el.get('class', [])
+        if 'keep' in cls:
+            el['class'] = [c for c in cls if c != 'keep'] + ['kept-loose']
+        elif 'side' in cls:
+            el['class'] = [c for c in cls if c != 'side'] + ['stack']
+        del el['data-k']
+
 pdf_path = os.path.join(OUT_DIR, name + '.pdf')
 doc.write_pdf(pdf_path, optimize_images=True, jpeg_quality=88, dpi=300)
 print(f'{pdf_path}\npages={len(doc.pages)} printables={stats["printables"]} links={stats["links"]} videos={stats["videos"]} podcast_removed={stats["podcast_removed"]} size={os.path.getsize(pdf_path)/1e6:.1f}MB')

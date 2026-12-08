@@ -73,7 +73,7 @@ blockquote { margin: .6em 0; padding-left: 4mm; border-left: 1.5pt solid var(--a
 
 /* Images and layout kept from the website */
 figure { margin: 4mm 0; break-inside: avoid; text-align: center; }
-figure img { max-height: 125mm; width: auto; display: inline-block; }
+figure img { max-height: 95mm; width: auto; display: inline-block; }
 figcaption, .caption { font-size: 9pt; }
 .center { text-align: center; }
 .row.side { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 6mm; margin: 3mm 0; }
@@ -145,3 +145,8 @@ h2, h3, h4, h5 { break-after: avoid; }
 .row.side.photos-pair figure img { height: 68mm; }
 .row.side.photos-big figure img { height: 62mm; }
 .row.side.photos-column figure img { height: 40mm; }
+
+/* QR boxes never sit beside or under a floating picture */
+.card .qr-box, .card .qr-grid, .card-text .qr-box, .card-text .qr-grid { clear: both; }
+/* Short lists stay unbroken even when their section may split */
+.keep-list { break-inside: avoid; }
